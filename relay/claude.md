@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-27 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Fable 5.1 | Claude Sonnet 5.5 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -321,7 +321,6 @@
 | New API | meow61.my | ¥906 / ¥4529.99 | ¥1811.99 / ¥9059.97 | ¥2264.99 / ¥11324.97 | ¥453 / ¥2264.99 | — | — | — |
 | New API | apinexus.dpdns.org | ¥3392.74 / ¥3392.74 | ¥6514.06 / ¥32570.3 | ¥8142.58 / ¥8142.58 | — | — | — | — |
 | MagicAI | jayce.sky1818.com | — | ¥2 / ¥10 | ¥2.5 / ¥12.5 | — | 易支付 | ¥0.01 | — |
-| SSSAiCode | sssaicodeapi.com | — | ¥5.12 / ¥25.6 | ¥6.4 / ¥32 | — | — | — | — |
 | yier | api.lukyface.com | — | ¥5.43 / ¥27.14 | ¥6.79 / ¥33.93 | — | — | — | — |
 | HohoAI | hohocode.ai | — | ¥6.4 / ¥32 | ¥8 / ¥40 | — | — | — | — |
 | 寒鹤的小破站 | api.hanhegufei.online | — | ¥6.8 / ¥34 | ¥8.5 / ¥42.5 | — | — | — | — |
@@ -348,10 +347,10 @@
 
 **怎么挑 Claude 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 304 家里，支付宝能充 80 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 303 家里，支付宝能充 80 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Claude中转站推荐：300+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-27</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-29</sub>
