@@ -11,6 +11,7 @@
 | 站名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|---|
 | [ai98pro](https://www.findbestapi.com/site/ai98pro/) | ¥0.058 / ¥0.29 | ¥0.48 / ¥2.4 | — | — | — | — | [去官网](https://www.findbestapi.com/go/ai98pro/) |
+| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.065 / ¥0.326 | ¥0.266 / ¥1.33 | ¥0.242 / ¥1.21 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [黑黑](https://www.findbestapi.com/site/heilovehei/) | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | — | — | — | — | [去官网](https://www.findbestapi.com/go/heilovehei/) |
 | [云影 API](https://www.findbestapi.com/site/yyapi-cloud/) | ¥0.16 / ¥0.8 | ¥0.6 / ¥3 | ¥2.1 / ¥10.5 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/yyapi-cloud/) |
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | ¥0.2 / ¥1 | ¥0.28 / ¥1.4 | ¥0.3 / ¥1.5 | 微信 / USDT | ¥12.5 | 可开 | [去官网](https://www.findbestapi.com/go/api-gpt-ge/) |
@@ -19,7 +20,6 @@
 | [jojocode](https://www.findbestapi.com/site/jojocode/) | ¥0.34 / ¥1.7 | ¥1.2 / ¥6 | — | Stripe | — | — | [去官网](https://www.findbestapi.com/go/jojocode/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥0.36 / ¥1.8 | ¥1.2 / ¥6 | ¥0.675 / ¥3.38 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.4 / ¥2 | ¥1.16 / ¥5.79 | ¥3 / ¥15 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
-| [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥2.4 / ¥12 | 支付宝 | ¥10 | 可开 | [去官网](https://www.findbestapi.com/go/bytecatcode-org/) |
 
 ## 会员和中转哪个划算
 
@@ -33,7 +33,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ### GPT 中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.1 Sol | GPT-6.2 Astra | GPT-6 Astra | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|---|
@@ -41,6 +41,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | [ai98pro](https://www.findbestapi.com/site/ai98pro/) | ai98pro.xyz | ¥0.058 / ¥0.29 | ¥0.058 / ¥0.29 | ¥0.232 / ¥1.16 | ¥0.29 / ¥1.45 | — | — |
 | Aitechflux API | aitechflux.com | ¥0.059 / ¥0.296 | ¥0.059 / ¥0.296 | ¥0.237 / ¥1.18 | ¥0.296 / ¥1.48 | — | — |
 | Code-Plan（内部站点） | o-ai.me | ¥0.06 / ¥0.3 | ¥0.06 / ¥0.3 | ¥0.24 / ¥1.2 | ¥0.3 / ¥1.5 | — | — |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.065 / ¥0.326 | ¥0.065 / ¥0.326 | ¥0.076 / ¥0.38 | ¥0.098 / ¥0.489 | — | — |
 | OpenLux | openlux.ai | ¥0.074 / ¥0.368 | ¥0.073 / ¥0.368 | ¥0.294 / ¥1.47 | ¥0.368 / ¥1.84 | — | — |
 | NikoAPI | nikoapi.xyz | ¥0.08 / ¥0.4 | ¥0.08 / ¥0.4 | ¥0.32 / ¥1.6 | ¥0.4 / ¥2 | — | — |
 | QYAI | ai.qystart.top | ¥0.08 / ¥0.4 | ¥0.08 / ¥0.4 | ¥0.32 / ¥1.6 | ¥0.4 / ¥2 | — | — |
@@ -157,9 +158,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | xixiapi | xixiapi.cc | ¥0.6 / ¥3 | ¥0.6 / ¥0.9 | — | — | — | ¥1 |
 | [Pateway](https://www.findbestapi.com/site/pateway/) | pateway.ai | ¥0.678 / ¥3.39 | ¥0.678 / ¥3.39 | ¥2.71 / ¥13.57 | ¥3.39 / ¥16.96 | — | — |
 | 88API-Token聚合平台 | 88api.ai | ¥0.7 / ¥3.5 | ¥0.7 / ¥3.5 | ¥2.8 / ¥14 | ¥3.5 / ¥17.5 | — | — |
-| 哟词元 | yostoken.top | ¥0.7 / ¥3.5 | ¥0.7 / ¥1.05 | — | — | 易支付 | ¥1 |
 | Moyuu | moyuu.cc | ¥0.706 / ¥3.53 | ¥0.706 / ¥3.53 | ¥2.82 / ¥14.11 | ¥3.53 / ¥17.64 | — | — |
-| 星链 AI | aixlau.me | ¥0.72 / ¥3.6 | ¥0.72 / ¥3.6 | ¥2.59 / ¥12.96 | ¥3.24 / ¥14.4 | haozpay / nineplus / 支付宝 | ¥10 |
 | Mirgo | mirgo.top | ¥0.765 / ¥3.82 | ¥0.765 / ¥3.82 | ¥3.06 / ¥15.29 | ¥3.82 / ¥19.12 | — | — |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥0.78 / ¥3.9 | ¥0.78 / ¥3.9 | ¥3.12 / ¥15.6 | ¥3.9 / ¥19.5 | 支付宝 | ¥20 |
 | AI神鸡 | aishenji.top | ¥0.8 / ¥4 | ¥0.8 / ¥1.2 | ¥0.8 / ¥4 | ¥1 / ¥5 | 易支付 / USDT | ¥1 |
@@ -196,7 +195,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | 维塔斯 AI | aiwts.com | ¥1 / ¥5 | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | 支付宝 / 微信 | ¥10 |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥1 / ¥5 | ¥1 / ¥5 | ¥4 / ¥20 | ¥5 / ¥25.02 | 支付宝 / 信用卡 | ¥7 |
 | SU8 Codes | su8.codes | ¥1.01 / ¥5.05 | ¥1.01 / ¥5.05 | ¥4.04 / ¥20.19 | ¥5.05 / ¥25.24 | — | — |
-| Meinianda AI | meinianda.top | ¥1.09 / ¥5.43 | ¥1.09 / ¥5.43 | ¥4.34 / ¥21.71 | ¥5.43 / ¥27.14 | — | — |
 | Moniker | aimoniker.top | ¥1.09 / ¥5.43 | ¥1.09 / ¥5.43 | ¥4.34 / ¥21.71 | ¥5.43 / ¥27.14 | — | — |
 | YCY API | ycyapi.cn | ¥1.09 / ¥5.43 | ¥1.09 / ¥5.43 | ¥4.34 / ¥21.71 | ¥5.43 / ¥27.14 | — | — |
 | yier | api.lukyface.com | ¥1.09 / ¥5.43 | ¥1.09 / ¥5.43 | ¥4.34 / ¥21.71 | ¥5.43 / ¥27.14 | — | — |
@@ -278,7 +276,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | Grox | mcgrox.top | ¥10 / ¥50 | ¥10 / ¥15 | — | — | 支付宝 | ¥1 |
 | APIB | apib.ai | ¥10.86 / ¥54.28 | ¥10.86 / ¥54.28 | ¥43.43 / ¥217.14 | ¥54.28 / ¥271.42 | — | — |
 | GetGoAPI | getgoapi.com | ¥10.86 / ¥54.28 | ¥10.86 / ¥54.28 | ¥43.43 / ¥217.14 | ¥54.28 / ¥271.42 | — | — |
-| Xiamiapi | xiamiapi.xyz | ¥12 / ¥60 | ¥12 / ¥60 | ¥48 / ¥240 | ¥60 / ¥300 | — | — |
 | Blank API | blankapi.com | ¥12.72 / ¥63.61 | ¥12.72 / ¥76.34 | ¥40.71 / ¥203.56 | ¥50.89 / ¥254.46 | — | — |
 | AIsa | aisa.one | ¥13.57 / ¥67.85 | ¥13.57 / ¥67.85 | ¥54.28 / ¥271.42 | ¥67.85 / ¥339.27 | — | $10 |
 | Crazyrouter | crazyrouter.com | ¥13.57 / ¥67.85 | ¥13.57 / ¥67.85 | ¥54.28 / ¥271.42 | ¥67.85 / ¥339.27 | — | — |
@@ -316,7 +313,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ### Claude 中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Fable 5.1 | Claude Sonnet 5.5 | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|---|
@@ -331,6 +328,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | RelayCore | relaycore.cn | ¥0.24 / ¥1.2 | ¥0.48 / ¥2.4 | ¥0.6 / ¥3 | ¥0.12 / ¥0.6 | 微信 / yunmao_shop / 加密货币 | ¥1 |
 | Jasper | api.yjs.im | ¥0.24 / ¥1.2 | — | — | ¥0.12 / ¥0.6 | — | — |
 | CrazyToken | aiyoyoo.com | ¥0.25 / ¥1.25 | ¥0.5 / ¥2.5 | ¥0.625 / ¥3.12 | ¥0.125 / ¥0.625 | 易支付 | ¥10 |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.266 / ¥1.33 | ¥0.586 / ¥2.93 | ¥0.733 / ¥3.66 | ¥0.114 / ¥0.57 | — | — |
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | api.gpt.ge | ¥0.28 / ¥1.4 | ¥1.28 / ¥6.4 | ¥1.6 / ¥8 | ¥0.093 / ¥0.467 | 微信 / USDT | ¥12.5 |
 | XINGYI API | xingyi888.com | ¥0.32 / ¥1.6 | ¥0.192 / ¥0.96 | ¥0.24 / ¥1.2 | ¥0.16 / ¥0.8 | — | — |
 | gods | meisgold.top | ¥0.32 / ¥1.6 | ¥0.64 / ¥3.2 | ¥0.8 / ¥4 | ¥0.16 / ¥0.8 | 易支付 | — |
@@ -422,7 +420,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | [boxying](https://www.findbestapi.com/site/boxying/) | boxying.com | ¥1.2 / ¥6 | ¥16 / ¥80 | ¥20 / ¥100 | ¥4 / ¥20 | 支付宝 / 微信 | ¥1 |
 | [jojocode](https://www.findbestapi.com/site/jojocode/) | jojocode.com | ¥1.2 / ¥6 | — | — | ¥0.4 / ¥2 | Stripe | — |
 | 不吃坤肉 | img.yunfei.best | ¥1.2 / ¥6 | — | — | ¥0.6 / ¥3 | — | — |
-| Token云桥 | api.quya.org | ¥1.2 / ¥6 | — | — | — | 支付宝 / 微信 / USDT | ¥100 |
 | 合租 Ink | hezubus.cc | ¥1.4 / ¥7 | ¥2.8 / ¥14 | ¥3.5 / ¥17.5 | ¥0.467 / ¥2.33 | — | — |
 | PPToken CC | api.pptoken.cc | ¥1.4 / ¥7 | ¥2.8 / ¥14 | ¥3.5 / ¥17.5 | ¥0.7 / ¥3.5 | 易支付 | ¥1 |
 | 云智AI-稳定可靠 | yzcld.com | ¥1.4 / ¥7 | ¥12 / ¥60 | ¥15 / ¥75 | ¥0.7 / ¥3.5 | — | — |
@@ -430,14 +427,12 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | AIPM | emtf.aipm9527.site | ¥1.49 / ¥7.46 | — | — | — | — | — |
 | PRY API | bearlab.ai | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥0.8 / ¥4 | 支付宝 / 微信 | ¥10 |
 | WAWA ZZ API | wawazz.xyz | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥0.8 / ¥4 | — | — |
-| 哟词元 | yostoken.top | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥0.8 / ¥4 | 易支付 | ¥1 |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥3.4 / ¥17 | 支付宝 / 微信 | ¥1 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥1.6 / ¥8 | ¥4.8 / ¥24 | ¥6 / ¥30 | ¥1 / ¥5 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 |
 | ByteClaude | claude.bestswifter.com | ¥1.6 / ¥8 | — | — | — | — | — |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | api.ikuncode.cc | ¥1.6 / ¥8 | — | — | — | 支付宝 / 微信 | ¥1 |
 | YCY API | ycyapi.cn | ¥1.63 / ¥8.14 | ¥3.26 / ¥16.29 | ¥4.07 / ¥20.36 | ¥0.814 / ¥4.07 | — | — |
 | lucen | xixiapi.io | ¥1.63 / ¥8.14 | ¥3.26 / ¥16.29 | ¥4.07 / ¥20.36 | — | — | — |
-| 星链 AI | aixlau.me | ¥1.68 / ¥8.4 | — | — | ¥0.84 / ¥4.2 | haozpay / nineplus / 支付宝 | ¥10 |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | ¥1.8 / ¥9 | ¥8 / ¥40 | ¥10 / ¥50 | ¥0.6 / ¥3 | 支付宝 / 微信 | ¥50 |
 | DawCode | dawcode.ai | ¥1.8 / ¥9 | ¥8 / ¥40 | ¥10 / ¥50 | ¥0.9 / ¥4.5 | 微信 | ¥100 |
 | 4Router | 4router.net | ¥1.8 / ¥9 | ¥9.6 / ¥48 | ¥12 / ¥60 | ¥0.9 / ¥4.5 | — | — |
@@ -463,7 +458,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | 菜菜中转站 | rapi.asia | ¥2.4 / ¥12 | — | — | — | 支付宝 | ¥10 |
 | DragonAPI | dragon3api.com | ¥2.71 / ¥13.57 | ¥5.43 / ¥27.14 | ¥6.79 / ¥33.93 | ¥1.36 / ¥6.79 | — | — |
 | GPTeam | portal.gpteamservices.com | ¥2.71 / ¥13.57 | ¥10.86 / ¥54.28 | ¥13.57 / ¥67.85 | ¥1.36 / ¥6.79 | 支付宝 / 微信 | ¥7 |
-| Meinianda AI | meinianda.top | ¥2.71 / ¥13.57 | ¥16.29 / ¥81.43 | ¥20.36 / ¥101.78 | ¥4.07 / ¥20.36 | — | — |
 | Umiluxury API | umiluxury.com | ¥2.8 / ¥14 | ¥5.6 / ¥28 | ¥7 / ¥35 | ¥0.933 / ¥4.67 | — | — |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥2.8 / ¥14 | ¥5.6 / ¥28 | ¥7 / ¥35 | ¥1.4 / ¥7 | 支付宝 / USDT | ¥10 |
 | TokOne | tokone.ai | ¥2.8 / ¥14 | ¥5.6 / ¥28 | ¥7 / ¥35 | ¥1.4 / ¥7 | — | — |
@@ -600,7 +594,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | 小红马AIGS | aigs.cc | ¥33.12 / ¥165.6 | ¥72.86 / ¥364.32 | ¥91.08 / ¥455.4 | ¥16.56 / ¥82.8 | — | — |
 | ooioo | ooioo.work | ¥35.28 / ¥176.42 | ¥70.57 / ¥352.85 | ¥88.21 / ¥441.06 | ¥17.64 / ¥88.21 | — | — |
 | NassaAPI | api.nassaapi.xyz | ¥36.64 / ¥36.64 | — | — | — | — | — |
-| Xiamiapi | xiamiapi.xyz | ¥40 / ¥200 | ¥80 / ¥400 | ¥100 / ¥500 | ¥16.67 / ¥83.33 | — | — |
 | HeyRoute | heyroute.ai | ¥40.71 / ¥203.56 | ¥434.27 / ¥2171.35 | ¥542.84 / ¥2714.19 | ¥20.36 / ¥101.78 | — | — |
 | Sublyx | sublyx.org | ¥48.86 / ¥244.28 | ¥97.71 / ¥488.55 | ¥122.14 / ¥610.69 | ¥16.29 / ¥81.43 | — | — |
 | Wytkt API | wytkt.cn | ¥60 / ¥300 | ¥60 / ¥300 | ¥75 / ¥75 | ¥50 / ¥250 | — | — |
@@ -625,7 +618,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ### Gemini 中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Argon | Gemini 4 Carbon | Gemini 3.1 Pro | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|---|
@@ -635,6 +628,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | Kedaya AI 中转站 | kedaya.ai | ¥0.225 / ¥1.12 | ¥0.3 / ¥1.5 | ¥0.3 / ¥1.5 | — | — | — |
 | 哈基米biu | o10.top | ¥0.225 / ¥1.12 | — | — | ¥0.3 / ¥1.8 | — | — |
 | 100 Hub | sub.aiboys.xyz | ¥0.225 / ¥1.12 | — | — | — | 易支付 / USDT | ¥10 |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.242 / ¥1.21 | ¥0.277 / ¥1.38 | ¥0.277 / ¥1.38 | ¥0.277 / ¥1.66 | — | — |
 | luciferai | luciferai.cc | ¥0.285 / ¥1.43 | ¥0.7 / ¥3.5 | ¥0.7 / ¥3.5 | — | — | — |
 | RPG8 | api.rpg8.cn | ¥0.3 / ¥1.5 | ¥0.2 / ¥1 | ¥0.2 / ¥1 | ¥0.2 / ¥12 | — | — |
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | api.gpt.ge | ¥0.3 / ¥1.5 | ¥0.2 / ¥1 | ¥0.2 / ¥1 | ¥0.2 / ¥1.2 | 微信 / USDT | ¥12.5 |
@@ -726,7 +720,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | UnoRouter | unorouter.com | ¥1.53 / ¥7.63 | ¥3.66 / ¥18.32 | ¥3.66 / ¥18.32 | — | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 |
 | 12API | api.12ai.org | ¥1.8 / ¥9 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | ¥1.2 / ¥7.2 | — | — |
 | DasuAPI | dasuapi.com | ¥1.8 / ¥9 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | — | — | — |
-| 哟词元 | yostoken.top | ¥1.8 / ¥9 | — | — | ¥1.2 / ¥7.2 | 易支付 | ¥1 |
 | Moyuu | moyuu.cc | ¥1.83 / ¥9.16 | ¥2.44 / ¥12.21 | ¥2.44 / ¥12.21 | — | — | — |
 | 云渡 | yundu.lol | ¥1.95 / ¥9.75 | — | — | ¥1.3 / ¥7.8 | 支付宝 / 易支付 / 微信 | ¥10 |
 | 维塔斯 AI | aiwts.com | ¥2 / ¥10 | ¥5.25 / ¥26.25 | ¥2 / ¥10 | ¥2 / ¥12 | 支付宝 / 微信 | ¥10 |
@@ -750,7 +743,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | ZZ OneAPI Console | zzone.cc.cd | ¥2.65 / ¥13.23 | ¥3.53 / ¥17.64 | ¥3.53 / ¥17.64 | — | — | — |
 | 537 AI | 537-ai.net | ¥2.7 / ¥13.5 | ¥1.8 / ¥9 | ¥1.8 / ¥9 | ¥1.8 / ¥10.8 | — | — |
 | [OhMyGPT](https://www.findbestapi.com/site/x-dogenet-win/) | x.dogenet.win | ¥2.7 / ¥13.5 | ¥1.8 / ¥9 | ¥1.8 / ¥9 | ¥1.8 / ¥10.8 | — | — |
-| Meinianda AI | meinianda.top | ¥2.85 / ¥14.25 | — | — | — | — | — |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥3 / ¥15 | ¥0.6 / ¥3 | ¥2 / ¥10 | ¥0.6 / ¥3.6 | 支付宝 | ¥1 |
 | chatfire | api.chatfire.cn | ¥3 / ¥15 | ¥2 / ¥10 | ¥2 / ¥10 | ¥2 / ¥12 | — | — |
 | DawCode | dawcode.ai | ¥3 / ¥15 | ¥2 / ¥10 | ¥2 / ¥10 | ¥2 / ¥12 | 微信 | ¥100 |
@@ -796,7 +788,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | 2Y API | yyapis.com | ¥6.11 / ¥30.53 | ¥8.14 / ¥40.71 | ¥8.14 / ¥40.71 | — | — | — |
 | Poixe AI | poixe.com | ¥6.35 / ¥31.76 | ¥4.23 / ¥21.17 | ¥4.23 / ¥21.17 | ¥4.24 / ¥33.93 | 支付宝 / 信用卡 | ¥5 |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | ¥6.6 / ¥33 | ¥4.4 / ¥22 | ¥4.4 / ¥22 | ¥4.4 / ¥26.4 | 支付宝 / 微信 | ¥50 |
-| Token云桥 | api.quya.org | ¥6.6 / ¥33 | ¥4.4 / ¥22 | ¥4.4 / ¥22 | ¥4.4 / ¥26.4 | 支付宝 / 微信 / USDT | ¥100 |
 | nekoapi | api.nekoapi.com | ¥7.5 / ¥37.5 | ¥5 / ¥25 | ¥5 / ¥25 | ¥5 / ¥30 | 支付宝 / 微信 / USDT / Stripe | — |
 | 聚星AI | juxingai.xyz | ¥7.7 / ¥38.5 | ¥2.2 / ¥11 | ¥2.2 / ¥11 | ¥2.2 / ¥13.2 | 支付宝 / 微信 | ¥10 |
 | api.68886868.xyz | api.68886868.xyz | ¥7.94 / ¥39.7 | ¥5.29 / ¥26.46 | ¥5.29 / ¥26.46 | ¥5.29 / ¥31.76 | — | — |
@@ -848,11 +839,12 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ### Grok 中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 |
 |---|---|---|---|---|
 | 嘀嘀嘀 AI | dddai.dev | ¥0.002 / ¥0.006 | — | — |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.008 / ¥0.024 | — | — |
 | Code-Plan（内部站点） | o-ai.me | ¥0.02 / ¥0.06 | — | — |
 | Pipio | pipio.io | ¥0.02 / ¥0.06 | — | — |
 | 鑫旺Neko API | 790053500.com | ¥0.02 / ¥0.06 | — | — |
@@ -901,7 +893,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | SHUAI API | api.shuaiapi.com | ¥0.4 / ¥1.2 | — | — |
 | Xcode | xcode.best | ¥0.4 / ¥1.2 | 支付宝 | ¥1 |
 | 旋转智能｜Radius to Core | ai.rtoc.cc | ¥0.4 / ¥1.2 | — | — |
-| 星链 AI | aixlau.me | ¥0.4 / ¥1.2 | haozpay / nineplus / 支付宝 | ¥10 |
 | 柏API | byeapi.top | ¥0.4 / ¥1 | 支付宝 | ¥1 |
 | 深空 API | xkrelay.com | ¥0.4 / ¥1.2 | — | — |
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.4 / ¥1.2 | — | ¥1 |
@@ -959,7 +950,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | aicost API | aicost.me | ¥2.04 / ¥6.11 | 微信 | — |
 | For API | foropencode.com | ¥2.04 / ¥6.11 | 支付宝 | — |
 | HaoAI | hao.ai | ¥2.04 / ¥6.11 | — | — |
-| Meinianda AI | meinianda.top | ¥2.04 / ¥6.11 | — | — |
 | Moyuu | moyuu.cc | ¥2.04 / ¥6.11 | — | — |
 | 刀刀刀 | codexapis.com | ¥2.04 / ¥6.11 | Stripe / 信用卡 | — |
 | AIAPI World | aiapi.world | ¥2.08 / ¥6.24 | — | — |
@@ -1016,11 +1006,12 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ### DeepSeek 中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 |
 |---|---|---|---|---|---|
 | 高效中转站 | sub2.de5.net | ¥0.009 / ¥0.026 | ¥0.009 / ¥0.017 | 易支付 / 支付宝 | ¥1 |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.012 / ¥0.047 | ¥0.065 / ¥0.195 | — | — |
 | Jasper | api.yjs.im | ¥0.02 / ¥0.08 | ¥0.09 / ¥0.27 | — | — |
 | UNIKEY | getunikey.ai | ¥0.028 / ¥0.056 | ¥0.087 / ¥0.174 | — | — |
 | 璃梦API | api.hakanaiktn.com | ¥0.06 / ¥0.24 | ¥0.45 / ¥1.35 | — | — |
@@ -1072,13 +1063,11 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | packyapi.ai | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | 信用卡 / App | ¥100 |
 | apikl.ai | apikl.ai | ¥0.5 / ¥2 | ¥2.31 / ¥6.93 | — | — |
 | STA1N API | cdn.sta1n.cn | ¥0.5 / ¥2 | ¥3.6 / ¥10.8 | — | — |
-| GoAI | goai.im | ¥0.5 / ¥1 | ¥6 / ¥12 | Stripe / 易支付 | ¥1 |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥0.503 / ¥2.01 | ¥4.52 / ¥13.57 | 支付宝 / 信用卡 | ¥7 |
 | 佛爷API | 988665.xyz | ¥0.543 / ¥2.17 | ¥2.44 / ¥7.33 | — | — |
 | V-API | v-api.de5.net | ¥0.547 / ¥2.19 | ¥2.41 / ¥7.23 | — | — |
 | WAWA ZZ API | wawazz.xyz | ¥0.6 / ¥2.4 | ¥0.396 / ¥1.19 | — | — |
 | [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥0.6 / ¥2.4 | ¥2.7 / ¥8.1 | 支付宝 | ¥1 |
-| 星链 AI | aixlau.me | ¥0.6 / ¥2.4 | ¥2.7 / ¥8.1 | haozpay / nineplus / 支付宝 | ¥10 |
 | Hi-Code | hi-code.cc | ¥0.6 / ¥2.4 | — | — | — |
 | 不吃坤肉 | img.yunfei.best | ¥0.6 / ¥2.4 | — | — | — |
 | MoleAPI | home.moleapi.com | ¥0.611 / ¥2.44 | ¥8.96 / ¥27.14 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
@@ -1139,7 +1128,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | Api.Airforce | api.airforce | ¥2.24 / ¥8.96 | ¥6.79 / ¥13.5 | — | — |
 | 枢码AI | hubcodex.fun | ¥2.4 / ¥9.6 | ¥10.8 / ¥32.4 | 易支付 | ¥1 |
 | Kuaipao API | kuaipao.pro | ¥2.52 / ¥9.9 | ¥18 / ¥54 | — | — |
-| Meinianda AI | meinianda.top | ¥2.71 / ¥10.86 | ¥4.07 / ¥8.14 | — | — |
 | 刀刀刀 | codexapis.com | ¥2.71 / ¥10.86 | ¥12 / ¥36.1 | Stripe / 信用卡 | — |
 | 2Y API | yyapis.com | ¥2.71 / ¥10.86 | ¥12.21 / ¥36.64 | — | — |
 | hiapi | hiapi.ai | ¥2.99 / ¥8.96 | ¥10.18 / ¥30.53 | — | — |
@@ -1171,10 +1159,11 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ### Kimi 中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | Kimi K3 | 支付方式 | 起充 |
 |---|---|---|---|---|
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.024 / ¥0.122 | — | — |
 | 高效中转站 | sub2.de5.net | ¥0.06 / ¥0.3 | 易支付 / 支付宝 | ¥1 |
 | x-llm | x-llm.net | ¥0.3 / ¥1.5 | 支付宝 | — |
 | UNIKEY | getunikey.ai | ¥0.4 / ¥1.6 | — | — |
@@ -1218,7 +1207,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | corealgos | corealgos.com | ¥5.69 / ¥28.47 | 微信 | ¥1 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥6 / ¥30 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 |
 | Kedaya AI 中转站 | kedaya.ai | ¥6 / ¥30 | — | — |
-| 星链 AI | aixlau.me | ¥6 / ¥30 | haozpay / nineplus / 支付宝 | ¥10 |
 | KiosAPI | kiosapi.com | ¥6.11 / ¥30.53 | — | — |
 | MoleAPI | home.moleapi.com | ¥6.11 / ¥30.53 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
 | Bot Compute Fabric | botcf.com | ¥6.6 / ¥33 | — | — |
@@ -1271,7 +1259,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | 哈基米 API | lanxiu.cc | ¥20.36 / ¥101.78 | — | — |
 | 小红马AIGS | aigs.cc | ¥20.45 / ¥102.24 | — | — |
 | 2Y API | yyapis.com | ¥27.14 / ¥135.71 | — | — |
-| Meinianda AI | meinianda.top | ¥27.14 / ¥135.71 | — | — |
 | Moniker | aimoniker.top | ¥27.14 / ¥135.71 | — | — |
 | 元衡 API | meta-api.vip | ¥34.65 / ¥173.25 | — | — |
 | ZZ OneAPI Console | zzone.cc.cd | ¥35.28 / ¥176.42 | — | — |
@@ -1293,10 +1280,11 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ### GLM 中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | GLM-5.3 | 支付方式 | 起充 |
 |---|---|---|---|---|
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.065 / ¥0.205 | — | — |
 | 璃梦API | api.hakanaiktn.com | ¥0.28 / ¥0.88 | — | — |
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.469 / ¥1.64 | 支付宝 / 微信 | ¥10 |
 | Jasper | api.yjs.im | ¥0.48 / ¥1.68 | — | — |
@@ -1341,7 +1329,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | 云智AI-稳定可靠 | yzcld.com | ¥2.4 / ¥8.4 | — | — |
 | MoleAPI | home.moleapi.com | ¥2.4 / ¥8.39 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
 | V-API | v-api.de5.net | ¥2.56 / ¥8.03 | — | — |
-| 星链 AI | aixlau.me | ¥2.64 / ¥9.24 | haozpay / nineplus / 支付宝 | ¥10 |
 | SHUAI API | api.shuaiapi.com | ¥2.8 / ¥9.8 | — | — |
 | YeToken | yetoken.vip | ¥3.2 / ¥11.2 | — | — |
 | 旋转智能｜Radius to Core | ai.rtoc.cc | ¥3.2 / ¥11.2 | — | — |
@@ -1394,7 +1381,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | DMXAPI Global | dmxapi.com | ¥10.18 / ¥38 | 微信 / 支付宝 | — |
 | Api.Airforce | api.airforce | ¥10.45 / ¥32.91 | — | — |
 | 2Y API | yyapis.com | ¥10.86 / ¥38 | — | — |
-| Meinianda AI | meinianda.top | ¥10.86 / ¥38 | — | — |
 | Moniker | aimoniker.top | ¥10.86 / ¥38 | — | — |
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | linksapi.cn | ¥12 / ¥42 | 支付宝 / 微信 / Stripe | ¥1 |
 | 元衡 API | meta-api.vip | ¥14 / ¥49 | — | — |
@@ -1445,4 +1431,4 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 网页版：[API中转站推荐排行榜：350+家中转站价格大全 2026](https://findbestapi.github.io/ai-member-prices/relay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-29</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-30</sub>

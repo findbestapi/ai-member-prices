@@ -1,8 +1,8 @@
-# 支付宝能充的API中转站 2026：80+ 家起充金额对比
+# 支付宝能充的API中转站 2026：70+ 家起充金额对比
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · **支付宝能充** · [能开发票](invoice.md)
 
-今天能用支付宝充值的 API 中转站有 80+ 家，起充最低 ¥1。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.08 / 输出 ¥0.4（合聚API）。
+今天能用支付宝充值的 API 中转站有 70+ 家，起充最低 ¥1。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.08 / 输出 ¥0.4（合聚API）。
 
 今天能用支付宝充值的 API 中转站，按起充金额从低到高排，同时列出主流模型的报价。
 
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-27 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -77,7 +77,6 @@
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.151 / ¥0.753 | ¥0.384 / ¥1.92 | ¥0.379 / ¥1.89 | ¥10 | 可开 |
 | TK API | tkapi.cc.cd | ¥0.39 / ¥1.95 | ¥0.2 / ¥1 | ¥0.45 / ¥2.25 | ¥10 | — |
 | [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | bytecatcode.org | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥2.4 / ¥12 | ¥10 | 可开 |
-| 星链 AI | aixlau.me | ¥0.72 / ¥3.6 | ¥1.68 / ¥8.4 | — | ¥10 | — |
 | island AI Coding | codex789.com | ¥0.8 / ¥4 | ¥0.6 / ¥3 | — | ¥10 | — |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥0.8 / ¥4 | ¥2.8 / ¥14 | — | ¥10 | 可开 |
 | 维塔斯 AI | aiwts.com | ¥1 / ¥5 | ¥4 / ¥20 | ¥2 / ¥10 | ¥10 | 可开 |
@@ -94,7 +93,6 @@
 | synterolink | synterolink.com | ¥2 / ¥10 | ¥2 / ¥10 | — | ¥20 | — |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | — | ¥1.8 / ¥9 | ¥6.6 / ¥33 | ¥50 | 可开 |
 | 聪明AI | congmingai.com | ¥0.2 / ¥1 | ¥4 / ¥20 | — | ¥100 | — |
-| Token云桥 | api.quya.org | — | ¥1.2 / ¥6 | ¥6.6 / ¥33 | ¥100 | — |
 | x-llm | x-llm.net | ¥0.16 / ¥0.8 | ¥0.8 / ¥4 | ¥0.75 / ¥3.75 | — | — |
 | Z-API | api.zicc.cc | ¥0.2 / ¥1 | ¥0.48 / ¥2.4 | ¥0.3 / ¥1.5 | — | — |
 | Luxery API | luxerycaseglobal.com | ¥0.6 / ¥3 | ¥7.2 / ¥36 | — | — | 可开 |
@@ -113,7 +111,7 @@
 
 **哪些 API 中转站能用支付宝充值？**
 
-下表就是今天支持支付宝的 80+ 家，按起充金额从低到高排，起充一样的再按 GPT 价格排。
+下表就是今天支持支付宝的 70+ 家，按起充金额从低到高排，起充一样的再按 GPT 价格排。
 
 **支付宝最低充多少？**
 
@@ -125,6 +123,6 @@
 
 ---
 
-网页版：[支付宝能充的API中转站 2026：80+ 家起充金额对比](https://findbestapi.github.io/ai-member-prices/relay/alipay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[支付宝能充的API中转站 2026：70+ 家起充金额对比](https://findbestapi.github.io/ai-member-prices/relay/alipay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-27</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-30</sub>

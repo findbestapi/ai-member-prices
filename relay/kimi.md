@@ -2,7 +2,7 @@
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · **Kimi** · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
-今天 Kimi 中转最低价（每百万 token）：Kimi K3 输入 ¥0.06 / 输出 ¥0.3（高效中转站）。
+今天 Kimi 中转最低价（每百万 token）：Kimi K3 输入 ¥0.024 / 输出 ¥0.122（A6API）。
 
 各家中转站今天的 Kimi（月之暗面）API 报价，按价格从低到高排。
 
@@ -10,6 +10,7 @@
 
 | 站名 | Kimi K3 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|
+| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.024 / ¥0.122 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥6 / ¥30 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | ¥10 / ¥50 | 信用卡 / App | ¥100 | 可开 | [去官网](https://www.findbestapi.com/go/packyapi-com/) |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | ¥10.05 / ¥50.26 | 支付宝 / 信用卡 | ¥7 | 可开 | [去官网](https://www.findbestapi.com/go/runapi-co/) |
@@ -19,14 +20,14 @@
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥14 / ¥70 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | ¥14.25 / ¥71.25 | 微信 | ¥7 | — | [去官网](https://www.findbestapi.com/go/cooper-api-com/) |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | ¥17 / ¥85 | 支付宝 | ¥20 | 可开 | [去官网](https://www.findbestapi.com/go/apinebula-com/) |
-| [LinksAPI](https://www.findbestapi.com/site/linksapi/) | ¥37.5 / ¥187.5 | 支付宝 / 微信 / Stripe | ¥1 | — | [去官网](https://www.findbestapi.com/go/linksapi/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-27 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.024 / ¥0.122 | — | — | — |
 | 高效中转站 | sub2.de5.net | ¥0.06 / ¥0.3 | 易支付 / 支付宝 | ¥1 | — |
 | x-llm | x-llm.net | ¥0.3 / ¥1.5 | 支付宝 | — | — |
 | UNIKEY | getunikey.ai | ¥0.4 / ¥1.6 | — | — | — |
@@ -70,7 +71,6 @@
 | corealgos | corealgos.com | ¥5.69 / ¥28.47 | 微信 | ¥1 | — |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥6 / ¥30 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 |
 | Kedaya AI 中转站 | kedaya.ai | ¥6 / ¥30 | — | — | — |
-| 星链 AI | aixlau.me | ¥6 / ¥30 | haozpay / nineplus / 支付宝 | ¥10 | — |
 | KiosAPI | kiosapi.com | ¥6.11 / ¥30.53 | — | — | — |
 | MoleAPI | home.moleapi.com | ¥6.11 / ¥30.53 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
 | Bot Compute Fabric | botcf.com | ¥6.6 / ¥33 | — | — | 可开 |
@@ -123,7 +123,6 @@
 | 哈基米 API | lanxiu.cc | ¥20.36 / ¥101.78 | — | — | — |
 | 小红马AIGS | aigs.cc | ¥20.45 / ¥102.24 | — | — | — |
 | 2Y API | yyapis.com | ¥27.14 / ¥135.71 | — | — | — |
-| Meinianda AI | meinianda.top | ¥27.14 / ¥135.71 | — | — | — |
 | Moniker | aimoniker.top | ¥27.14 / ¥135.71 | — | — | — |
 | 元衡 API | meta-api.vip | ¥34.65 / ¥173.25 | — | — | — |
 | ZZ OneAPI Console | zzone.cc.cd | ¥35.28 / ¥176.42 | — | — | — |
@@ -155,10 +154,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 115 家里，支付宝能充 26 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 114 家里，支付宝能充 25 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：110+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-27</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-30</sub>

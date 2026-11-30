@@ -1,4 +1,4 @@
-# Claude中转站推荐：300+家Claude API价格对比 2026
+# Claude中转站推荐：290+家Claude API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · **Claude** · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
@@ -10,6 +10,7 @@
 
 | 站名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Fable 5.1 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|---|
+| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.266 / ¥1.33 | ¥0.586 / ¥2.93 | ¥0.733 / ¥3.66 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | ¥0.28 / ¥1.4 | ¥1.28 / ¥6.4 | ¥1.6 / ¥8 | 微信 / USDT | ¥12.5 | 可开 | [去官网](https://www.findbestapi.com/go/api-gpt-ge/) |
 | [黑黑](https://www.findbestapi.com/site/heilovehei/) | ¥0.4 / ¥2 | ¥4 / ¥20 | ¥5 / ¥25 | — | — | — | [去官网](https://www.findbestapi.com/go/heilovehei/) |
 | [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | ¥0.4 / ¥2 | ¥10.8 / ¥54 | ¥13.5 / ¥67.5 | 支付宝 | ¥10 | 可开 | [去官网](https://www.findbestapi.com/go/bytecatcode-org/) |
@@ -19,11 +20,10 @@
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥1.16 / ¥5.79 | ¥4.54 / ¥22.71 | ¥3.33 / ¥16.66 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [LinkAI](https://www.findbestapi.com/site/linkai/) | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | 支付宝 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/linkai/) |
-| [RightCode](https://www.findbestapi.com/site/right-codes/) | ¥1.2 / ¥6 | ¥12 / ¥60 | ¥15 / ¥75 | 支付宝 | — | 可开 | [去官网](https://www.findbestapi.com/go/right-codes/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-11-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-11-30 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Fable 5.1 | Claude Sonnet 5.5 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -38,6 +38,7 @@
 | RelayCore | relaycore.cn | ¥0.24 / ¥1.2 | ¥0.48 / ¥2.4 | ¥0.6 / ¥3 | ¥0.12 / ¥0.6 | 微信 / yunmao_shop / 加密货币 | ¥1 | — |
 | Jasper | api.yjs.im | ¥0.24 / ¥1.2 | — | — | ¥0.12 / ¥0.6 | — | — | — |
 | CrazyToken | aiyoyoo.com | ¥0.25 / ¥1.25 | ¥0.5 / ¥2.5 | ¥0.625 / ¥3.12 | ¥0.125 / ¥0.625 | 易支付 | ¥10 | — |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.266 / ¥1.33 | ¥0.586 / ¥2.93 | ¥0.733 / ¥3.66 | ¥0.114 / ¥0.57 | — | — | — |
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | api.gpt.ge | ¥0.28 / ¥1.4 | ¥1.28 / ¥6.4 | ¥1.6 / ¥8 | ¥0.093 / ¥0.467 | 微信 / USDT | ¥12.5 | 可开 |
 | XINGYI API | xingyi888.com | ¥0.32 / ¥1.6 | ¥0.192 / ¥0.96 | ¥0.24 / ¥1.2 | ¥0.16 / ¥0.8 | — | — | — |
 | gods | meisgold.top | ¥0.32 / ¥1.6 | ¥0.64 / ¥3.2 | ¥0.8 / ¥4 | ¥0.16 / ¥0.8 | 易支付 | — | — |
@@ -129,7 +130,6 @@
 | [boxying](https://www.findbestapi.com/site/boxying/) | boxying.com | ¥1.2 / ¥6 | ¥16 / ¥80 | ¥20 / ¥100 | ¥4 / ¥20 | 支付宝 / 微信 | ¥1 | 可开 |
 | [jojocode](https://www.findbestapi.com/site/jojocode/) | jojocode.com | ¥1.2 / ¥6 | — | — | ¥0.4 / ¥2 | Stripe | — | — |
 | 不吃坤肉 | img.yunfei.best | ¥1.2 / ¥6 | — | — | ¥0.6 / ¥3 | — | — | — |
-| Token云桥 | api.quya.org | ¥1.2 / ¥6 | — | — | — | 支付宝 / 微信 / USDT | ¥100 | — |
 | 合租 Ink | hezubus.cc | ¥1.4 / ¥7 | ¥2.8 / ¥14 | ¥3.5 / ¥17.5 | ¥0.467 / ¥2.33 | — | — | — |
 | PPToken CC | api.pptoken.cc | ¥1.4 / ¥7 | ¥2.8 / ¥14 | ¥3.5 / ¥17.5 | ¥0.7 / ¥3.5 | 易支付 | ¥1 | — |
 | 云智AI-稳定可靠 | yzcld.com | ¥1.4 / ¥7 | ¥12 / ¥60 | ¥15 / ¥75 | ¥0.7 / ¥3.5 | — | — | — |
@@ -137,14 +137,12 @@
 | AIPM | emtf.aipm9527.site | ¥1.49 / ¥7.46 | — | — | — | — | — | — |
 | PRY API | bearlab.ai | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥0.8 / ¥4 | 支付宝 / 微信 | ¥10 | — |
 | WAWA ZZ API | wawazz.xyz | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥0.8 / ¥4 | — | — | 可开 |
-| 哟词元 | yostoken.top | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥0.8 / ¥4 | 易支付 | ¥1 | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥4 / ¥20 | ¥3.4 / ¥17 | 支付宝 / 微信 | ¥1 | 可开 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥1.6 / ¥8 | ¥4.8 / ¥24 | ¥6 / ¥30 | ¥1 / ¥5 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 |
 | ByteClaude | claude.bestswifter.com | ¥1.6 / ¥8 | — | — | — | — | — | — |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | api.ikuncode.cc | ¥1.6 / ¥8 | — | — | — | 支付宝 / 微信 | ¥1 | 可开 |
 | YCY API | ycyapi.cn | ¥1.63 / ¥8.14 | ¥3.26 / ¥16.29 | ¥4.07 / ¥20.36 | ¥0.814 / ¥4.07 | — | — | — |
 | lucen | xixiapi.io | ¥1.63 / ¥8.14 | ¥3.26 / ¥16.29 | ¥4.07 / ¥20.36 | — | — | — | — |
-| 星链 AI | aixlau.me | ¥1.68 / ¥8.4 | — | — | ¥0.84 / ¥4.2 | haozpay / nineplus / 支付宝 | ¥10 | — |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | ¥1.8 / ¥9 | ¥8 / ¥40 | ¥10 / ¥50 | ¥0.6 / ¥3 | 支付宝 / 微信 | ¥50 | 可开 |
 | DawCode | dawcode.ai | ¥1.8 / ¥9 | ¥8 / ¥40 | ¥10 / ¥50 | ¥0.9 / ¥4.5 | 微信 | ¥100 | — |
 | 4Router | 4router.net | ¥1.8 / ¥9 | ¥9.6 / ¥48 | ¥12 / ¥60 | ¥0.9 / ¥4.5 | — | — | — |
@@ -170,7 +168,6 @@
 | 菜菜中转站 | rapi.asia | ¥2.4 / ¥12 | — | — | — | 支付宝 | ¥10 | — |
 | DragonAPI | dragon3api.com | ¥2.71 / ¥13.57 | ¥5.43 / ¥27.14 | ¥6.79 / ¥33.93 | ¥1.36 / ¥6.79 | — | — | — |
 | GPTeam | portal.gpteamservices.com | ¥2.71 / ¥13.57 | ¥10.86 / ¥54.28 | ¥13.57 / ¥67.85 | ¥1.36 / ¥6.79 | 支付宝 / 微信 | ¥7 | — |
-| Meinianda AI | meinianda.top | ¥2.71 / ¥13.57 | ¥16.29 / ¥81.43 | ¥20.36 / ¥101.78 | ¥4.07 / ¥20.36 | — | — | — |
 | Umiluxury API | umiluxury.com | ¥2.8 / ¥14 | ¥5.6 / ¥28 | ¥7 / ¥35 | ¥0.933 / ¥4.67 | — | — | — |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥2.8 / ¥14 | ¥5.6 / ¥28 | ¥7 / ¥35 | ¥1.4 / ¥7 | 支付宝 / USDT | ¥10 | 可开 |
 | TokOne | tokone.ai | ¥2.8 / ¥14 | ¥5.6 / ¥28 | ¥7 / ¥35 | ¥1.4 / ¥7 | — | — | — |
@@ -307,7 +304,6 @@
 | 小红马AIGS | aigs.cc | ¥33.12 / ¥165.6 | ¥72.86 / ¥364.32 | ¥91.08 / ¥455.4 | ¥16.56 / ¥82.8 | — | — | — |
 | ooioo | ooioo.work | ¥35.28 / ¥176.42 | ¥70.57 / ¥352.85 | ¥88.21 / ¥441.06 | ¥17.64 / ¥88.21 | — | — | — |
 | NassaAPI | api.nassaapi.xyz | ¥36.64 / ¥36.64 | — | — | — | — | — | — |
-| Xiamiapi | xiamiapi.xyz | ¥40 / ¥200 | ¥80 / ¥400 | ¥100 / ¥500 | ¥16.67 / ¥83.33 | — | — | — |
 | HeyRoute | heyroute.ai | ¥40.71 / ¥203.56 | ¥434.27 / ¥2171.35 | ¥542.84 / ¥2714.19 | ¥20.36 / ¥101.78 | — | — | — |
 | Sublyx | sublyx.org | ¥48.86 / ¥244.28 | ¥97.71 / ¥488.55 | ¥122.14 / ¥610.69 | ¥16.29 / ¥81.43 | — | — | — |
 | Wytkt API | wytkt.cn | ¥60 / ¥300 | ¥60 / ¥300 | ¥75 / ¥75 | ¥50 / ¥250 | — | — | — |
@@ -347,10 +343,10 @@
 
 **怎么挑 Claude 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 303 家里，支付宝能充 80 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 299 家里，支付宝能充 78 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[Claude中转站推荐：300+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[Claude中转站推荐：290+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-29</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-11-30</sub>
