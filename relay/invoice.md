@@ -2,7 +2,7 @@
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · **能开发票**
 
-今天能开发票的 API 中转站有 50+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.08 / 输出 ¥0.4（合聚API），Claude Opus 5.5 输入 ¥0.16 / 输出 ¥0.8（YeToken）。
+今天能开发票的 API 中转站有 50+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），Claude Opus 5.5 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
 
 今天写明能开发票的 API 中转站，按 GPT 价格从低到高排，同时列出支付方式和起充金额。
 
@@ -23,10 +23,11 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-01 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-02 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
+| BudgetAI | budgetai.cc | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 |
 | 合聚API | hejuapi.com | ¥0.08 / ¥0.4 | ¥0.6 / ¥3 | ¥0.375 / ¥1.88 | 支付宝 / 微信 | ¥5 |
 | apikl.ai | apikl.ai | ¥0.1 / ¥0.5 | ¥0.24 / ¥1.2 | ¥0.45 / ¥2.25 | — | — |
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.12 / ¥0.6 | ¥1 / ¥5 | — | — | ¥1 |
@@ -61,6 +62,7 @@
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | packyapi.ai | ¥1 / ¥5 | ¥3.2 / ¥16 | ¥21 / ¥105 | 信用卡 / App | ¥100 |
 | 维塔斯 AI | aiwts.com | ¥1 / ¥5 | ¥4 / ¥20 | ¥2 / ¥10 | 支付宝 / 微信 | ¥10 |
 | ZIVV | zivv.pro | ¥1 / ¥5 | ¥5.2 / ¥26 | — | 支付宝 / 微信 / USDT / USDC | ¥5 |
+| [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | — | — |
 | OmniaKey | omniakey.com | ¥1.2 / ¥6 | ¥7.47 / ¥37.34 | ¥10.67 / ¥53.34 | 支付宝 / Stripe | ¥5 |
 | MoleAPI | home.moleapi.com | ¥1.33 / ¥6.67 | ¥8 / ¥40.01 | ¥16 / ¥80.01 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
 | PingCode | pingcode.ai | ¥1.4 / ¥7 | ¥4.2 / ¥21 | — | 微信 / 支付宝 | ¥9.9 |
@@ -68,7 +70,6 @@
 | 卡皮巴拉API | kapibala.asia | ¥2 / ¥10 | ¥2.4 / ¥12 | — | 支付宝 | ¥3 |
 | Code0.ai | code0.ai | ¥2 / ¥10 | ¥6 / ¥30 | ¥2.25 / ¥11.25 | 支付宝 / 微信 / Stripe | ¥1 |
 | 三头牛 | 36niu.com | ¥2.67 / ¥13.34 | ¥4 / ¥20 | ¥2 / ¥10 | 微信 | ¥7 |
-| [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥8 / ¥40.01 | ¥16 / ¥80.01 | ¥20 / ¥100.01 | — | — |
 | ClaudeApi | apito.ai | ¥8.67 / ¥43.34 | ¥21.34 / ¥106.68 | ¥6 / ¥30 | Stripe | $1 |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | api.ikuncode.cc | — | ¥1.6 / ¥8 | ¥2.1 / ¥10.5 | 支付宝 / 微信 | ¥1 |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | — | ¥1.8 / ¥9 | ¥6.6 / ¥33 | 支付宝 / 微信 | ¥50 |
@@ -96,4 +97,4 @@
 
 网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-01</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-02</sub>
