@@ -1,8 +1,8 @@
-# Grok中转站推荐：190+家Grok API价格对比 2026
+# Grok中转站推荐：200+家Grok API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · **Grok** · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
-今天 Grok 中转最低价（每百万 token）：Grok 4.7 输入 ¥0.002 / 输出 ¥0.006（嘀嘀嘀 AI）。
+今天 Grok 中转最低价（每百万 token）：Grok 4.7 输入 ¥0.008 / 输出 ¥0.024（A6API）。
 
 各家 Grok 中转站今天在售 Grok 模型的报价，按价格从低到高排。
 
@@ -23,16 +23,16 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-02 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-03 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
-| 嘀嘀嘀 AI | dddai.dev | ¥0.002 / ¥0.006 | — | — | — |
 | [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.008 / ¥0.024 | — | — | — |
 | Code-Plan（内部站点） | o-ai.me | ¥0.02 / ¥0.06 | — | — | — |
 | Pipio | pipio.io | ¥0.02 / ¥0.06 | — | — | — |
 | 鑫旺Neko API | 790053500.com | ¥0.02 / ¥0.06 | — | — | — |
 | PRY API | bearlab.ai | ¥0.04 / ¥0.12 | 支付宝 / 微信 | ¥10 | — |
+| ergouzi | ergouzi.life | ¥0.052 / ¥0.156 | — | — | — |
 | SixthSense LLM | sixthsense-llm.com | ¥0.055 / ¥0.164 | — | — | — |
 | AI Gateway | gateai.cc | ¥0.06 / ¥0.18 | 易支付 / 支付宝 | ¥1 | — |
 | 100 Hub | sub.aiboys.xyz | ¥0.08 / ¥0.24 | 易支付 / USDT | ¥10 | — |
@@ -48,6 +48,7 @@
 | SKY小站 · AI API 中转站 | api.skyapi.asia | ¥0.12 / ¥0.36 | — | — | — |
 | OpenLux | openlux.ai | ¥0.147 / ¥0.441 | — | — | — |
 | Krisphyn API | api.krisphyn.cc | ¥0.15 / ¥0.45 | — | — | — |
+| Tokeness | tokeness.ai | ¥0.15 / ¥0.45 | — | — | — |
 | UnoRouter | unorouter.com | ¥0.16 / ¥0.48 | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 | — |
 | 合租 Ink | hezubus.cc | ¥0.16 / ¥0.48 | — | — | — |
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.162 / ¥0.485 | 支付宝 / 微信 | ¥10 | 可开 |
@@ -63,7 +64,7 @@
 | 飞速API | flyapi.pro | ¥0.2 / ¥0.6 | — | — | — |
 | cloudroute | cloudroute.si | ¥0.204 / ¥0.612 | — | — | — |
 | DasuAPI | dasuapi.com | ¥0.22 / ¥0.66 | — | — | — |
-| VideoCaptioner API | videocaptioner.cn | ¥0.221 / ¥0.662 | — | — | — |
+| VideoCaptioner API | videocaptioner.cn | ¥0.235 / ¥0.706 | — | — | — |
 | yier | api.lukyface.com | ¥0.24 / ¥0.72 | — | — | — |
 | YM2API 0号机 | yyds.chybenzun.top | ¥0.24 / ¥0.72 | — | — | — |
 | 葫芦AI | hoolooai.com | ¥0.24 / ¥0.72 | — | — | — |
@@ -76,9 +77,9 @@
 | Clauddy API | clauddy.com | ¥0.3 / ¥0.9 | — | — | — |
 | For API | foropencode.com | ¥0.3 / ¥0.9 | 支付宝 | — | — |
 | Hi-Code | hi-code.cc | ¥0.3 / ¥0.9 | — | — | 可开 |
-| Meinianda AI | meinianda.top | ¥0.3 / ¥0.9 | — | — | — |
 | Moyuu | moyuu.cc | ¥0.3 / ¥0.9 | — | — | — |
 | NikoAPI | nikoapi.xyz | ¥0.3 / ¥0.9 | — | — | — |
+| Traxnode | traxnode.com | ¥0.3 / ¥0.9 | — | — | — |
 | ZeroCat | zero.cat | ¥0.3 / ¥0.9 | — | — | — |
 | 云智AI-稳定可靠 | yzcld.com | ¥0.3 / ¥0.9 | — | — | — |
 | 云枢 API | nextpro.top | ¥0.3 / ¥0.9 | — | — | — |
@@ -98,6 +99,7 @@
 | GGUU AI | gguuai.com | ¥0.4 / ¥1.2 | — | — | — |
 | LaneAI | api.laneai.dev | ¥0.4 / ¥1.2 | — | — | — |
 | LinkAGI | api.linktoagi.com | ¥0.4 / ¥1.2 | — | — | — |
+| Meinianda AI | meinianda.top | ¥0.4 / ¥1.2 | — | — | — |
 | MM API | api.slomerex.xyz | ¥0.4 / ¥1.2 | — | — | — |
 | Moniker | aimoniker.top | ¥0.4 / ¥1.2 | — | — | — |
 | ooioo | ooioo.work | ¥0.4 / ¥1.2 | — | — | — |
@@ -135,9 +137,9 @@
 | Ruoli API | ruoli.dev | ¥0.6 / ¥1.8 | — | — | — |
 | Telangpu API | telangpuapi.com | ¥0.6 / ¥1.8 | — | — | — |
 | Xiaoye API | ai.xiaoye.io | ¥0.6 / ¥1.8 | — | — | — |
+| 嘀嘀嘀 AI | dddai.dev | ¥0.6 / ¥1.8 | — | — | — |
 | 芒果ai | ai.mggoo.com | ¥0.6 / ¥1.8 | — | — | — |
 | 迈威AI | mxwell.ai | ¥0.6 / ¥1.8 | — | — | — |
-| 88API-Token聚合平台 | 88api.ai | ¥0.7 / ¥2.1 | — | — | — |
 | Drag API | dragtokens.com | ¥0.8 / ¥2.4 | 支付宝 | ¥1 | — |
 | [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥0.8 / ¥2.4 | 支付宝 | ¥1 | 可开 |
 | SoleAPI | soleapi.com | ¥0.8 / ¥2.4 | — | — | — |
@@ -151,7 +153,6 @@
 | Kuaipao API | kuaipao.pro | ¥1 / ¥3 | — | — | — |
 | x-llm | x-llm.net | ¥1 / ¥3 | 支付宝 | — | — |
 | 不吃坤肉 | img.yunfei.best | ¥1 / ¥3 | — | — | — |
-| 灵算 | lingsuan.top | ¥1 / ¥3 | — | — | — |
 | DGB 公益站 | freeapi.dgbmc.top | ¥1.07 / ¥1.6 | — | — | — |
 | CDNAI | cdnai.org | ¥1.18 / ¥3.53 | — | — | — |
 | 12API | api.12ai.org | ¥1.2 / ¥3.6 | — | — | — |
@@ -192,6 +193,7 @@
 | ToAPIs | toapis.cn | ¥2.67 / ¥8 | — | — | — |
 | 三头牛 | 36niu.com | ¥2.67 / ¥8 | 微信 | ¥7 | 可开 |
 | 起源Gateway | gateway.qiorigin.com | ¥2.67 / ¥8 | — | — | — |
+| 88API-Token聚合平台 | 88api.ai | ¥2.8 / ¥8.4 | — | — | — |
 | Lumda AI | lumdatech.com | ¥2.8 / ¥8.4 | — | — | — |
 | YCY API | ycyapi.cn | ¥3 / ¥6 | — | — | — |
 | MoleAPI | home.moleapi.com | ¥4 / ¥12 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
@@ -217,13 +219,13 @@
 | 27API | 27api.com | ¥15 / ¥90 | — | ¥1 | — |
 | 元衡 API | meta-api.vip | ¥16.5 / ¥49.5 | — | — | — |
 | 小红马AIGS | aigs.cc | ¥16.56 / ¥49.68 | — | — | — |
-| Neco Api | api.sbbbbbbbbb.xyz | ¥16.67 / ¥40.01 | — | — | — |
 | OmniaKey | omniakey.com | ¥21.34 / ¥64.01 | 支付宝 / Stripe | ¥5 | 可开 |
 | V-API | api.vveai.com | ¥26.67 / ¥80.01 | — | — | — |
 | 睿库API | rkapi.com | ¥26.67 / ¥80.01 | — | — | — |
 | 知界API | zjapi.com | ¥26.67 / ¥80.01 | — | — | — |
 | Sublyx | sublyx.org | ¥30 / ¥150.02 | — | — | — |
 | Dualseason API | dualseason.com | ¥36.75 / ¥36.75 | — | — | — |
+| Neco Api | api.sbbbbbbbbb.xyz | ¥66.68 / ¥200.03 | — | — | — |
 | 烁 | elysiver.h-e.top | ¥66.68 / ¥200.03 | — | — | — |
 | Clodex | clodex.xyz | ¥75 / ¥75 | — | — | — |
 
@@ -243,10 +245,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 199 家里，支付宝能充 36 家、写明能开发票 33 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 201 家里，支付宝能充 36 家、写明能开发票 33 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[Grok中转站推荐：190+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[Grok中转站推荐：200+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-02</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-03</sub>

@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-02 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-03 更新</sub>
 
 | 站名 | 域名 | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -38,8 +38,10 @@
 | 飞速API | flyapi.pro | ¥0.45 / ¥2.25 | — | — | — |
 | BudgetAI | budgetai.cc | ¥0.54 / ¥2.7 | 支付宝 / 加密货币 | $10 | 可开 |
 | 璃梦API | api.hakanaiktn.com | ¥0.6 / ¥3 | — | — | — |
+| 嘀嘀嘀 AI | dddai.dev | ¥0.676 / ¥3.38 | — | — | — |
 | 可乐AI | code28.ccwu.cc | ¥0.737 / ¥3.69 | — | — | — |
 | Helstare | api.star-mc.top | ¥0.8 / ¥4 | — | — | — |
+| ergouzi | ergouzi.life | ¥0.822 / ¥4.11 | — | — | — |
 | UnoRouter | unorouter.com | ¥0.894 / ¥4.47 | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 | — |
 | KiosAPI | kiosapi.com | ¥0.9 / ¥4.5 | — | — | — |
 | OpenLux | openlux.ai | ¥0.9 / ¥4.5 | — | — | — |
@@ -48,11 +50,10 @@
 | GINKA API | api.ginka.cloud | ¥1 / ¥5 | — | — | — |
 | cloudroute | cloudroute.si | ¥1.1 / ¥5.5 | — | — | — |
 | Jasper | api.yjs.im | ¥1.2 / ¥6 | — | — | — |
-| 哈基米biu | o10.top | ¥1.2 / ¥6 | — | — | — |
 | 芒果ai | ai.mggoo.com | ¥1.2 / ¥6 | — | — | — |
-| VideoCaptioner API | videocaptioner.cn | ¥1.35 / ¥6.75 | — | — | — |
 | Krisphyn API | api.krisphyn.cc | ¥1.4 / ¥7 | — | — | — |
 | 老喵AI | laomiaoai.com | ¥1.4 / ¥7 | — | — | — |
+| VideoCaptioner API | videocaptioner.cn | ¥1.44 / ¥7.2 | — | — | — |
 | 小水管 | api.pie-xian.com | ¥1.5 / ¥7.5 | — | — | — |
 | Code-Plan（内部站点） | o-ai.me | ¥1.6 / ¥8 | — | — | — |
 | 华龙算力 | hualong.online | ¥1.6 / ¥8 | — | — | 可开 |
@@ -69,11 +70,11 @@
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥2 / ¥10 | — | ¥1 | 可开 |
 | Longevity API | ai.wormholexyz.xyz | ¥2.34 / ¥11.71 | — | — | — |
 | TokenSOS | tokensos.net | ¥2.4 / ¥12 | — | — | — |
+| 哈基米biu | o10.top | ¥2.4 / ¥12 | — | — | — |
 | 山水AI | shanshuiapi.com | ¥2.4 / ¥12 | 易支付 | ¥1 | — |
 | 风乾API | api.200395.xyz | ¥2.4 / ¥12 | — | — | — |
 | MartLLM | martllm.com | ¥2.46 / ¥12.6 | — | — | — |
 | 555 | 555aiapi.com | ¥2.6 / ¥13 | — | — | — |
-| 嘀嘀嘀 AI | dddai.dev | ¥2.94 / ¥14.71 | — | — | — |
 | AutoRouter | autorouter.top | ¥3 / ¥15 | — | — | — |
 | CodingRouter | api.codingrouter.ai | ¥3 / ¥15 | Stripe | ¥10 | — |
 | DragonAPI | dragon3api.com | ¥3 / ¥15 | — | — | — |
@@ -81,6 +82,7 @@
 | LaneAI | api.laneai.dev | ¥3 / ¥15 | — | — | — |
 | ZeroCat | zero.cat | ¥3 / ¥15 | — | — | — |
 | ZhenZhen AI | seedance.nz | ¥3 / ¥45 | — | — | — |
+| 云枢 API | nextpro.top | ¥3 / ¥15 | — | — | — |
 | 2Y API | yyapis.com | ¥4 / ¥20 | — | — | — |
 | Flux | tryflux.net | ¥4 / ¥20 | — | — | — |
 | Meinianda AI | meinianda.top | ¥4 / ¥20 | — | — | — |
@@ -90,7 +92,6 @@
 | nexfaro 探索科技 | nexfaro.com | ¥4 / ¥20 | — | — | — |
 | Openai_ | aiooapi.com | ¥4 / ¥20 | — | — | — |
 | Telangpu API | telangpuapi.com | ¥4 / ¥20 | — | — | — |
-| 云枢 API | nextpro.top | ¥4 / ¥20 | — | — | — |
 | 深空 API | xkrelay.com | ¥4 / ¥20 | — | — | — |
 | 菜鸟AI | buddybackend.cloud | ¥4 / ¥20 | — | — | — |
 | OmniaKey | omniakey.com | ¥4 / ¥20 | 支付宝 / Stripe | ¥5 | 可开 |
@@ -108,7 +109,6 @@
 | 星链 AI | aixlau.me | ¥6 / ¥30 | haozpay / nineplus / 支付宝 | ¥10 | — |
 | 观天 | guantian.vip | ¥6 / ¥30 | — | — | — |
 | MoleAPI | home.moleapi.com | ¥6 / ¥30 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
-| 灵算 | lingsuan.top | ¥6.3 / ¥31.5 | — | — | — |
 | Bot Compute Fabric | botcf.com | ¥6.6 / ¥33 | — | — | 可开 |
 | MagicPic | llm.magicpic.art | ¥6.8 / ¥34 | — | — | — |
 | DX API | api.dxlingxiapi.top | ¥7 / ¥35 | — | — | — |
@@ -121,6 +121,7 @@
 | Lumda AI | lumdatech.com | ¥10 / ¥50 | — | — | — |
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | packyapi.ai | ¥10 / ¥50 | 信用卡 / App | ¥100 | 可开 |
 | WAWA ZZ API | wawazz.xyz | ¥10 / ¥50 | — | — | 可开 |
+| Zeus-API | zeusnorun.com | ¥10 / ¥50 | 易支付 | ¥1 | — |
 | 刀刀刀 | codexapis.com | ¥10 / ¥50 | Stripe / 信用卡 | — | — |
 | FlyRouter | flyrouter.ai | ¥10 / ¥50.01 | — | — | — |
 | ooioo | ooioo.work | ¥10.5 / ¥52.5 | — | — | — |
@@ -194,10 +195,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 154 家里，支付宝能充 27 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 155 家里，支付宝能充 27 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：150+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-02</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-03</sub>

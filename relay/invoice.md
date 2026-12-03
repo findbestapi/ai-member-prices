@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-02 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-03 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -74,7 +74,6 @@
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | api.ikuncode.cc | — | ¥1.6 / ¥8 | ¥2.1 / ¥10.5 | 支付宝 / 微信 | ¥1 |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | — | ¥1.8 / ¥9 | ¥6.6 / ¥33 | 支付宝 / 微信 | ¥50 |
 | BootToken | boottoken.com | — | ¥2.4 / ¥12 | ¥24.75 / ¥123.75 | 支付宝 / 微信 | ¥10 |
-| Poixe AI | poixe.com | — | ¥13.34 / ¥66.68 | ¥6.24 / ¥31.2 | 支付宝 / 信用卡 | ¥5 |
 | 无限API | infai.cc | — | ¥16 / ¥80 | ¥4.5 / ¥22.5 | 支付宝 / 微信 | — |
 | 聚星AI | juxingai.xyz | — | — | ¥7.7 / ¥38.5 | 支付宝 / 微信 | ¥10 |
 | [大肘子](https://www.findbestapi.com/site/api-dzzi-ai/) | api.dzzi.ai | — | — | — | — | — |
@@ -97,4 +96,4 @@
 
 网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-02</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-03</sub>
