@@ -10,7 +10,6 @@
 
 | 站名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.011 / ¥0.046 | ¥0.064 / ¥0.192 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | ¥0.494 / ¥1.98 | ¥4.45 / ¥13.34 | 支付宝 / 信用卡 | ¥7 | 可开 | [去官网](https://www.findbestapi.com/go/runapi-co/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | 信用卡 / App | ¥100 | 可开 | [去官网](https://www.findbestapi.com/go/packyapi-com/) |
@@ -20,17 +19,17 @@
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | ¥1.4 / ¥5.6 | — | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/cctq/) |
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | ¥1.91 / ¥7.62 | ¥8.57 / ¥25.72 | 微信 | ¥7 | — | [去官网](https://www.findbestapi.com/go/cooper-api-com/) |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | ¥2 / ¥8 | ¥9 / ¥27 | 支付宝 / USDT | ¥10 | 可开 | [去官网](https://www.findbestapi.com/go/sssaicode-com/) |
+| [LinksAPI](https://www.findbestapi.com/site/linksapi/) | ¥3 / ¥12 | ¥13.5 / ¥40.5 | 支付宝 / 微信 / Stripe | ¥1 | — | [去官网](https://www.findbestapi.com/go/linksapi/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-03 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-04 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
 | Kedaya AI 中转站 | kedaya.ai | ¥0.004 / ¥0.013 | ¥0.092 / ¥0.277 | — | — | — |
 | UNIKEY | getunikey.ai | ¥0.008 / ¥0.032 | ¥0.087 / ¥0.174 | — | — | — |
 | 高效中转站 | sub2.de5.net | ¥0.009 / ¥0.026 | ¥0.009 / ¥0.017 | 易支付 / 支付宝 | ¥1 | — |
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.011 / ¥0.046 | ¥0.064 / ¥0.192 | — | — | — |
 | MiloRouter | milorouter.com | ¥0.015 / ¥0.06 | ¥0.066 / ¥0.198 | — | $1 | — |
 | 飞速API | flyapi.pro | ¥0.015 / ¥0.06 | ¥0.174 / ¥0.348 | — | — | — |
 | Moyuu | moyuu.cc | ¥0.015 / ¥0.045 | ¥4.05 / ¥12.15 | — | — | — |
@@ -246,10 +245,10 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 **怎么挑 DeepSeek 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 206 家里，支付宝能充 29 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 205 家里，支付宝能充 29 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[DeepSeek中转站推荐：200+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-03</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-04</sub>
