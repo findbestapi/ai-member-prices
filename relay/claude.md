@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-05 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-06 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Sonnet 5.5 | Claude Fable 5.1 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -213,6 +213,7 @@
 | Telangpu API | telangpuapi.com | ¥2.08 / ¥10.4 | ¥4.16 / ¥20.8 | ¥1.04 / ¥5.2 | — | — | — | — |
 | Global AI | globalai.vip | ¥2.2 / ¥11 | ¥4.4 / ¥22 | ¥1.1 / ¥5.5 | ¥5.5 / ¥27.5 | 支付宝 | ¥1 | — |
 | To-Tokens | totokens.cc | ¥2.2 / ¥11 | ¥4.4 / ¥22 | ¥1.1 / ¥5.5 | ¥5.5 / ¥27.5 | 易支付 | ¥10 | — |
+| Yourapi | yourapi.cn | ¥2.4 / ¥12 | ¥4.8 / ¥24 | ¥1.2 / ¥6 | ¥6 / ¥30 | — | — | — |
 | 4Router | 4router.net | ¥2.4 / ¥12 | ¥4.8 / ¥24 | ¥1.2 / ¥6 | ¥12 / ¥60 | — | — | — |
 | 卡皮巴拉API | kapibala.asia | ¥2.4 / ¥12 | ¥4.8 / ¥24 | ¥4 / ¥20 | ¥6 / ¥30 | 支付宝 | ¥3 | 可开 |
 | [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥2.4 / ¥12 | ¥4.8 / ¥24 | — | ¥6 / ¥30 | — | — | 可开 |
@@ -402,10 +403,10 @@
 
 **怎么挑 Claude 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 358 家里，支付宝能充 80 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 359 家里，支付宝能充 80 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Claude中转站推荐：350+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-05</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-06</sub>

@@ -29,7 +29,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-05 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-06 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.2 Astra | GPT-6.1 Sol | GPT-6 Astra | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -77,6 +77,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | Kedaya AI 中转站 | kedaya.ai | ¥0.32 / ¥1.6 | ¥1.28 / ¥6.4 | — | — | — | — | — |
 | [jojocode](https://www.findbestapi.com/site/jojocode/) | jojocode.com | ¥0.34 / ¥1.7 | ¥1.36 / ¥6.8 | ¥0.34 / ¥1.7 | ¥1.7 / ¥8.5 | Stripe | — | — |
 | SHUAI API | api.shuaiapi.com | ¥0.34 / ¥1.7 | ¥1.36 / ¥6.8 | ¥0.34 / ¥1.7 | ¥1.7 / ¥8.5 | — | — | — |
+| Yourapi | yourapi.cn | ¥0.35 / ¥1.75 | ¥1.4 / ¥7 | ¥0.35 / ¥1.75 | ¥1.75 / ¥8.75 | — | — | — |
 | Muze AI | api.muzeai.top | ¥0.36 / ¥1.8 | ¥1.44 / ¥7.2 | — | — | — | — | — |
 | [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.36 / ¥1.8 | ¥1.38 / ¥6.88 | ¥0.36 / ¥1.8 | ¥1.72 / ¥8.6 | — | — | — |
 | TK API | tkapi.cc.cd | ¥0.39 / ¥1.95 | ¥0.72 / ¥3.6 | ¥0.39 / ¥0.585 | ¥0.9 / ¥4.5 | 易支付 / 支付宝 / 微信 | ¥10 | — |
@@ -183,10 +184,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 **怎么挑 Codex 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 133 家里，支付宝能充 40 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 134 家里，支付宝能充 40 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Codex中转站推荐：130+家Codex线路价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/codex/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-05</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-06</sub>
