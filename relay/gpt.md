@@ -29,7 +29,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-06 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.2 Astra | GPT-6.1 Sol | GPT-6 Astra | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -260,7 +260,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | Ofapp API | api.ofapp.cn | ¥1 / ¥5 | ¥4 / ¥20 | ¥1 / ¥5 | ¥5 / ¥25 | 支付宝 | ¥1 | — |
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | packyapi.ai | ¥1 / ¥5 | ¥4 / ¥20 | ¥1 / ¥5 | ¥5 / ¥25 | 信用卡 / App | ¥100 | 可开 |
 | 苏粹 | yh.m7ai.com | ¥1 / ¥5 | ¥4 / ¥20 | ¥1 / ¥5 | ¥5 / ¥25 | — | — | — |
-| 维塔斯 AI | aiwts.com | ¥1 / ¥5 | ¥8 / ¥40 | ¥2 / ¥10 | ¥8 / ¥40 | 支付宝 / 微信 | ¥10 | 可开 |
+| 维塔斯 AI | dmapi.ai | ¥1 / ¥5 | ¥8 / ¥40 | ¥2 / ¥10 | ¥8 / ¥40 | 支付宝 / 微信 | ¥10 | 可开 |
 | USA-零 | usa0.top | ¥1 / ¥5 | — | ¥1 / ¥1.5 | — | 易支付 | ¥1 | — |
 | XINX | xinx.best | ¥1 / ¥5 | — | ¥1 / ¥1.5 | — | 易支付 | ¥10 | — |
 | 沃可思 | vvvox.ink | ¥1 / ¥5 | — | ¥1 / ¥1.5 | — | — | ¥1 | — |
@@ -399,4 +399,4 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 网页版：[GPT中转站推荐：340+家OpenAI中转站价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gpt/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-06</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>

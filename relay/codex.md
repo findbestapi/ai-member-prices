@@ -29,7 +29,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-06 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.2 Astra | GPT-6.1 Sol | GPT-6 Astra | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -145,7 +145,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | NaMax | namax.ai | ¥2 / ¥10 | — | ¥2 / ¥3 | — | 易支付 / 微信 | ¥1 | — |
 | xfastapi | xfastapi.ai | ¥2 / ¥10 | — | ¥2 / ¥3 | — | airwallex / antom / USDT | ¥30 | — |
 | [TimiCC](https://www.findbestapi.com/site/timicc-com/) | timicc.com | ¥2 / ¥10 | ¥8 / ¥40.01 | ¥2 / ¥10 | ¥10 / ¥50.01 | — | — | — |
-| 维塔斯 AI | aiwts.com | ¥2.1 / ¥10.5 | ¥16.8 / ¥84 | ¥4.2 / ¥21 | ¥16.8 / ¥84 | 支付宝 / 微信 | ¥10 | 可开 |
+| 维塔斯 AI | dmapi.ai | ¥2.1 / ¥10.5 | ¥16.8 / ¥84 | ¥4.2 / ¥21 | ¥16.8 / ¥84 | 支付宝 / 微信 | ¥10 | 可开 |
 | 枢码AI | hubcodex.fun | ¥2.4 / ¥12 | — | ¥3 / ¥4.5 | — | 易支付 | ¥1 | 可开 |
 | [Codeagent API](https://www.findbestapi.com/site/codeagent-cloud/) | codeagent.cloud | ¥3.2 / ¥16 | ¥12.8 / ¥64 | ¥3.2 / ¥16 | ¥16 / ¥80 | — | — | — |
 | FlyRouter | flyrouter.ai | ¥3.33 / ¥16.67 | ¥13.34 / ¥66.68 | — | — | — | — | — |
@@ -190,4 +190,4 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 网页版：[Codex中转站推荐：130+家Codex线路价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/codex/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-06</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>

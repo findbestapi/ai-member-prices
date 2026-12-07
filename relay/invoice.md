@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-03 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -60,7 +60,7 @@
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥0.8 / ¥4 | ¥2.8 / ¥14 | — | 支付宝 / USDT | ¥10 |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥0.983 / ¥4.91 | ¥3.11 / ¥15.56 | ¥2.1 / ¥10.5 | 支付宝 / 信用卡 | ¥7 |
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | packyapi.ai | ¥1 / ¥5 | ¥3.2 / ¥16 | ¥21 / ¥105 | 信用卡 / App | ¥100 |
-| 维塔斯 AI | aiwts.com | ¥1 / ¥5 | ¥4 / ¥20 | ¥2 / ¥10 | 支付宝 / 微信 | ¥10 |
+| 维塔斯 AI | dmapi.ai | ¥1 / ¥5 | ¥4 / ¥20 | ¥2 / ¥10 | 支付宝 / 微信 | ¥10 |
 | ZIVV | zivv.pro | ¥1 / ¥5 | ¥5.2 / ¥26 | — | 支付宝 / 微信 / USDT / USDC | ¥5 |
 | [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | — | — |
 | OmniaKey | omniakey.com | ¥1.2 / ¥6 | ¥7.47 / ¥37.34 | ¥10.67 / ¥53.34 | 支付宝 / Stripe | ¥5 |
@@ -96,4 +96,4 @@
 
 网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-03</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>

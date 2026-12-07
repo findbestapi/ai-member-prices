@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-05 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -126,7 +126,6 @@
 | 可乐AI | code28.ccwu.cc | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | — | — | — |
 | apikl.ai | apikl.ai | ¥0.5 / ¥2 | ¥2.31 / ¥6.93 | — | — | 可开 |
 | STA1N API | cdn.sta1n.cn | ¥0.5 / ¥2 | ¥3.6 / ¥10.8 | — | — | — |
-| GoAI | goai.im | ¥0.5 / ¥1 | ¥6 / ¥12 | Stripe / 易支付 | ¥1 | — |
 | FlyRouter | flyrouter.ai | ¥0.5 / ¥2 | ¥2.2 / ¥6.6 | — | — | — |
 | ooioo | ooioo.work | ¥0.525 / ¥2.1 | ¥2.31 / ¥6.93 | — | — | — |
 | 佛爷API | 988665.xyz | ¥0.533 / ¥2.13 | ¥2.4 / ¥7.2 | — | — | — |
@@ -171,7 +170,7 @@
 | Code-Plan（内部站点） | o-ai.me | ¥1 / ¥4 | ¥4.5 / ¥13.5 | — | — | — |
 | Easy API | api.shqbb.com | ¥1 / ¥4 | ¥4.5 / ¥13.5 | — | — | — |
 | Nova AI | 2api.novai.su | ¥1 / ¥4 | ¥4.5 / ¥13.5 | — | — | — |
-| 维塔斯 AI | aiwts.com | ¥1 / ¥4 | ¥4.5 / ¥9 | 支付宝 / 微信 | ¥10 | 可开 |
+| 维塔斯 AI | dmapi.ai | ¥1 / ¥4 | ¥4.5 / ¥9 | 支付宝 / 微信 | ¥10 | 可开 |
 | Zeus-API | zeusnorun.com | ¥1 / ¥4 | — | 易支付 | ¥1 | — |
 | OmniaKey | omniakey.com | ¥1 / ¥4 | ¥2.9 / ¥5.8 | 支付宝 / Stripe | ¥5 | 可开 |
 | YCY API | ycyapi.cn | ¥1 / ¥3 | — | — | — | — |
@@ -246,10 +245,10 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 **怎么挑 DeepSeek 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 206 家里，支付宝能充 29 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 205 家里，支付宝能充 29 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[DeepSeek中转站推荐：200+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-05</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>

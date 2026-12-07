@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-06 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Sonnet 5.5 | Claude Fable 5.1 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -252,7 +252,7 @@
 | aixj | aixj.vip | ¥3.6 / ¥18 | ¥44 / ¥220 | ¥11 / ¥55 | ¥55 / ¥275 | — | ¥1 | — |
 | For API | foropencode.com | ¥3.8 / ¥19 | ¥7.6 / ¥38 | ¥1.9 / ¥9.5 | ¥9.5 / ¥47.5 | 支付宝 | — | — |
 | AIAPI World | aiapi.world | ¥3.99 / ¥19.93 | ¥6.38 / ¥31.89 | ¥1.99 / ¥9.96 | ¥7.97 / ¥39.86 | — | — | — |
-| 维塔斯 AI | aiwts.com | ¥4 / ¥20 | ¥6 / ¥30 | ¥3 / ¥15 | ¥5 / ¥25 | 支付宝 / 微信 | ¥10 | 可开 |
+| 维塔斯 AI | dmapi.ai | ¥4 / ¥20 | ¥6 / ¥30 | ¥3 / ¥15 | ¥5 / ¥25 | 支付宝 / 微信 | ¥10 | 可开 |
 | Apilio | apilio.ai | ¥4 / ¥20 | ¥6.4 / ¥32 | ¥1.6 / ¥8 | ¥8 / ¥40 | — | — | — |
 | comfly | ai.comfly.org | ¥4 / ¥20 | ¥6.4 / ¥32 | ¥1.6 / ¥8 | ¥8 / ¥40 | — | — | — |
 | Xyusec API | xyusec.com | ¥4 / ¥20 | ¥8 / ¥40 | ¥1.67 / ¥8.33 | ¥10 / ¥40 | — | — | — |
@@ -409,4 +409,4 @@
 
 网页版：[Claude中转站推荐：350+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-06</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>

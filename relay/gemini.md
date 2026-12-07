@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-06 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Argon | Gemini 4 Carbon | Gemini 3.1 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -154,7 +154,7 @@
 | 哟词元 | yostoken.top | ¥1.8 / ¥9 | — | — | ¥1.2 / ¥7.2 | 易支付 | ¥1 | — |
 | Zerouter | zerouter.ai | ¥1.82 / ¥9.09 | ¥1.21 / ¥6.06 | ¥2.42 / ¥12.12 | — | — | — | — |
 | 云渡 | yundu.lol | ¥1.95 / ¥9.75 | — | — | ¥1.3 / ¥7.8 | 支付宝 / 易支付 / 微信 | ¥10 | — |
-| 维塔斯 AI | aiwts.com | ¥2 / ¥10 | ¥5.25 / ¥26.25 | ¥2 / ¥10 | ¥2 / ¥12 | 支付宝 / 微信 | ¥10 | 可开 |
+| 维塔斯 AI | dmapi.ai | ¥2 / ¥10 | ¥5.25 / ¥26.25 | ¥2 / ¥10 | ¥2 / ¥12 | 支付宝 / 微信 | ¥10 | 可开 |
 | 鱼鱼连线 | yylx.io | ¥2 / ¥10 | ¥2.67 / ¥13.34 | ¥2.67 / ¥13.34 | ¥2.67 / ¥16 | — | — | — |
 | 哈基米 API | lanxiu.cc | ¥2 / ¥10 | — | — | ¥1.33 / ¥8 | — | — | — |
 | 三头牛 | 36niu.com | ¥2 / ¥10 | — | — | — | 微信 | ¥7 | 可开 |
@@ -316,4 +316,4 @@
 
 网页版：[Gemini中转站推荐：260+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-06</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>
