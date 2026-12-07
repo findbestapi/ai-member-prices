@@ -20,7 +20,7 @@
 
 # AI 会员代充价格（每日更新）
 
-> 数据时间：2026-12-05 10:36（北京时间）· 12 个商品 · 204 家店 · 657 条报价
+> 数据时间：2026-12-07 10:38（北京时间）· 12 个商品 · 201 家店 · 678 条报价
 
 ChatGPT、Claude 这些会员，国内没海外卡基本只能代充或买卡密。这个仓库每天把各店在售的报价按商品列一遍，同一档位放在一起比价，并标出交付方式和质保。价格是店铺报价，不是官方定价。
 
@@ -28,20 +28,20 @@ ChatGPT、Claude 这些会员，国内没海外卡基本只能代充或买卡密
 
 | 商品 | 在售店铺 | 代充到自己号最低 | 卡密兑换码最低 |
 |---|---|---|---|
-| [ChatGPT Plus 代充](chatgpt-plus-recharge.md) | 120 | ¥55 | ¥56 |
+| [ChatGPT Plus 代充](chatgpt-plus-recharge.md) | 120 | ¥56 | ¥56 |
 | [ChatGPT Pro 5x 代充](chatgpt-pro-5x.md) | 97 | ¥585 | ¥590 |
-| [ChatGPT Pro 20x 代充](chatgpt-pro-20x.md) | 133 | ¥659 | ¥980 |
-| [Claude Pro 代充](claude-pro.md) | 21 | ¥150 | ¥136.99 |
+| [ChatGPT Pro 20x 代充](chatgpt-pro-20x.md) | 132 | ¥659 | ¥970 |
+| [Claude Pro 代充](claude-pro.md) | 30 | ¥126 | ¥136.99 |
 | [ChatGPT Go 代充](chatgpt-go.md) | 69 | ¥28.37 | ¥28 |
 
 ## 按平台汇总
 
 | 页面 | 在售店铺 | 报价条数 | 含哪些档 |
 |---|---|---|---|
-| [ChatGPT 各档会员](chatgpt-platform.md) | 194 | 461 | ChatGPT Go、ChatGPT Team / 商业版、ChatGPT Plus 代充、ChatGPT Pro 5x、ChatGPT Pro 20x |
-| [Claude 各档会员](claude-platform.md) | 56 | 86 | Claude Pro 月付、Claude Team 高级版、Claude Max 5x、Claude Max 20x |
-| [Gemini 会员](gemini-platform.md) | 76 | 108 | Gemini Pro 代充、Gemini Pro 年付、Google AI Ultra 20x |
-| [拼车 / 共享席位](shared-seats.md) | 70 | 73 | ChatGPT Team / 商业版、Google AI Ultra 20x、ChatGPT Pro 20x、Claude Team 高级版 |
+| [ChatGPT 各档会员](chatgpt-platform.md) | 190 | 447 | ChatGPT Go、ChatGPT Team / 商业版、ChatGPT Plus 代充、ChatGPT Pro 5x、ChatGPT Pro 20x |
+| [Claude 各档会员](claude-platform.md) | 62 | 100 | Claude Pro 月付、Claude Team 高级版、Claude Max 5x、Claude Max 20x |
+| [Gemini 会员](gemini-platform.md) | 84 | 127 | Gemini Pro 年付、Gemini Pro 代充、Google AI Ultra 20x |
+| [拼车 / 共享席位](shared-seats.md) | 53 | 57 | ChatGPT Team / 商业版、Claude Max 5x、Gemini Pro 年付、Google AI Ultra 20x、Claude Max 20x、ChatGPT Pro 20x、Claude Team 高级版 |
 
 ## 表里的卖法
 
@@ -58,4 +58,4 @@ ChatGPT、Claude 这些会员，国内没海外卡基本只能代充或买卡密
 - 价格是各店自己挂的，会随时变；下单前以店铺当前标价为准。
 - 只公开报价，不放出站链接、不放店铺联系方式。
 
-<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2026-12-05 10:36（北京时间）</sub>
+<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2026-12-07 10:38（北京时间）</sub>
