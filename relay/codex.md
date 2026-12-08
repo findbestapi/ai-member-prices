@@ -15,11 +15,11 @@
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | ¥0.2 / ¥1 | ¥0.8 / ¥4 | ¥0.2 / ¥1 | 微信 / USDT | ¥12.5 | 可开 | [去官网](https://www.findbestapi.com/go/api-gpt-ge/) |
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | ¥0.2 / ¥1 | ¥0.8 / ¥4 | ¥2.75 / ¥16.5 | 支付宝 / 微信 / Stripe | ¥1 | — | [去官网](https://www.findbestapi.com/go/linksapi/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.24 / ¥1.2 | ¥0.64 / ¥3.2 | ¥0.24 / ¥1.2 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
+| [H API](https://www.findbestapi.com/site/h-api/) | ¥0.32 / ¥1.6 | ¥1.28 / ¥6.4 | — | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [jojocode](https://www.findbestapi.com/site/jojocode/) | ¥0.34 / ¥1.7 | ¥1.36 / ¥6.8 | ¥0.34 / ¥1.7 | Stripe | — | — | [去官网](https://www.findbestapi.com/go/jojocode/) |
 | [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.36 / ¥1.8 | ¥1.38 / ¥6.88 | ¥0.36 / ¥1.8 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.4 / ¥2 | 支付宝 | ¥10 | 可开 | [去官网](https://www.findbestapi.com/go/bytecatcode-org/) |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.4 / ¥2 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/cctq/) |
-| [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.4 / ¥2 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/linkapi-ai/) |
 
 ## 会员和中转哪个划算
 
@@ -29,7 +29,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.2 Astra | GPT-6.1 Sol | GPT-6 Astra | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -74,6 +74,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | ApiPorter | apiporter.cn | ¥0.3 / ¥1.5 | ¥2.4 / ¥12 | ¥0.3 / ¥1.5 | ¥3 / ¥15 | — | — | — |
 | TokenSOS | tokensos.net | ¥0.32 / ¥1.6 | ¥1.28 / ¥6.4 | ¥0.32 / ¥1.6 | ¥1.6 / ¥8 | — | — | — |
 | 璃梦API | api.hakanaiktn.com | ¥0.32 / ¥1.6 | ¥1.28 / ¥6.4 | ¥0.32 / ¥1.6 | ¥1.6 / ¥8 | — | — | — |
+| [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥0.32 / ¥1.6 | ¥1.28 / ¥6.4 | — | — | 支付宝 | ¥1 | 可开 |
 | Kedaya AI 中转站 | kedaya.ai | ¥0.32 / ¥1.6 | ¥1.28 / ¥6.4 | — | — | — | — | — |
 | [jojocode](https://www.findbestapi.com/site/jojocode/) | jojocode.com | ¥0.34 / ¥1.7 | ¥1.36 / ¥6.8 | ¥0.34 / ¥1.7 | ¥1.7 / ¥8.5 | Stripe | — | — |
 | SHUAI API | api.shuaiapi.com | ¥0.34 / ¥1.7 | ¥1.36 / ¥6.8 | ¥0.34 / ¥1.7 | ¥1.7 / ¥8.5 | — | — | — |
@@ -87,6 +88,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | Factory.pub | factory.pub | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.4 / ¥2 | ¥2 / ¥10 | — | — | — |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | linkapi.ai | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.4 / ¥2 | ¥2 / ¥10 | 支付宝 / 微信 | ¥1 | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.4 / ¥2 | ¥2 / ¥10 | 支付宝 / 微信 | ¥1 | 可开 |
+| 小丁AI | xdcn.top | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.5 / ¥2.5 | ¥2.5 / ¥12.5 | 支付宝 | ¥1 | 可开 |
 | MZLynk | mzlynk.top | ¥0.4 / ¥2 | ¥1.6 / ¥8 | — | — | — | — | — |
 | RPG8 | api.rpg8.cn | ¥0.4 / ¥2 | ¥1.6 / ¥8 | — | — | — | — | — |
 | Codex For | blackaicoding.com | ¥0.42 / ¥2.1 | ¥1.68 / ¥8.41 | ¥0.42 / ¥2.1 | ¥2.1 / ¥10.51 | 易支付 | ¥1 | — |
@@ -95,7 +97,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | NowCoding - 即刻编码 | nowcoding.ai | ¥0.5 / ¥2.5 | ¥2 / ¥10 | ¥0.5 / ¥2.5 | ¥2.5 / ¥12.5 | — | — | — |
 | xiaojing | open.xiaojingai.com | ¥0.5 / ¥2.5 | ¥2 / ¥10 | ¥0.5 / ¥2.5 | ¥2.5 / ¥12.5 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
 | 乾行AI | qianxing.pro | ¥0.5 / ¥2.5 | ¥2 / ¥10 | ¥0.5 / ¥2.5 | ¥2.5 / ¥12.5 | 支付宝 | — | — |
-| 小丁AI | xdcn.top | ¥0.5 / ¥2.5 | ¥2 / ¥10 | ¥0.5 / ¥2.5 | ¥2.5 / ¥12.5 | 支付宝 | ¥1 | — |
 | Zeus-API | zeusnorun.com | ¥0.5 / ¥2.5 | ¥2 / ¥10 | ¥2.5 / ¥3.75 | — | 易支付 | ¥1 | — |
 | SpacetimeAI | spacetimeai.cc | ¥0.54 / ¥2.7 | ¥2.16 / ¥10.8 | ¥0.54 / ¥2.7 | ¥2.7 / ¥13.5 | — | — | 可开 |
 | CDNAI | cdnai.org | ¥0.588 / ¥2.94 | ¥2.35 / ¥11.77 | — | — | — | — | — |
@@ -146,16 +147,14 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | xfastapi | xfastapi.ai | ¥2 / ¥10 | — | ¥2 / ¥3 | — | airwallex / antom / USDT | ¥30 | — |
 | [TimiCC](https://www.findbestapi.com/site/timicc-com/) | timicc.com | ¥2 / ¥10 | ¥8 / ¥40.01 | ¥2 / ¥10 | ¥10 / ¥50.01 | — | — | — |
 | 维塔斯 AI | dmapi.ai | ¥2.1 / ¥10.5 | ¥16.8 / ¥84 | ¥4.2 / ¥21 | ¥16.8 / ¥84 | 支付宝 / 微信 | ¥10 | 可开 |
-| 枢码AI | hubcodex.fun | ¥2.4 / ¥12 | — | ¥3 / ¥4.5 | — | 易支付 | ¥1 | 可开 |
+| 枢码AI | hubcodex.fun | ¥2.4 / ¥12 | ¥9.6 / ¥48 | ¥3 / ¥4.5 | — | 易支付 | ¥1 | 可开 |
 | [Codeagent API](https://www.findbestapi.com/site/codeagent-cloud/) | codeagent.cloud | ¥3.2 / ¥16 | ¥12.8 / ¥64 | ¥3.2 / ¥16 | ¥16 / ¥80 | — | — | — |
 | FlyRouter | flyrouter.ai | ¥3.33 / ¥16.67 | ¥13.34 / ¥66.68 | — | — | — | — | — |
 | ccgo | ccgoai.club | ¥5 / ¥25 | — | ¥5 / ¥7.5 | — | 支付宝 / xunhupay / 微信 | ¥1 | — |
 | APIYI | api.apiyi.com | ¥6.67 / ¥33.34 | ¥26.67 / ¥133.35 | ¥6.67 / ¥33.34 | ¥33.34 / ¥166.69 | — | — | — |
 | Qiny API | openai.chatnewai.com | ¥6.67 / ¥33.34 | ¥26.67 / ¥133.35 | ¥6.67 / ¥33.34 | ¥33.34 / ¥166.69 | — | — | — |
-| aixj | aixj.vip | ¥7 / ¥35 | — | ¥7 / ¥10.5 | — | — | ¥1 | — |
 | momoAPICodex | momoai.asia | ¥8 / ¥40 | — | ¥8 / ¥12 | — | 易支付 / Stripe | ¥1 | — |
 | Xiamiapi | xiamiapi.xyz | ¥12 / ¥60 | ¥48 / ¥240 | ¥12 / ¥60 | ¥60 / ¥300 | — | — | — |
-| HeyRoute | heyroute.ai | ¥20 / ¥100.01 | ¥80.01 / ¥400.06 | ¥20 / ¥100.01 | ¥100.01 / ¥500.07 | — | — | — |
 | Portdan AI | portdan.com | ¥21.9 / ¥109.5 | — | ¥21.9 / ¥32.85 | — | airwallex | ¥1 | — |
 | 睿库API | rkapi.com | ¥26.67 / ¥133.35 | ¥106.68 / ¥533.41 | ¥26.67 / ¥133.35 | ¥133.35 / ¥666.76 | — | — | — |
 | 知界API | zjapi.com | ¥26.67 / ¥133.35 | ¥106.68 / ¥533.41 | ¥26.67 / ¥133.35 | ¥133.35 / ¥666.76 | — | — | — |
@@ -184,10 +183,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 **怎么挑 Codex 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 134 家里，支付宝能充 40 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 133 家里，支付宝能充 41 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Codex中转站推荐：130+家Codex线路价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/codex/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>

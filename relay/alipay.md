@@ -12,10 +12,10 @@
 |---|---|---|---|---|---|---|---|
 | [云影 API](https://www.findbestapi.com/site/yyapi-cloud/) | ¥0.16 / ¥0.8 | ¥0.6 / ¥3 | ¥2.1 / ¥10.5 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/yyapi-cloud/) |
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | ¥0.2 / ¥1 | ¥0.95 / ¥4.75 | ¥2.44 / ¥12.19 | 支付宝 / 微信 / Stripe | ¥1 | — | [去官网](https://www.findbestapi.com/go/linksapi/) |
-| [H API](https://www.findbestapi.com/site/h-api/) | ¥0.36 / ¥1.8 | ¥1.2 / ¥6 | ¥0.675 / ¥3.38 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
-| [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.4 / ¥2 | ¥1.16 / ¥5.79 | ¥3 / ¥15 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
-| [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.75 / ¥3.75 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
+| [H API](https://www.findbestapi.com/site/h-api/) | ¥0.32 / ¥1.6 | ¥1.2 / ¥6 | ¥2.1 / ¥10.5 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
+| [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.4 / ¥2 | ¥1.16 / ¥5.79 | ¥1.6 / ¥8 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | ¥0.4 / ¥2 | ¥2 / ¥10 | ¥0.945 / ¥4.72 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/linkapi-ai/) |
+| [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥0.4 / ¥2 | ¥2 / ¥10 | ¥2.4 / ¥12 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | ¥0.4 / ¥2 | ¥6 / ¥30 | — | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/cctq/) |
 | [boxying](https://www.findbestapi.com/site/boxying/) | ¥0.6 / ¥3 | ¥1.2 / ¥6 | — | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/boxying/) |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | — | ¥1.6 / ¥8 | ¥2.1 / ¥10.5 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/api-ikuncode-cc/) |
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -33,15 +33,15 @@
 | AI 搬运工 | aimover.cc | ¥0.17 / ¥0.85 | ¥0.32 / ¥1.6 | — | ¥1 | 可开 |
 | MorphAPI | aidjapi.top | ¥0.18 / ¥0.9 | ¥0.48 / ¥2.4 | ¥0.375 / ¥1.88 | ¥1 | — |
 | Kun-Api | kunkun666.com | ¥0.2 / ¥1 | ¥0.12 / ¥0.6 | — | ¥1 | — |
-| 小丁AI | xdcn.top | ¥0.2 / ¥1 | ¥0.6 / ¥3 | ¥0.75 / ¥3.75 | ¥1 | — |
+| 小丁AI | xdcn.top | ¥0.2 / ¥1 | ¥0.6 / ¥3 | ¥1.5 / ¥7.5 | ¥1 | 可开 |
 | 高效中转站 | sub2.de5.net | ¥0.2 / ¥1 | ¥0.8 / ¥4 | ¥0.6 / ¥3 | ¥1 | — |
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | linksapi.cn | ¥0.2 / ¥1 | ¥0.95 / ¥4.75 | ¥2.44 / ¥12.19 | ¥1 | — |
 | Drag API | dragtokens.com | ¥0.3 / ¥1.5 | ¥4.6 / ¥23 | ¥0.375 / ¥1.88 | ¥1 | — |
-| [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥0.36 / ¥1.8 | ¥1.2 / ¥6 | ¥0.675 / ¥3.38 | ¥1 | 可开 |
-| [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥0.4 / ¥2 | ¥1.16 / ¥5.79 | ¥3 / ¥15 | ¥1 | 可开 |
+| [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥0.32 / ¥1.6 | ¥1.2 / ¥6 | ¥2.1 / ¥10.5 | ¥1 | 可开 |
+| [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥0.4 / ¥2 | ¥1.16 / ¥5.79 | ¥1.6 / ¥8 | ¥1 | 可开 |
 | OneChats | chatapi.onechats.top | ¥0.4 / ¥2 | ¥0.8 / ¥4 | ¥0.6 / ¥3 | ¥1 | — |
-| [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥0.75 / ¥3.75 | ¥1 | 可开 |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | linkapi.ai | ¥0.4 / ¥2 | ¥2 / ¥10 | ¥0.945 / ¥4.72 | ¥1 | — |
+| [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥0.4 / ¥2 | ¥2 / ¥10 | ¥2.4 / ¥12 | ¥1 | 可开 |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | cctq.ai | ¥0.4 / ¥2 | ¥6 / ¥30 | — | ¥1 | — |
 | xiaojing | open.xiaojingai.com | ¥0.5 / ¥2.5 | ¥1 / ¥5 | ¥0.75 / ¥3.75 | ¥1 | 可开 |
 | Global AI | globalai.vip | ¥0.5 / ¥2.5 | ¥2.2 / ¥11 | ¥2.4 / ¥12 | ¥1 | — |
@@ -53,10 +53,9 @@
 | Ofapp API | api.ofapp.cn | ¥1 / ¥5 | — | — | ¥1 | — |
 | Taomu | taomu.xyz | ¥1.1 / ¥5.5 | ¥0.48 / ¥2.4 | ¥1.2 / ¥6 | ¥1 | — |
 | 智元API | chaozhiyuanai.com | ¥1.2 / ¥6 | ¥3.2 / ¥16 | — | ¥1 | — |
-| BMCCA | cca.maya.today | ¥2 / ¥10 | ¥4 / ¥20 | — | ¥1 | — |
+| BMCCA | cca.maya.today | ¥2 / ¥10 | ¥4 / ¥20 | ¥6.9 / ¥34.5 | ¥1 | — |
 | Code0.ai | code0.ai | ¥2 / ¥10 | ¥6 / ¥30 | ¥2.25 / ¥11.25 | ¥1 | 可开 |
 | ccgo | ccgoai.club | ¥3.5 / ¥17.5 | ¥6.6 / ¥33 | — | ¥1 | — |
-| Grox | mcgrox.top | ¥10 / ¥50 | ¥4 / ¥20 | ¥6 / ¥30 | ¥1 | — |
 | AI派 | api.aipaibox.com | — | ¥1 / ¥5 | — | ¥1 | — |
 | Square API | api.squarefaceicon.org | — | ¥1 / ¥5 | — | ¥1 | — |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | api.ikuncode.cc | — | ¥1.6 / ¥8 | ¥2.1 / ¥10.5 | ¥1 | 可开 |
@@ -65,7 +64,7 @@
 | 卡皮巴拉API | kapibala.asia | ¥2 / ¥10 | ¥2.4 / ¥12 | — | ¥3 | 可开 |
 | 合聚API | hejuapi.com | ¥0.08 / ¥0.4 | ¥0.6 / ¥3 | ¥0.375 / ¥1.88 | ¥5 | 可开 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥0.24 / ¥1.2 | ¥1.6 / ¥8 | ¥0.45 / ¥2.25 | ¥5 | 可开 |
-| [LinkAI](https://www.findbestapi.com/site/linkai/) | linkai.pics | ¥0.4 / ¥2 | ¥1.2 / ¥6 | ¥0.9 / ¥4.5 | ¥5 | 可开 |
+| [LinkAI](https://www.findbestapi.com/site/linkai/) | linkai.pics | ¥0.4 / ¥2 | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥5 | 可开 |
 | ZIVV | zivv.pro | ¥1 / ¥5 | ¥5.2 / ¥26 | — | ¥5 | 可开 |
 | OmniaKey | omniakey.com | ¥1.2 / ¥6 | ¥7.47 / ¥37.34 | ¥10.67 / ¥53.34 | ¥5 | 可开 |
 | MoleAPI | home.moleapi.com | ¥1.33 / ¥6.67 | ¥8 / ¥40.01 | ¥16 / ¥80.01 | $1（实付¥6.8） | 可开 |
@@ -79,7 +78,7 @@
 | 星链 AI | aixlau.me | ¥0.72 / ¥3.6 | ¥1.68 / ¥8.4 | — | ¥10 | — |
 | island AI Coding | codex789.com | ¥0.8 / ¥4 | ¥0.6 / ¥3 | — | ¥10 | — |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥0.8 / ¥4 | ¥2.8 / ¥14 | — | ¥10 | 可开 |
-| 维塔斯 AI | dmapi.ai | ¥1 / ¥5 | ¥4 / ¥20 | ¥2 / ¥10 | ¥10 | 可开 |
+| 维塔斯 AI | dmapi.ai | ¥1 / ¥5 | ¥4 / ¥20 | ¥4 / ¥20 | ¥10 | 可开 |
 | CoreCode | corecode.live | ¥1.4 / ¥7 | ¥7.6 / ¥38 | — | ¥10 | 可开 |
 | RayinAPI | rayinai.com | ¥1.9 / ¥9.5 | ¥1.2 / ¥6 | ¥2.25 / ¥11.25 | ¥10 | — |
 | 云渡 | yundu.lol | — | ¥2 / ¥10 | ¥1.95 / ¥9.75 | ¥10 | — |
@@ -89,7 +88,7 @@
 | WorldBase.ai | worldbase.ai | — | ¥4 / ¥20 | — | ¥10 | — |
 | LingxiCode | new.050602.xyz | — | ¥7.2 / ¥36 | — | ¥10 | — |
 | 聚星AI | juxingai.xyz | — | — | ¥7.7 / ¥38.5 | ¥10 | 可开 |
-| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥1.2 / ¥6 | ¥20 | 可开 |
+| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥3.6 / ¥18 | ¥20 | 可开 |
 | synterolink | synterolink.com | ¥2 / ¥10 | ¥2 / ¥10 | — | ¥20 | — |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | — | ¥1.8 / ¥9 | ¥6.6 / ¥33 | ¥50 | 可开 |
 | 聪明AI | congmingai.com | ¥0.2 / ¥1 | ¥4 / ¥20 | — | ¥100 | — |
@@ -127,4 +126,4 @@
 
 网页版：[支付宝能充的API中转站 2026：80+ 家起充金额对比](https://findbestapi.github.io/ai-member-prices/relay/alipay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>

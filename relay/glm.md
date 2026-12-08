@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-07 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -63,7 +63,6 @@
 | VBCode.io | vbcode.io | ¥0.8 / ¥2.8 | ¥0.8 / ¥2.8 | — | — | — |
 | x-llm | x-llm.net | ¥0.8 / ¥2.8 | ¥0.8 / ¥2.8 | 支付宝 | — | — |
 | yfcfm | yfcym.top | ¥0.8 / ¥2.8 | ¥0.8 / ¥2.8 | — | — | — |
-| 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.8 / ¥2.8 | ¥0.8 / ¥2.8 | — | ¥1 | 可开 |
 | UnoRouter | unorouter.com | ¥0.832 / ¥2.91 | ¥0.832 / ¥2.61 | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 | — |
 | Tokeness | tokeness.ai | ¥0.84 / ¥2.94 | ¥0.84 / ¥2.64 | — | — | — |
 | 超稳API | apiniuma.com | ¥0.84 / ¥2.94 | ¥0.84 / ¥2.64 | — | — | — |
@@ -99,6 +98,7 @@
 | Pipio | pipio.io | ¥1.6 / ¥5.6 | ¥1.6 / ¥5.6 | — | — | — |
 | 深空 API | xkrelay.com | ¥1.6 / ¥5.6 | ¥1.6 / ¥5.6 | — | — | — |
 | 菜鸟AI | buddybackend.cloud | ¥1.6 / ¥5.6 | ¥1.6 / ¥5.6 | — | — | — |
+| 小丁AI | xdcn.top | ¥1.6 / ¥5.6 | — | 支付宝 | ¥1 | 可开 |
 | apikl.ai | apikl.ai | ¥2 / ¥7 | ¥2 / ¥7 | — | — | 可开 |
 | Flux | tryflux.net | ¥2 / ¥7 | ¥2 / ¥6 | — | — | — |
 | MoleAPI | home.moleapi.com | ¥2.36 / ¥8.25 | ¥2.36 / ¥8.24 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
@@ -117,7 +117,6 @@
 | 旋转智能｜Radius to Core | ai.rtoc.cc | ¥3.2 / ¥11.2 | ¥3.2 / ¥11.2 | — | — | — |
 | CDNAI | cdnai.org | ¥3.36 / ¥11.76 | ¥3.36 / ¥10.56 | — | — | — |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥3.95 / ¥13.83 | ¥3.95 / ¥13.83 | 支付宝 / 信用卡 | ¥7 | 可开 |
-| 88API-Token聚合平台 | 88api.ai | ¥4 / ¥14 | ¥4 / ¥14 | — | — | — |
 | Bot Compute Fabric | botcf.com | ¥4 / ¥14 | ¥4 / ¥14 | — | — | 可开 |
 | Lumda AI | lumdatech.com | ¥4 / ¥14 | ¥4 / ¥14 | — | — | — |
 | Rainbow Gate AI | rainbowgate.top | ¥4 / ¥14 | ¥4 / ¥24 | 支付宝 | — | — |
@@ -188,7 +187,6 @@
 | CaMeL AI | api.camel-hub.com | ¥53.34 / ¥186.69 | ¥53.34 / ¥186.69 | — | — | — |
 | NassaAPI | api.nassaapi.xyz | ¥53.34 / ¥186.69 | ¥53.34 / ¥106.68 | — | — | — |
 | Clodex | clodex.xyz | ¥75 / ¥262.5 | ¥75 / ¥75 | — | — | — |
-| HeyRoute | heyroute.ai | ¥160.02 / ¥560.08 | ¥160.02 / ¥560.08 | — | — | — |
 | JuAPI 助力企业AI转型 | juapi.net | ¥200 / ¥700 | ¥200 / ¥700 | — | — | — |
 | Blank API | blankapi.com | ¥373.39 / ¥1306.86 | ¥373.39 / ¥1120.17 | — | — | — |
 
@@ -204,10 +202,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 164 家里，支付宝能充 25 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 162 家里，支付宝能充 26 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：160+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-07</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>

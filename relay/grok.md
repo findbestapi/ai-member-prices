@@ -1,4 +1,4 @@
-# Grok中转站推荐：200+家Grok API价格对比 2026
+# Grok中转站推荐：190+家Grok API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · **Grok** · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
@@ -18,12 +18,12 @@
 | [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | ¥0.4 / ¥1.2 | 支付宝 | ¥10 | 可开 | [去官网](https://www.findbestapi.com/go/bytecatcode-org/) |
 | [黑黑](https://www.findbestapi.com/site/heilovehei/) | ¥0.4 / ¥1.2 | — | — | — | [去官网](https://www.findbestapi.com/go/heilovehei/) |
 | [LinkAI](https://www.findbestapi.com/site/linkai/) | ¥0.6 / ¥1.8 | 支付宝 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/linkai/) |
-| [H API](https://www.findbestapi.com/site/h-api/) | ¥0.8 / ¥2.4 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
+| [H API](https://www.findbestapi.com/site/h-api/) | ¥0.64 / ¥1.92 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥0.8 / ¥2.4 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-05 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -113,7 +113,6 @@
 | 星链 AI | aixlau.me | ¥0.4 / ¥1.2 | haozpay / nineplus / 支付宝 | ¥10 | — |
 | 柏API | byeapi.top | ¥0.4 / ¥1 | 支付宝 | ¥1 | — |
 | 深空 API | xkrelay.com | ¥0.4 / ¥1.2 | — | — | — |
-| 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.4 / ¥1.2 | — | ¥1 | 可开 |
 | 风乾API | api.200395.xyz | ¥0.4 / ¥1.2 | — | — | — |
 | [黑黑](https://www.findbestapi.com/site/heilovehei/) | heilovehei.com | ¥0.4 / ¥1.2 | — | — | — |
 | ApiPorter | apiporter.cn | ¥0.44 / ¥1.32 | — | — | — |
@@ -140,12 +139,11 @@
 | 嘀嘀嘀 AI | dddai.dev | ¥0.6 / ¥1.8 | — | — | — |
 | 芒果ai | ai.mggoo.com | ¥0.6 / ¥1.8 | — | — | — |
 | 迈威AI | mxwell.ai | ¥0.6 / ¥1.8 | — | — | — |
+| [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥0.64 / ¥1.92 | 支付宝 | ¥1 | 可开 |
 | Drag API | dragtokens.com | ¥0.8 / ¥2.4 | 支付宝 | ¥1 | — |
-| [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥0.8 / ¥2.4 | 支付宝 | ¥1 | 可开 |
 | SoleAPI | soleapi.com | ¥0.8 / ¥2.4 | — | — | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥0.8 / ¥2.4 | 支付宝 / 微信 | ¥1 | 可开 |
 | 万象智联 | api.1008.me | ¥0.8 / ¥2.4 | — | — | — |
-| 小丁AI | xdcn.top | ¥0.8 / ¥2.4 | 支付宝 | ¥1 | — |
 | 旺旺中转站 | api.bbww.top | ¥0.8 / ¥2.4 | USDT / Stripe | ¥1 | 可开 |
 | lucen | xixiapi.io | ¥0.8 / ¥2.4 | — | — | — |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥0.933 / ¥2.8 | 支付宝 / 信用卡 | ¥7 | 可开 |
@@ -153,6 +151,7 @@
 | Kuaipao API | kuaipao.pro | ¥1 / ¥3 | — | — | — |
 | x-llm | x-llm.net | ¥1 / ¥3 | 支付宝 | — | — |
 | 不吃坤肉 | img.yunfei.best | ¥1 / ¥3 | — | — | — |
+| 小丁AI | xdcn.top | ¥1 / ¥3 | 支付宝 | ¥1 | 可开 |
 | DGB 公益站 | freeapi.dgbmc.top | ¥1.07 / ¥1.6 | — | — | — |
 | CDNAI | cdnai.org | ¥1.18 / ¥3.53 | — | — | — |
 | 12API | api.12ai.org | ¥1.2 / ¥3.6 | — | — | — |
@@ -193,7 +192,6 @@
 | ToAPIs | toapis.cn | ¥2.67 / ¥8 | — | — | — |
 | 三头牛 | 36niu.com | ¥2.67 / ¥8 | 微信 | ¥7 | 可开 |
 | 起源Gateway | gateway.qiorigin.com | ¥2.67 / ¥8 | — | — | — |
-| 88API-Token聚合平台 | 88api.ai | ¥2.8 / ¥8.4 | — | — | — |
 | Lumda AI | lumdatech.com | ¥2.8 / ¥8.4 | — | — | — |
 | YCY API | ycyapi.cn | ¥3 / ¥6 | — | — | — |
 | MoleAPI | home.moleapi.com | ¥4 / ¥12 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
@@ -214,7 +212,6 @@
 | Blank API | blankapi.com | ¥12 / ¥36.01 | — | — | — |
 | AIsa | aisa.one | ¥13.34 / ¥40.01 | — | $10 | — |
 | APIYI | api.apiyi.com | ¥13.34 / ¥40.01 | — | — | — |
-| HeyRoute | heyroute.ai | ¥13.34 / ¥40.01 | — | — | — |
 | OfoxAI | ofox.io | ¥13.34 / ¥40.01 | — | — | — |
 | 27API | 27api.com | ¥15 / ¥90 | — | ¥1 | — |
 | 元衡 API | meta-api.vip | ¥16.5 / ¥49.5 | — | — | — |
@@ -245,10 +242,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 201 家里，支付宝能充 36 家、写明能开发票 33 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 198 家里，支付宝能充 36 家、写明能开发票 33 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[Grok中转站推荐：200+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[Grok中转站推荐：190+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-05</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>
