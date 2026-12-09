@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-09 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -67,6 +67,7 @@
 | yfcfm | yfcym.top | ¥1.3 / ¥6.8 | ¥2 / ¥10 | — | — | — |
 | 汪汪の中转站 | api.hyhawang.com | ¥1.3 / ¥6.8 | ¥2 / ¥10 | — | — | — |
 | 狸念API | api.linianai.com | ¥1.3 / ¥6.8 | ¥2 / ¥10 | — | — | — |
+| 皮卡丘token商店 | sub.pikaqiu.shop | ¥1.3 / ¥6.8 | ¥2 / ¥10 | — | ¥1 | 可开 |
 | Longevity API | ai.wormholexyz.xyz | ¥1.52 / ¥7.96 | ¥2.34 / ¥11.71 | — | — | — |
 | TokenSOS | tokensos.net | ¥1.56 / ¥8.16 | ¥2.4 / ¥12 | — | — | — |
 | 哈基米biu | o10.top | ¥1.56 / ¥8.16 | ¥2.4 / ¥12 | — | — | — |
@@ -94,7 +95,6 @@
 | 深空 API | xkrelay.com | ¥2.6 / ¥13.6 | ¥4 / ¥20 | — | — | — |
 | 菜鸟AI | buddybackend.cloud | ¥2.6 / ¥13.6 | ¥4 / ¥20 | — | — | — |
 | 小丁AI | xdcn.top | ¥2.6 / ¥13.6 | — | 支付宝 | ¥1 | 可开 |
-| OmniaKey | omniakey.com | ¥2.6 / ¥13.6 | ¥4 / ¥20 | 支付宝 / Stripe | ¥5 | 可开 |
 | Wokey | wokey.ai | ¥2.6 / ¥13.6 | ¥4 / ¥20 | — | — | — |
 | Zerouter | zerouter.ai | ¥2.6 / ¥13.6 | ¥4 / ¥20 | — | — | — |
 | Luxery API | luxerycaseglobal.com | ¥2.92 / ¥15.3 | ¥4.5 / ¥22.5 | 支付宝 / 微信 | — | 可开 |
@@ -134,7 +134,6 @@
 | 维塔斯 AI | dmapi.ai | ¥7.8 / ¥40.8 | ¥12 / ¥60 | 支付宝 / 微信 | ¥10 | 可开 |
 | EastX | eastx.ai | ¥8.45 / ¥44.21 | ¥13 / ¥65.01 | — | — | — |
 | STA1N API | cdn.sta1n.cn | ¥8.84 / ¥46.24 | ¥13.6 / ¥68 | — | — | — |
-| Yili API | api-yili.top | ¥8.84 / ¥46.25 | ¥13.6 / ¥68.01 | — | — | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥9.1 / ¥47.6 | ¥13 / ¥65 | 支付宝 / 微信 | ¥1 | 可开 |
 | 12API | api.12ai.org | ¥9.1 / ¥47.6 | ¥14 / ¥70 | — | — | — |
 | Apilio | apilio.ai | ¥9.1 / ¥47.6 | ¥14 / ¥70 | — | — | — |
@@ -152,7 +151,6 @@
 | 147 AI | 147ai.com | ¥10.4 / ¥54.4 | ¥16 / ¥80 | — | — | — |
 | AIsa | aisa.one | ¥10.4 / ¥54.41 | ¥16 / ¥80.01 | — | $10 | — |
 | APIB | apib.ai | ¥10.4 / ¥54.41 | ¥16 / ¥80.01 | — | — | — |
-| Kie.ai | kie.ai | ¥10.4 / ¥54.41 | ¥16 / ¥80.01 | — | — | — |
 | SU8 Codes | su8.codes | ¥10.4 / ¥54.41 | ¥16 / ¥80.01 | — | — | — |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥11.05 / ¥57.8 | ¥17 / ¥85 | 支付宝 | ¥20 | 可开 |
 | 即刻Router API | api.routellm.cn | ¥11.05 / ¥57.8 | ¥17 / ¥85 | — | — | — |
@@ -193,10 +191,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 153 家里，支付宝能充 28 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 151 家里，支付宝能充 27 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：150+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-09</sub>

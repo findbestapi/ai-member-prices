@@ -23,13 +23,14 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-09 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
 | BudgetAI | budgetai.cc | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 |
 | 合聚API | hejuapi.com | ¥0.08 / ¥0.4 | ¥0.6 / ¥3 | ¥0.375 / ¥1.88 | 支付宝 / 微信 | ¥5 |
 | apikl.ai | apikl.ai | ¥0.1 / ¥0.5 | ¥0.24 / ¥1.2 | ¥0.45 / ¥2.25 | — | — |
+| 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.12 / ¥0.6 | ¥1 / ¥5 | — | — | ¥1 |
 | YeToken | yetoken.vip | ¥0.14 / ¥0.7 | ¥0.16 / ¥0.8 | ¥0.33 / ¥1.65 | — | — |
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.151 / ¥0.753 | ¥0.384 / ¥1.92 | ¥0.379 / ¥1.89 | 支付宝 / 微信 | ¥10 |
 | Bot Compute Fabric | botcf.com | ¥0.16 / ¥0.8 | ¥0.48 / ¥2.4 | ¥0.45 / ¥2.25 | — | — |
@@ -63,7 +64,6 @@
 | 维塔斯 AI | dmapi.ai | ¥1 / ¥5 | ¥4 / ¥20 | ¥4 / ¥20 | 支付宝 / 微信 | ¥10 |
 | ZIVV | zivv.pro | ¥1 / ¥5 | ¥5.2 / ¥26 | — | 支付宝 / 微信 / USDT / USDC | ¥5 |
 | [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | — | — |
-| OmniaKey | omniakey.com | ¥1.2 / ¥6 | ¥7.47 / ¥37.34 | ¥10.67 / ¥53.34 | 支付宝 / Stripe | ¥5 |
 | MoleAPI | home.moleapi.com | ¥1.33 / ¥6.67 | ¥8 / ¥40.01 | ¥16 / ¥80.01 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
 | PingCode | pingcode.ai | ¥1.4 / ¥7 | ¥4.2 / ¥21 | — | 微信 / 支付宝 | ¥9.9 |
 | CoreCode | corecode.live | ¥1.4 / ¥7 | ¥7.6 / ¥38 | — | 支付宝 / 微信 / 信用卡 / USDT | ¥10 |
@@ -96,4 +96,4 @@
 
 网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-09</sub>

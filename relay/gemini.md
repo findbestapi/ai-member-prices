@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-09 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini 3.1 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -195,7 +195,6 @@
 | yibuapi | yibuapi.com | ¥3 / ¥15 | — | — | — | — | — | — |
 | YCY API | ycyapi.cn | ¥3 / ¥15 | ¥4 / ¥20 | ¥4 / ¥20 | — | — | — | — |
 | 星期天AI | weekly-day.top | ¥3 / ¥15 | ¥4 / ¥20 | ¥4 / ¥20 | — | — | — | — |
-| Kie.ai | kie.ai | ¥3 / ¥15 | ¥5.33 / ¥26.67 | ¥5.33 / ¥26.67 | — | — | — | — |
 | AIAPI World | aiapi.world | ¥3 / ¥15 | ¥1.99 / ¥9.97 | ¥1.99 / ¥9.97 | ¥1.99 / ¥11.96 | — | — | — |
 | LantAPI | lantapi.top | ¥3.2 / ¥16 | ¥1.6 / ¥8 | ¥1.6 / ¥8 | — | 微信 | ¥10 | 可开 |
 | Qiny API | openai.chatnewai.com | ¥3.3 / ¥16.5 | ¥8.8 / ¥44.01 | ¥8.8 / ¥44.01 | ¥25 / ¥150.02 | — | — | — |
@@ -249,7 +248,6 @@
 | OrcaRouter | orcarouter.ai | ¥10 / ¥50.01 | ¥13.34 / ¥66.68 | ¥13.34 / ¥66.68 | — | — | — | — |
 | 知界API | zjapi.com | ¥10 / ¥50.01 | — | — | — | — | — | — |
 | HUBWAY | hubway.cc | ¥10.5 / ¥52.5 | ¥7 / ¥35 | ¥7 / ¥35 | — | — | — | — |
-| OmniaKey | omniakey.com | ¥10.67 / ¥53.34 | ¥5.33 / ¥26.67 | ¥5.33 / ¥26.67 | ¥5.33 / ¥32 | 支付宝 / Stripe | ¥5 | 可开 |
 | 小红马AIGS | aigs.cc | ¥10.8 / ¥54 | ¥16.56 / ¥82.8 | ¥16.56 / ¥82.8 | — | — | — | — |
 | FlyRouter | flyrouter.ai | ¥12 / ¥60.01 | ¥8 / ¥40.01 | ¥8 / ¥40.01 | — | — | — | — |
 | Passion8 API | passion8.cc | ¥12 / ¥60.01 | ¥8 / ¥40.01 | ¥8 / ¥40.01 | — | — | — | — |
@@ -286,7 +284,6 @@
 | 程序集科技API | chengxuji.space | — | ¥1.2 / ¥6 | — | — | — | — | — |
 | OtterAPI | otterapi.top | — | ¥1.4 / ¥7 | ¥1.4 / ¥7 | — | — | — | — |
 | ximo | ximo.mom | — | ¥4 / ¥20 | ¥4 / ¥20 | ¥4 / ¥24 | — | — | — |
-| Yili API | api-yili.top | — | ¥6 / ¥30 | ¥6 / ¥30 | — | — | — | — |
 | BudgetAI | budgetai.cc | — | — | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 | 可开 |
 | 瀛光 AI | ai.yzy15.dpdns.org | — | — | ¥1.4 / ¥7 | ¥1.4 / ¥8.4 | — | — | — |
 | Neco Api | api.sbbbbbbbbb.xyz | — | — | ¥133.35 / ¥400.06 | — | — | — | — |
@@ -308,10 +305,10 @@
 
 **怎么挑 Gemini 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 264 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 261 家里，支付宝能充 51 家、写明能开发票 37 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Gemini中转站推荐：260+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-09</sub>

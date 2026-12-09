@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-08 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-09 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Sonnet 5.5 | Claude Fable 5.1 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -135,6 +135,7 @@
 | CodingRouter | api.codingrouter.ai | ¥0.92 / ¥4.6 | ¥1.84 / ¥9.2 | ¥0.46 / ¥2.3 | ¥2.3 / ¥11.5 | Stripe | ¥10 | — |
 | 嘀嘀嘀 AI | dddai.dev | ¥0.92 / ¥4.6 | ¥1.84 / ¥9.2 | ¥0.46 / ¥2.3 | ¥2.5 / ¥12.5 | — | — | — |
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | linksapi.cn | ¥0.95 / ¥4.75 | ¥6.5 / ¥32.5 | ¥1.62 / ¥8.12 | ¥4 / ¥20 | 支付宝 / 微信 / Stripe | ¥1 | — |
+| 皮卡丘token商店 | sub.pikaqiu.shop | ¥1 / ¥5 | ¥2 / ¥10 | ¥0.5 / ¥2.5 | ¥2.5 / ¥12.5 | — | ¥1 | 可开 |
 | Die Ge | diegeai.com | ¥1 / ¥5 | ¥2 / ¥10 | ¥2 / ¥10 | ¥2.5 / ¥12.5 | 微信 | ¥10 | 可开 |
 | xiaojing | open.xiaojingai.com | ¥1 / ¥5 | ¥2 / ¥10 | ¥2 / ¥10 | ¥2.5 / ¥12.5 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
 | Flux | tryflux.net | ¥1 / ¥5 | ¥5.56 / ¥27.8 | ¥0.5 / ¥2.5 | — | — | — | — |
@@ -311,8 +312,6 @@
 | [AiXor](https://www.findbestapi.com/site/aixor-org/) | aixor.dev | ¥7.2 / ¥36 | ¥54.4 / ¥272 | ¥3.6 / ¥18 | ¥68 / ¥340 | 支付宝 | ¥1 | — |
 | LingxiCode | new.050602.xyz | ¥7.2 / ¥36 | — | — | — | 支付宝 / 微信 | ¥10 | — |
 | DeRouter | derouter.ai | ¥7.25 / ¥36.27 | ¥14.51 / ¥72.54 | — | ¥18.14 / ¥90.55 | 支付宝 | — | — |
-| Yili API | api-yili.top | ¥7.47 / ¥37.34 | ¥14.94 / ¥74.68 | ¥3.73 / ¥18.67 | — | — | — | — |
-| OmniaKey | omniakey.com | ¥7.47 / ¥37.34 | ¥18.67 / ¥93.35 | ¥3.73 / ¥18.67 | ¥18.67 / ¥93.35 | 支付宝 / Stripe | ¥5 | 可开 |
 | ZeroCode | zerocode.sbs | ¥7.5 / ¥37.5 | ¥12 / ¥60 | ¥3 / ¥15 | ¥15 / ¥75 | — | — | — |
 | CoreCode | corecode.live | ¥7.6 / ¥38 | ¥22.8 / ¥114 | ¥3.8 / ¥19 | ¥28.5 / ¥142.5 | 支付宝 / 微信 / 信用卡 / USDT | ¥10 | 可开 |
 | yibuapi | yibuapi.com | ¥8 / ¥40 | ¥16 / ¥80 | — | ¥20 / ¥100 | — | — | — |
@@ -322,7 +321,6 @@
 | Xiaoye API | ai.xiaoye.io | ¥8.4 / ¥42 | ¥16.8 / ¥84 | — | ¥21 / ¥105 | — | — | — |
 | V-API | api.vveai.com | ¥9.33 / ¥46.67 | ¥18.67 / ¥93.35 | ¥4.67 / ¥23.34 | ¥23.34 / ¥116.68 | — | — | — |
 | BigModel | bigmodel.ltd | ¥10.67 / ¥53.34 | ¥64.01 / ¥320.05 | ¥16 / ¥80.01 | — | — | — | — |
-| Kie.ai | kie.ai | ¥10.67 / ¥53.34 | — | ¥5.33 / ¥26.67 | — | — | — | — |
 | Lanln | ai.venlacy.com | ¥11.2 / ¥56 | ¥22.4 / ¥112 | ¥5.6 / ¥28 | ¥28 / ¥140 | — | — | — |
 | MagicPic | llm.magicpic.art | ¥12 / ¥60 | ¥24 / ¥120 | ¥6 / ¥30 | — | — | — | — |
 | MartLLM | martllm.com | ¥12.04 / ¥60.21 | ¥29.12 / ¥145.62 | ¥8.26 / ¥41.31 | — | — | — | — |
@@ -398,10 +396,10 @@
 
 **怎么挑 Claude 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 354 家里，支付宝能充 79 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 352 家里，支付宝能充 78 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Claude中转站推荐：350+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-08</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-09</sub>
