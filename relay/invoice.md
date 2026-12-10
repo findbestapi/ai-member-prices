@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-09 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-10 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -64,6 +64,7 @@
 | 维塔斯 AI | dmapi.ai | ¥1 / ¥5 | ¥4 / ¥20 | ¥4 / ¥20 | 支付宝 / 微信 | ¥10 |
 | ZIVV | zivv.pro | ¥1 / ¥5 | ¥5.2 / ¥26 | — | 支付宝 / 微信 / USDT / USDC | ¥5 |
 | [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | — | — |
+| OmniaKey | omniakey.com | ¥1.2 / ¥6 | ¥7.47 / ¥37.34 | ¥10.67 / ¥53.34 | 支付宝 / Stripe | ¥5 |
 | MoleAPI | home.moleapi.com | ¥1.33 / ¥6.67 | ¥8 / ¥40.01 | ¥16 / ¥80.01 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
 | PingCode | pingcode.ai | ¥1.4 / ¥7 | ¥4.2 / ¥21 | — | 微信 / 支付宝 | ¥9.9 |
 | CoreCode | corecode.live | ¥1.4 / ¥7 | ¥7.6 / ¥38 | — | 支付宝 / 微信 / 信用卡 / USDT | ¥10 |
@@ -96,4 +97,4 @@
 
 网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-09</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-10</sub>
