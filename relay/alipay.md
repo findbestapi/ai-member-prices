@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-10 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-11 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@
 | WorldBase.ai | worldbase.ai | — | ¥4 / ¥20 | — | ¥10 | — |
 | LingxiCode | new.050602.xyz | — | ¥7.2 / ¥36 | — | ¥10 | — |
 | 聚星AI | juxingai.xyz | — | — | ¥7.7 / ¥38.5 | ¥10 | 可开 |
-| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥3.6 / ¥18 | ¥20 | 可开 |
+| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥3.6 / ¥18 | ¥20 | 可开 |
 | synterolink | synterolink.com | ¥2 / ¥10 | ¥2 / ¥10 | — | ¥20 | — |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | — | ¥1.8 / ¥9 | ¥6.6 / ¥33 | ¥50 | 可开 |
 | 聪明AI | congmingai.com | ¥0.2 / ¥1 | ¥4 / ¥20 | — | ¥100 | — |
@@ -126,4 +126,4 @@
 
 网页版：[支付宝能充的API中转站 2026：80+ 家起充金额对比](https://findbestapi.github.io/ai-member-prices/relay/alipay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-10</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-11</sub>

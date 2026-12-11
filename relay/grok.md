@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-10 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-11 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -97,7 +97,6 @@
 | [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | bytecatcode.org | ¥0.4 / ¥1.2 | 支付宝 | ¥10 | 可开 |
 | DragonAPI | dragon3api.com | ¥0.4 / ¥1.2 | — | — | — |
 | GGUU AI | gguuai.com | ¥0.4 / ¥1.2 | — | — | — |
-| LaneAI | api.laneai.dev | ¥0.4 / ¥1.2 | — | — | — |
 | LinkAGI | api.linktoagi.com | ¥0.4 / ¥1.2 | — | — | — |
 | Meinianda AI | meinianda.top | ¥0.4 / ¥1.2 | — | — | — |
 | MM API | api.slomerex.xyz | ¥0.4 / ¥1.2 | — | — | — |
@@ -148,7 +147,7 @@
 | 旺旺中转站 | api.bbww.top | ¥0.8 / ¥2.4 | USDT / Stripe | ¥1 | 可开 |
 | lucen | xixiapi.io | ¥0.8 / ¥2.4 | — | — | — |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥0.933 / ¥2.8 | 支付宝 / 信用卡 | ¥7 | 可开 |
-| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥1 / ¥3 | 支付宝 | ¥20 | 可开 |
+| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥1 / ¥3 | 支付宝 | ¥20 | 可开 |
 | Kuaipao API | kuaipao.pro | ¥1 / ¥3 | — | — | — |
 | x-llm | x-llm.net | ¥1 / ¥3 | 支付宝 | — | — |
 | 不吃坤肉 | img.yunfei.best | ¥1 / ¥3 | — | — | — |
@@ -242,10 +241,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 198 家里，支付宝能充 36 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 197 家里，支付宝能充 36 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：190+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-10</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-11</sub>

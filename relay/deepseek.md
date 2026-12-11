@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-10 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-11 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -77,7 +77,6 @@
 | VideoCaptioner API | videocaptioner.cn | ¥0.144 / ¥0.576 | ¥0.634 / ¥1.9 | — | — | — |
 | PRY API | bearlab.ai | ¥0.15 / ¥0.6 | ¥0.45 / ¥1.35 | 支付宝 / 微信 | ¥10 | — |
 | AutoRouter | autorouter.top | ¥0.15 / ¥0.6 | ¥0.66 / ¥1.98 | — | — | — |
-| LaneAI | api.laneai.dev | ¥0.15 / ¥0.6 | ¥0.675 / ¥2.02 | — | — | — |
 | ZeroCat | zero.cat | ¥0.15 / ¥0.6 | ¥0.675 / ¥2.02 | — | — | — |
 | 2xapi | 2xa.cc.cd | ¥0.15 / ¥0.6 | ¥0.87 / ¥1.74 | — | — | — |
 | 瀛光 AI | ai.yzy15.dpdns.org | ¥0.15 / ¥0.6 | — | — | — | — |
@@ -193,7 +192,6 @@
 | Apilio | apilio.ai | ¥1.4 / ¥5.6 | ¥8.4 / ¥16.8 | — | — | — |
 | comfly | ai.comfly.org | ¥1.4 / ¥5.6 | ¥8.4 / ¥16.8 | — | — | — |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | cctq.ai | ¥1.4 / ¥5.6 | — | 支付宝 | ¥1 | — |
-| SU8 Codes | su8.codes | ¥1.43 / ¥5.72 | ¥8.29 / ¥16.57 | — | — | — |
 | 聚星AI | juxingai.xyz | ¥1.5 / ¥3 | ¥4.5 / ¥9 | 支付宝 / 微信 | ¥10 | 可开 |
 | Xcode | xcode.best | ¥1.5 / ¥6 | ¥6.75 / ¥20.25 | 支付宝 | ¥1 | 可开 |
 | 147 AI | 147ai.com | ¥1.6 / ¥6.4 | ¥7.2 / ¥21.6 | — | — | — |
@@ -244,10 +242,10 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 **怎么挑 DeepSeek 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 204 家里，支付宝能充 30 家、写明能开发票 30 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 202 家里，支付宝能充 30 家、写明能开发票 30 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[DeepSeek中转站推荐：200+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-10</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-11</sub>

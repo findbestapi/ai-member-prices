@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-10 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-11 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini 3.1 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -75,7 +75,6 @@
 | Nova AI | 2api.novai.su | ¥0.5 / ¥2.5 | ¥1 / ¥5 | ¥1 / ¥5 | ¥1 / ¥6 | — | — | — |
 | WAWA ZZ API | wawazz.xyz | ¥0.525 / ¥2.62 | ¥0.7 / ¥3.5 | ¥0.7 / ¥3.5 | ¥0.7 / ¥4.2 | — | — | 可开 |
 | XINGYI API | xingyi888.com | ¥0.525 / ¥2.62 | ¥0.7 / ¥3.5 | ¥0.7 / ¥3.5 | — | — | — | — |
-| LaneAI | api.laneai.dev | ¥0.525 / ¥2.62 | ¥2 / ¥10 | ¥2 / ¥9 | — | — | — | — |
 | cicadas | api.cicadas.top | ¥0.54 / ¥2.7 | — | — | ¥0.36 / ¥2.16 | — | ¥1 | — |
 | ByteClaude | claude.bestswifter.com | ¥0.6 / ¥3 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥0.4 / ¥2.4 | — | — | — |
 | OneChats | chatapi.onechats.top | ¥0.6 / ¥3 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥0.4 / ¥2.4 | 支付宝 | ¥1 | — |
@@ -198,7 +197,7 @@
 | AIAPI World | aiapi.world | ¥3 / ¥15 | ¥1.99 / ¥9.97 | ¥1.99 / ¥9.97 | ¥1.99 / ¥11.96 | — | — | — |
 | LantAPI | lantapi.top | ¥3.2 / ¥16 | ¥1.6 / ¥8 | ¥1.6 / ¥8 | — | 微信 | ¥10 | 可开 |
 | Qiny API | openai.chatnewai.com | ¥3.3 / ¥16.5 | ¥8.8 / ¥44.01 | ¥8.8 / ¥44.01 | ¥25 / ¥150.02 | — | — | — |
-| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥3.6 / ¥18 | ¥2.4 / ¥12 | ¥1.6 / ¥8 | ¥1.6 / ¥9.6 | 支付宝 | ¥20 | 可开 |
+| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥3.6 / ¥18 | ¥2.4 / ¥12 | ¥1.6 / ¥8 | ¥1.6 / ¥9.6 | 支付宝 | ¥20 | 可开 |
 | 4Router | 4router.net | ¥3.6 / ¥18 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥4 / ¥24 | — | — | — |
 | 云枢 API | nextpro.top | ¥3.6 / ¥18 | ¥4.8 / ¥24 | ¥4.8 / ¥24 | ¥2.4 / ¥14.4 | — | — | — |
 | CDNAI | cdnai.org | ¥3.6 / ¥18 | ¥4.8 / ¥24 | ¥4.8 / ¥24 | ¥2.4 / ¥14.4 | — | — | — |
@@ -306,10 +305,10 @@
 
 **怎么挑 Gemini 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 262 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 261 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Gemini中转站推荐：260+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-10</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-11</sub>

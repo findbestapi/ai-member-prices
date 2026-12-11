@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-10 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-11 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -81,7 +81,6 @@
 | AutoRouter | autorouter.top | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | DragonAPI | dragon3api.com | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | Getezo中转 | getezo.com | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
-| LaneAI | api.laneai.dev | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | Traxnode | traxnode.com | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | ZeroCat | zero.cat | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | 云枢 API | nextpro.top | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
@@ -151,10 +150,9 @@
 | Apilio | apilio.ai | ¥6.4 / ¥22.4 | ¥6.4 / ¥22.4 | — | — | — |
 | comfly | ai.comfly.org | ¥6.4 / ¥22.4 | ¥6.4 / ¥22.4 | — | — | — |
 | ToAPIs | toapis.cn | ¥6.53 / ¥22.87 | ¥6.53 / ¥20.58 | — | — | — |
-| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥6.8 / ¥23.8 | ¥6.8 / ¥23.8 | 支付宝 | ¥20 | 可开 |
+| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥6.8 / ¥23.8 | ¥6.8 / ¥23.8 | 支付宝 | ¥20 | 可开 |
 | 三头牛 | 36niu.com | ¥7.24 / ¥25.33 | ¥7.24 / ¥25.34 | 微信 | ¥7 | 可开 |
 | APIB | apib.ai | ¥7.47 / ¥26.14 | ¥7.47 / ¥23.47 | — | — | — |
-| SU8 Codes | su8.codes | ¥7.47 / ¥26.14 | ¥7.47 / ¥23.47 | — | — | — |
 | CherryIN | open.cherryin.ai | ¥7.87 / ¥27.54 | ¥7.87 / ¥27.54 | — | — | — |
 | CherryIN | cherryin.net | ¥7.87 / ¥27.54 | ¥7.87 / ¥27.54 | — | — | — |
 | [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | packyapi.ai | ¥8 / ¥28 | ¥8 / ¥28 | 信用卡 / App | ¥100 | 可开 |
@@ -203,10 +201,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 163 家里，支付宝能充 26 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 161 家里，支付宝能充 26 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：160+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-10</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-11</sub>

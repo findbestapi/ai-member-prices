@@ -29,7 +29,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-10 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-11 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.2 Astra | GPT-6.1 Sol | GPT-6 Astra | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -112,14 +112,13 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | apikl.ai | apikl.ai | ¥0.7 / ¥3.5 | ¥2.8 / ¥14 | ¥0.7 / ¥3.5 | ¥3.5 / ¥17.5 | — | — | 可开 |
 | 星链 AI | aixlau.me | ¥0.72 / ¥3.6 | ¥2.59 / ¥12.96 | ¥0.72 / ¥3.6 | ¥3.24 / ¥14.4 | haozpay / nineplus / 支付宝 | ¥10 | — |
 | Mirgo | mirgo.top | ¥0.765 / ¥3.82 | ¥3.06 / ¥15.29 | ¥0.765 / ¥3.82 | ¥3.82 / ¥19.12 | — | — | — |
-| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | apinebula.ai | ¥0.78 / ¥3.9 | ¥3.12 / ¥15.6 | ¥0.78 / ¥3.9 | ¥3.9 / ¥19.5 | 支付宝 | ¥20 | 可开 |
+| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥0.78 / ¥3.9 | ¥3.12 / ¥15.6 | ¥0.78 / ¥3.9 | ¥3.9 / ¥19.5 | 支付宝 | ¥20 | 可开 |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.8 / ¥4 | ¥3.2 / ¥16 | ¥0.8 / ¥4 | ¥4 / ¥20 | 支付宝 | — | 可开 |
 | 球球Token | qiuqiutoken.net | ¥0.8 / ¥4 | ¥3.2 / ¥16 | ¥0.8 / ¥4 | ¥4 / ¥20 | 支付宝 / 微信 / Stripe | ¥1 | 可开 |
 | RelayCore | relaycore.cn | ¥0.8 / ¥4 | — | ¥0.8 / ¥1.2 | — | 微信 / yunmao_shop / 加密货币 | ¥1 | — |
 | GPTeam | portal.gpteamservices.com | ¥0.8 / ¥4 | ¥3.2 / ¥16 | ¥0.8 / ¥4 | ¥4 / ¥20 | 支付宝 / 微信 | ¥7 | — |
 | 可乐AI | code28.ccwu.cc | ¥0.96 / ¥4.8 | ¥3.84 / ¥19.2 | ¥0.96 / ¥4.8 | ¥4.8 / ¥24 | — | — | — |
 | [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥0.983 / ¥4.91 | ¥3.93 / ¥19.66 | ¥0.983 / ¥4.92 | ¥4.92 / ¥24.59 | 支付宝 / 信用卡 | ¥7 | 可开 |
-| SU8 Codes | su8.codes | ¥0.992 / ¥4.96 | ¥3.97 / ¥19.84 | ¥0.992 / ¥4.96 | ¥4.96 / ¥24.81 | — | — | — |
 | AI INPUT | ai.input.im | ¥1 / ¥5 | ¥0.8 / ¥4 | ¥1 / ¥1.5 | ¥1 / ¥5 | — | — | — |
 | ZIVV | zivv.pro | ¥1 / ¥5 | ¥2.24 / ¥11.2 | ¥1 / ¥5 | ¥2.8 / ¥14 | 支付宝 / 微信 / USDT / USDC | ¥5 | 可开 |
 | Kuaipao API | kuaipao.pro | ¥1 / ¥5 | ¥4 / ¥20 | ¥1 / ¥5 | ¥5 / ¥25 | — | — | — |
@@ -182,10 +181,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 **怎么挑 Codex 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 132 家里，支付宝能充 41 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 131 家里，支付宝能充 41 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Codex中转站推荐：130+家Codex线路价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/codex/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-10</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-11</sub>
