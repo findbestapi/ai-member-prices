@@ -1,4 +1,4 @@
-# GLM中转站推荐：160+家智谱API价格对比 2026
+# GLM中转站推荐：150+家智谱API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · **GLM / 智谱** · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
@@ -12,18 +12,17 @@
 |---|---|---|---|---|---|---|
 | [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.064 / ¥0.224 | ¥0.064 / ¥0.201 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥2.4 / ¥8.4 | ¥2.4 / ¥8.4 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
-| [RunAPI](https://www.findbestapi.com/site/runapi-co/) | ¥3.95 / ¥13.83 | ¥3.95 / ¥13.83 | 支付宝 / 信用卡 | ¥7 | 可开 | [去官网](https://www.findbestapi.com/go/runapi-co/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | ¥5.33 / ¥18.67 | ¥5.33 / ¥18.67 | 微信 | ¥7 | — | [去官网](https://www.findbestapi.com/go/cooper-api-com/) |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/cctq/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | ¥6.8 / ¥23.8 | ¥6.8 / ¥23.8 | 支付宝 | ¥20 | 可开 | [去官网](https://www.findbestapi.com/go/apinebula-com/) |
-| [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | ¥8 / ¥28 | ¥8 / ¥28 | 信用卡 / App | ¥100 | 可开 | [去官网](https://www.findbestapi.com/go/packyapi-com/) |
+| [LinksAPI](https://www.findbestapi.com/site/linksapi/) | ¥12 / ¥42 | ¥12 / ¥42 | 支付宝 / 微信 / Stripe | ¥1 | — | [去官网](https://www.findbestapi.com/go/linksapi/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-11 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-12 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -81,6 +80,7 @@
 | AutoRouter | autorouter.top | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | DragonAPI | dragon3api.com | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | Getezo中转 | getezo.com | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
+| LaneAI | api.laneai.dev | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | Traxnode | traxnode.com | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | ZeroCat | zero.cat | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | 云枢 API | nextpro.top | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
@@ -116,11 +116,9 @@
 | 刀刀刀 | codexapis.com | ¥3.2 / ¥11.2 | ¥3.2 / ¥11.2 | Stripe / 信用卡 | — | — |
 | 旋转智能｜Radius to Core | ai.rtoc.cc | ¥3.2 / ¥11.2 | ¥3.2 / ¥11.2 | — | — | — |
 | CDNAI | cdnai.org | ¥3.36 / ¥11.76 | ¥3.36 / ¥10.56 | — | — | — |
-| [RunAPI](https://www.findbestapi.com/site/runapi-co/) | runapi.host | ¥3.95 / ¥13.83 | ¥3.95 / ¥13.83 | 支付宝 / 信用卡 | ¥7 | 可开 |
 | Bot Compute Fabric | botcf.com | ¥4 / ¥14 | ¥4 / ¥14 | — | — | 可开 |
 | Lumda AI | lumdatech.com | ¥4 / ¥14 | ¥4 / ¥14 | — | — | — |
 | Rainbow Gate AI | rainbowgate.top | ¥4 / ¥14 | ¥4 / ¥24 | 支付宝 | — | — |
-| STA1N API | cdn.sta1n.cn | ¥4 / ¥14 | ¥4 / ¥14 | — | — | — |
 | WAWA ZZ API | wawazz.xyz | ¥4 / ¥14 | ¥4 / ¥14 | — | — | 可开 |
 | Zeus-API | zeusnorun.com | ¥4 / ¥14 | ¥4 / ¥14 | 易支付 | ¥1 | — |
 | 乾行AI | qianxing.pro | ¥4 / ¥14 | ¥4 / ¥14 | 支付宝 | — | — |
@@ -130,7 +128,6 @@
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | 支付宝 / 微信 | ¥1 | 可开 |
 | 迈威AI | mxwell.ai | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | — | — | — |
 | OmniaKey | omniakey.com | ¥4.67 / ¥16.34 | ¥4.67 / ¥14.67 | 支付宝 / Stripe | ¥5 | 可开 |
-| 9527CODE | 9527.codes | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | — | — | — |
 | [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | 支付宝 | ¥1 | 可开 |
 | Muze AI | api.muzeai.top | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | — | — | — |
 | SoleAPI | soleapi.com | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | — | — | — |
@@ -139,9 +136,7 @@
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | cooper-api.com | ¥5.33 / ¥18.67 | ¥5.33 / ¥18.67 | 微信 | ¥7 | — |
 | 12API | api.12ai.org | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | — | — | — |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | cctq.ai | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | — |
-| Code0.ai | code0.ai | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 / 微信 / Stripe | ¥1 | 可开 |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | 可开 |
-| xiaojing | open.xiaojingai.com | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
 | 即刻Router API | api.routellm.cn | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | — | — | — |
 | hiapi | hiapi.ai | ¥5.7 / ¥19.94 | ¥5.7 / ¥19.95 | — | — | — |
 | Xcode | xcode.best | ¥6 / ¥21 | ¥6 / ¥21 | 支付宝 | ¥1 | 可开 |
@@ -155,7 +150,6 @@
 | APIB | apib.ai | ¥7.47 / ¥26.14 | ¥7.47 / ¥23.47 | — | — | — |
 | CherryIN | open.cherryin.ai | ¥7.87 / ¥27.54 | ¥7.87 / ¥27.54 | — | — | — |
 | CherryIN | cherryin.net | ¥7.87 / ¥27.54 | ¥7.87 / ¥27.54 | — | — | — |
-| [PackyCode](https://www.findbestapi.com/site/packyapi-com/) | packyapi.ai | ¥8 / ¥28 | ¥8 / ¥28 | 信用卡 / App | ¥100 | 可开 |
 | 智联天下 | token.weiyuntl.com | ¥8 / ¥28 | ¥8 / ¥28 | — | — | — |
 | 球球Token | qiuqiutoken.net | ¥8 / ¥28 | ¥8 / ¥28 | 支付宝 / 微信 / Stripe | ¥1 | 可开 |
 | Crazyrouter | crazyrouter.com | ¥8 / ¥28 | ¥8 / ¥27.87 | — | — | — |
@@ -201,10 +195,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 161 家里，支付宝能充 26 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 156 家里，支付宝能充 23 家、写明能开发票 22 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[GLM中转站推荐：160+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[GLM中转站推荐：150+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-11</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-12</sub>
