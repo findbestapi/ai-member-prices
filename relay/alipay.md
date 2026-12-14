@@ -23,10 +23,11 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-12 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-14 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 起充 | 开票 |
 |---|---|---|---|---|---|---|
+| 词元交易市场 | tk1688.com | ¥0.07 / ¥0.348 | ¥0.465 / ¥2.32 | ¥1.39 / ¥6.94 | ¥1 | 可开 |
 | 柏API | byeapi.top | ¥0.08 / ¥0.4 | ¥1 / ¥5 | — | ¥1 | — |
 | Codex2API | codex2api.com | ¥0.13 / ¥0.65 | ¥0.8 / ¥4 | — | ¥1 | — |
 | [云影 API](https://www.findbestapi.com/site/yyapi-cloud/) | yyapi.cloud | ¥0.16 / ¥0.8 | ¥0.6 / ¥3 | ¥2.1 / ¥10.5 | ¥1 | — |
@@ -123,4 +124,4 @@
 
 网页版：[支付宝能充的API中转站 2026：70+ 家起充金额对比](https://findbestapi.github.io/ai-member-prices/relay/alipay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-12</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-14</sub>

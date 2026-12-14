@@ -2,7 +2,7 @@
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · **GLM / 智谱** · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
-今天 GLM 中转最低价（每百万 token）：GLM-5.4 输入 ¥0.064 / 输出 ¥0.224（A6API），GLM-5.3 输入 ¥0.064 / 输出 ¥0.201（A6API）。
+今天 GLM 中转最低价（每百万 token）：GLM-5.4 输入 ¥0.08 / 输出 ¥0.28（DWON API）。
 
 各家中转站今天的智谱 GLM 报价，按价格从低到高排。
 
@@ -10,7 +10,7 @@
 
 | 站名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.064 / ¥0.224 | ¥0.064 / ¥0.201 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
+| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.308 / ¥0.968 | ¥0.112 / ¥0.352 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥2.4 / ¥8.4 | ¥2.4 / ¥8.4 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
@@ -22,11 +22,10 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-12 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-14 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.064 / ¥0.224 | ¥0.064 / ¥0.201 | — | — | — |
 | DWON API | api.ruan.dpdns.org | ¥0.08 / ¥0.28 | ¥0.08 / ¥0.28 | — | — | — |
 | Moyuu | moyuu.cc | ¥0.08 / ¥0.28 | ¥0.08 / ¥0.28 | — | — | — |
 | yier | api.lukyface.com | ¥0.08 / ¥0.28 | ¥0.08 / ¥0.28 | — | — | — |
@@ -39,12 +38,14 @@
 | For API | foropencode.com | ¥0.28 / ¥0.98 | ¥0.28 / ¥0.88 | 支付宝 | — | — |
 | 璃梦API | api.hakanaiktn.com | ¥0.28 / ¥0.98 | ¥0.28 / ¥0.88 | — | — | — |
 | 飞速API | flyapi.pro | ¥0.28 / ¥0.98 | ¥0.28 / ¥0.88 | — | — | — |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.308 / ¥0.968 | ¥0.112 / ¥0.352 | — | — | — |
 | 嘀嘀嘀 AI | dddai.dev | ¥0.322 / ¥1.13 | ¥0.322 / ¥1.01 | — | — | — |
 | 可乐AI | code28.ccwu.cc | ¥0.35 / ¥1.22 | ¥0.35 / ¥1.1 | — | — | — |
 | Helstare | api.star-mc.top | ¥0.373 / ¥1.31 | ¥0.373 / ¥1.17 | — | — | — |
 | ergouzi | ergouzi.life | ¥0.42 / ¥1.47 | ¥0.42 / ¥1.32 | — | — | — |
 | OpenLux | openlux.ai | ¥0.42 / ¥1.47 | ¥0.42 / ¥1.32 | — | — | — |
 | cloudroute | cloudroute.si | ¥0.44 / ¥1.54 | ¥0.44 / ¥1.54 | — | — | — |
+| 词元交易市场 | tk1688.com | ¥0.465 / ¥1.46 | — | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 | 可开 |
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.469 / ¥1.64 | ¥0.469 / ¥1.64 | 支付宝 / 微信 | ¥10 | 可开 |
 | Jasper | api.yjs.im | ¥0.48 / ¥1.68 | ¥0.48 / ¥1.68 | — | — | — |
 | 汪汪の中转站 | api.hyhawang.com | ¥0.49 / ¥1.71 | ¥0.49 / ¥1.54 | — | — | — |
@@ -195,10 +196,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 156 家里，支付宝能充 23 家、写明能开发票 22 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 157 家里，支付宝能充 24 家、写明能开发票 23 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：150+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-12</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-14</sub>

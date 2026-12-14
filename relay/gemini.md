@@ -10,11 +10,11 @@
 
 | 站名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.238 / ¥1.19 | ¥0.272 / ¥1.36 | ¥0.272 / ¥1.36 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | ¥0.3 / ¥1.5 | ¥0.2 / ¥1 | ¥0.2 / ¥1 | 微信 / USDT | ¥12.5 | 可开 | [去官网](https://www.findbestapi.com/go/api-gpt-ge/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.45 / ¥2.25 | ¥0.6 / ¥3 | ¥0.6 / ¥3 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | ¥0.9 / ¥4.5 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | 支付宝 | — | 可开 | [去官网](https://www.findbestapi.com/go/right-codes/) |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | ¥0.945 / ¥4.72 | ¥0.63 / ¥3.15 | ¥0.63 / ¥3.15 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/linkapi-ai/) |
+| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.994 / ¥4.97 | ¥0.8 / ¥4 | ¥0.933 / ¥4.67 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥1.6 / ¥8 | ¥2 / ¥10 | ¥0.6 / ¥3 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | ¥2.1 / ¥10.5 | ¥1.4 / ¥7 | ¥1.4 / ¥7 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/api-ikuncode-cc/) |
 | [云影 API](https://www.findbestapi.com/site/yyapi-cloud/) | ¥2.1 / ¥10.5 | ¥1.4 / ¥7 | ¥1.4 / ¥7 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/yyapi-cloud/) |
@@ -23,14 +23,13 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-12 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-14 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini 3.1 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
 | 不吃坤肉 | img.yunfei.best | ¥0.15 / ¥0.75 | — | — | ¥0.2 / ¥1.2 | — | — | — |
 | KiosAPI | kiosapi.com | ¥0.18 / ¥0.9 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | — | — | — | — |
 | 100 Hub | sub.aiboys.xyz | ¥0.225 / ¥1.12 | — | — | — | 易支付 / USDT | ¥10 | — |
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.238 / ¥1.19 | ¥0.272 / ¥1.36 | ¥0.272 / ¥1.36 | ¥0.272 / ¥1.63 | — | — | — |
 | ergouzi | ergouzi.life | ¥0.27 / ¥1.35 | ¥0.36 / ¥1.8 | ¥0.36 / ¥1.8 | — | — | — | — |
 | Moyuu | moyuu.cc | ¥0.27 / ¥1.35 | ¥0.36 / ¥1.8 | ¥0.36 / ¥1.8 | — | — | — | — |
 | YunServer API | api.yunserver.cn | ¥0.27 / ¥1.35 | — | — | — | — | — | — |
@@ -111,6 +110,7 @@
 | TokenDuo | tokenduo.cc | ¥0.903 / ¥4.51 | — | — | ¥0.6 / ¥3.6 | — | — | — |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | linkapi.ai | ¥0.945 / ¥4.72 | ¥0.63 / ¥3.15 | ¥0.63 / ¥3.15 | ¥0.63 / ¥2.5 | 支付宝 / 微信 | ¥1 | — |
 | AI神鸡 | aishenji.top | ¥0.96 / ¥4.8 | — | — | ¥0.64 / ¥3.84 | 易支付 / USDT | ¥1 | — |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.994 / ¥4.97 | ¥0.8 / ¥4 | ¥0.933 / ¥4.67 | ¥0.357 / ¥2.14 | — | — | — |
 | TokOne | tokone.ai | ¥1.05 / ¥5.25 | ¥1.4 / ¥7 | ¥1.4 / ¥7 | ¥1.4 / ¥8.4 | — | — | — |
 | AIHub | aihub.dog | ¥1.05 / ¥5.25 | — | — | ¥0.7 / ¥4.2 | 易支付 | ¥1 | — |
 | gods | meisgold.top | ¥1.05 / ¥5.25 | — | — | ¥0.7 / ¥4.2 | 易支付 | — | — |
@@ -122,6 +122,7 @@
 | Codex For | blackaicoding.com | ¥1.22 / ¥6.08 | ¥0.811 / ¥4.05 | ¥0.811 / ¥4.05 | — | 易支付 | ¥1 | — |
 | Kedaya AI 中转站 | kedaya.ai | ¥1.26 / ¥6.3 | ¥1.68 / ¥8.4 | ¥0.3 / ¥1.5 | — | — | — | — |
 | 可乐AI | code28.ccwu.cc | ¥1.35 / ¥6.75 | ¥1 / ¥5 | ¥1 / ¥5 | ¥1 / ¥6 | — | — | — |
+| 词元交易市场 | tk1688.com | ¥1.39 / ¥6.94 | ¥1.86 / ¥9.29 | ¥1.97 / ¥9.87 | — | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 | 可开 |
 | Die Ge | diegeai.com | ¥1.5 / ¥7.5 | ¥1 / ¥5 | ¥1 / ¥5 | ¥1 / ¥6 | 微信 | ¥10 | 可开 |
 | 换API | huanapi.com | ¥1.5 / ¥7.5 | ¥1 / ¥5 | ¥1 / ¥5 | ¥1 / ¥6 | — | — | — |
 | 白鸟 | bnwu.top | ¥1.5 / ¥7.5 | ¥1 / ¥5 | ¥1 / ¥5 | ¥1 / ¥1 | — | — | — |
@@ -297,10 +298,10 @@
 
 **怎么挑 Gemini 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 253 家里，支付宝能充 49 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 254 家里，支付宝能充 50 家、写明能开发票 35 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Gemini中转站推荐：250+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-12</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-14</sub>

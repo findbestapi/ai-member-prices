@@ -2,7 +2,7 @@
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · **Grok** · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
-今天 Grok 中转最低价（每百万 token）：Grok 4.7 输入 ¥0.008 / 输出 ¥0.024（A6API）。
+今天 Grok 中转最低价（每百万 token）：Grok 4.7 输入 ¥0.02 / 输出 ¥0.06（Code-Plan（内部站点））。
 
 各家 Grok 中转站今天在售 Grok 模型的报价，按价格从低到高排。
 
@@ -10,7 +10,7 @@
 
 | 站名 | Grok 4.7 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.008 / ¥0.024 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
+| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.024 / ¥0.072 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.12 / ¥0.36 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.2 / ¥0.599 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | ¥0.2 / ¥0.6 | 支付宝 | — | 可开 | [去官网](https://www.findbestapi.com/go/right-codes/) |
@@ -23,14 +23,14 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-12 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-14 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.008 / ¥0.024 | — | — | — |
 | Code-Plan（内部站点） | o-ai.me | ¥0.02 / ¥0.06 | — | — | — |
 | Pipio | pipio.io | ¥0.02 / ¥0.06 | — | — | — |
 | 鑫旺Neko API | 790053500.com | ¥0.02 / ¥0.06 | — | — | — |
+| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.024 / ¥0.072 | — | — | — |
 | PRY API | bearlab.ai | ¥0.04 / ¥0.12 | 支付宝 / 微信 | ¥10 | — |
 | ergouzi | ergouzi.life | ¥0.052 / ¥0.156 | — | — | — |
 | SixthSense LLM | sixthsense-llm.com | ¥0.055 / ¥0.164 | — | — | — |
@@ -46,6 +46,7 @@
 | BudgetAI | budgetai.cc | ¥0.12 / ¥0.36 | 支付宝 / 加密货币 | $10 | 可开 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥0.12 / ¥0.36 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 |
 | SKY小站 · AI API 中转站 | api.skyapi.asia | ¥0.12 / ¥0.36 | — | — | — |
+| 词元交易市场 | tk1688.com | ¥0.139 / ¥0.418 | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 | 可开 |
 | OpenLux | openlux.ai | ¥0.147 / ¥0.441 | — | — | — |
 | Krisphyn API | api.krisphyn.cc | ¥0.15 / ¥0.45 | — | — | — |
 | Tokeness | tokeness.ai | ¥0.15 / ¥0.45 | — | — | — |
@@ -236,10 +237,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 192 家里，支付宝能充 34 家、写明能开发票 31 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 193 家里，支付宝能充 35 家、写明能开发票 32 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：190+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-12</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-14</sub>

@@ -23,11 +23,12 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-12 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-14 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
 | BudgetAI | budgetai.cc | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 |
+| 词元交易市场 | tk1688.com | ¥0.07 / ¥0.348 | ¥0.465 / ¥2.32 | ¥1.39 / ¥6.94 | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 |
 | 合聚API | hejuapi.com | ¥0.08 / ¥0.4 | ¥0.6 / ¥3 | ¥0.375 / ¥1.88 | 支付宝 / 微信 | ¥5 |
 | apikl.ai | apikl.ai | ¥0.1 / ¥0.5 | ¥0.24 / ¥1.2 | ¥0.45 / ¥2.25 | — | — |
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.12 / ¥0.6 | ¥1 / ¥5 | — | — | ¥1 |
@@ -93,4 +94,4 @@
 
 网页版：[能开发票的API中转站 2026：40+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-12</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-14</sub>
