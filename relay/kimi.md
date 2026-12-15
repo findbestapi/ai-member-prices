@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-14 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-15 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | 星空 AI | xingkongig.cc | ¥0.23 / ¥1.2 | ¥0.354 / ¥1.77 | — | — | — |
 | LAYSO | laysoai.com | ¥0.254 / ¥1.33 | ¥0.39 / ¥1.95 | — | — | — |
 | UNIKEY | getunikey.ai | ¥0.26 / ¥1.36 | ¥0.4 / ¥1.6 | — | — | — |
+| 词元交易市场 | tk1688.com | ¥0.26 / ¥1.36 | ¥0.4 / ¥2 | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 | 可开 |
 | 飞速API | flyapi.pro | ¥0.292 / ¥1.53 | ¥0.45 / ¥2.25 | — | — | — |
 | BudgetAI | budgetai.cc | ¥0.351 / ¥1.84 | ¥0.54 / ¥2.7 | 支付宝 / 加密货币 | $10 | 可开 |
 | 璃梦API | api.hakanaiktn.com | ¥0.39 / ¥2.04 | ¥0.6 / ¥3 | — | — | — |
@@ -41,6 +42,7 @@
 | 可乐AI | code28.ccwu.cc | ¥0.48 / ¥2.51 | ¥0.737 / ¥3.69 | — | — | — |
 | Helstare | api.star-mc.top | ¥0.52 / ¥2.72 | ¥0.8 / ¥4 | — | — | — |
 | ergouzi | ergouzi.life | ¥0.534 / ¥2.79 | ¥0.822 / ¥4.11 | — | — | — |
+| 66API | 66api.live | ¥0.549 / ¥2.87 | ¥0.844 / ¥4.22 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
 | UnoRouter | unorouter.com | ¥0.581 / ¥3.04 | ¥0.894 / ¥4.47 | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 | — |
 | KiosAPI | kiosapi.com | ¥0.585 / ¥3.06 | ¥0.9 / ¥4.5 | — | — | — |
 | OpenLux | openlux.ai | ¥0.585 / ¥3.06 | ¥0.9 / ¥4.5 | — | — | — |
@@ -49,7 +51,6 @@
 | cloudroute | cloudroute.si | ¥0.715 / ¥3.74 | ¥1.1 / ¥5.5 | — | — | — |
 | Jasper | api.yjs.im | ¥0.78 / ¥4.08 | ¥1.2 / ¥6 | — | — | — |
 | 芒果ai | ai.mggoo.com | ¥0.78 / ¥4.08 | ¥1.2 / ¥6 | — | — | — |
-| 词元交易市场 | tk1688.com | ¥0.871 / ¥4.56 | ¥0.4 / ¥2 | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 | 可开 |
 | Krisphyn API | api.krisphyn.cc | ¥0.91 / ¥4.76 | ¥1.4 / ¥7 | — | — | — |
 | 老喵AI | laomiaoai.com | ¥0.91 / ¥4.76 | ¥1.4 / ¥7 | — | — | — |
 | VideoCaptioner API | videocaptioner.cn | ¥0.936 / ¥4.9 | ¥1.44 / ¥7.2 | — | — | — |
@@ -185,10 +186,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 146 家里，支付宝能充 26 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 147 家里，支付宝能充 27 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：140+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-14</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-15</sub>

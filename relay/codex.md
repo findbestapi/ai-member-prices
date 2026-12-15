@@ -23,13 +23,13 @@
 
 ## 会员和中转哪个划算
 
-ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推荐站 GPT-6.2 Sol 的中间价（输入 / 输出 ¥0.24 / ¥1.2）算，约够 28亿输入 token，或 5.6亿输出 token。
+ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐站 GPT-6.2 Sol 的中间价（输入 / 输出 ¥0.24 / ¥1.2）算，约够 27亿输入 token，或 5.5亿输出 token。
 
 每月用量到不了这个数，中转更省；天天重度用、用量超过它，会员更划算。[看 ChatGPT Pro 20x 代充价格](https://www.findbestapi.com/chatgpt/chatgpt-pro-20x/)
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-14 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-15 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.3 Astra | GPT-6.2 Astra | GPT-6.1 Sol | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -99,6 +99,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 | SpacetimeAI | spacetimeai.cc | ¥0.54 / ¥2.7 | ¥2.16 / ¥10.8 | ¥2.16 / ¥10.8 | ¥0.54 / ¥2.7 | — | — | 可开 |
 | CDNAI | cdnai.org | ¥0.588 / ¥2.94 | ¥2.35 / ¥11.76 | ¥2.35 / ¥11.77 | — | — | — | — |
 | [boxying](https://www.findbestapi.com/site/boxying/) | boxying.com | ¥0.6 / ¥3 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.6 / ¥3 | 支付宝 / 微信 | ¥1 | 可开 |
+| DawCode | dawcode.ai | ¥0.6 / ¥3 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.6 / ¥3 | 微信 | ¥100 | — |
 | Nova AI | 2api.novai.su | ¥0.6 / ¥3 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.6 / ¥3 | — | — | — |
 | Xcode | xcode.best | ¥0.6 / ¥3 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.6 / ¥3 | 支付宝 | ¥1 | 可开 |
 | 旺旺中转站 | api.bbww.top | ¥0.6 / ¥3 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.6 / ¥3 | USDT / Stripe | ¥1 | 可开 |
@@ -175,10 +176,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 
 **怎么挑 Codex 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 125 家里，支付宝能充 39 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 126 家里，支付宝能充 39 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Codex中转站推荐：120+家Codex线路价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/codex/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-14</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-15</sub>
