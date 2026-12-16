@@ -11,6 +11,7 @@
 | 站名 | Grok 4.7 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|
 | [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.024 / ¥0.072 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
+| [66API](https://www.findbestapi.com/site/66api/) | ¥0.101 / ¥0.302 | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.12 / ¥0.36 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.2 / ¥0.599 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | ¥0.2 / ¥0.6 | 支付宝 | — | 可开 | [去官网](https://www.findbestapi.com/go/right-codes/) |
@@ -19,11 +20,10 @@
 | [LinkAI](https://www.findbestapi.com/site/linkai/) | ¥0.6 / ¥1.8 | 支付宝 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/linkai/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥0.64 / ¥1.92 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥0.8 / ¥2.4 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
-| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | ¥1 / ¥3 | 支付宝 | ¥20 | 可开 | [去官网](https://www.findbestapi.com/go/apinebula-com/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-15 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-16 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@
 | Flux | tryflux.net | ¥0.1 / ¥0.3 | — | — | — |
 | nexfaro 探索科技 | nexfaro.com | ¥0.1 / ¥0.3 | — | — | — |
 | 汪汪の中转站 | api.hyhawang.com | ¥0.1 / ¥0.3 | — | — | — |
-| 66API | 66api.live | ¥0.101 / ¥0.302 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
+| [66API](https://www.findbestapi.com/site/66api/) | 66api.live | ¥0.101 / ¥0.302 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
 | BudgetAI | budgetai.cc | ¥0.12 / ¥0.36 | 支付宝 / 加密货币 | $10 | 可开 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥0.12 / ¥0.36 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 |
 | SKY小站 · AI API 中转站 | api.skyapi.asia | ¥0.12 / ¥0.36 | — | — | — |
@@ -151,7 +151,6 @@
 | x-llm | x-llm.net | ¥1 / ¥3 | 支付宝 | — | — |
 | 不吃坤肉 | img.yunfei.best | ¥1 / ¥3 | — | — | — |
 | 小丁AI | xdcn.top | ¥1 / ¥3 | 支付宝 | ¥1 | 可开 |
-| DGB 公益站 | freeapi.dgbmc.top | ¥1.07 / ¥1.6 | — | — | — |
 | CDNAI | cdnai.org | ¥1.18 / ¥3.53 | — | — | — |
 | 12API | api.12ai.org | ¥1.2 / ¥3.6 | — | — | — |
 | Global AI | globalai.vip | ¥1.2 / ¥3.6 | 支付宝 | ¥1 | — |
@@ -238,10 +237,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 194 家里，支付宝能充 36 家、写明能开发票 32 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 193 家里，支付宝能充 36 家、写明能开发票 32 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：190+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-15</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-16</sub>

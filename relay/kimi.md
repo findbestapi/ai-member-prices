@@ -11,6 +11,7 @@
 | 站名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|
 | [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.399 / ¥2 | ¥0.12 / ¥0.6 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
+| [66API](https://www.findbestapi.com/site/66api/) | ¥0.549 / ¥2.87 | ¥0.844 / ¥4.22 | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥3.25 / ¥17 | ¥5 / ¥25 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥3.9 / ¥20.4 | ¥6 / ¥30 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥9.1 / ¥47.6 | ¥13 / ¥65 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
@@ -22,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-15 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-16 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -42,7 +43,7 @@
 | 可乐AI | code28.ccwu.cc | ¥0.48 / ¥2.51 | ¥0.737 / ¥3.69 | — | — | — |
 | Helstare | api.star-mc.top | ¥0.52 / ¥2.72 | ¥0.8 / ¥4 | — | — | — |
 | ergouzi | ergouzi.life | ¥0.534 / ¥2.79 | ¥0.822 / ¥4.11 | — | — | — |
-| 66API | 66api.live | ¥0.549 / ¥2.87 | ¥0.844 / ¥4.22 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
+| [66API](https://www.findbestapi.com/site/66api/) | 66api.live | ¥0.549 / ¥2.87 | ¥0.844 / ¥4.22 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
 | UnoRouter | unorouter.com | ¥0.581 / ¥3.04 | ¥0.894 / ¥4.47 | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 | — |
 | KiosAPI | kiosapi.com | ¥0.585 / ¥3.06 | ¥0.9 / ¥4.5 | — | — | — |
 | OpenLux | openlux.ai | ¥0.585 / ¥3.06 | ¥0.9 / ¥4.5 | — | — | — |
@@ -192,4 +193,4 @@
 
 网页版：[Kimi中转站推荐：140+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-15</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-16</sub>

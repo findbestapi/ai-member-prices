@@ -11,6 +11,7 @@
 | 站名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|
 | [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.021 / ¥0.085 | ¥0.256 / ¥0.768 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
+| [66API](https://www.findbestapi.com/site/66api/) | ¥0.056 / ¥0.223 | ¥0.251 / ¥0.753 | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥0.6 / ¥2.4 | ¥2.7 / ¥8.1 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.672 / ¥2.69 | ¥2.96 / ¥8.87 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
@@ -22,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-15 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-16 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -48,7 +49,7 @@
 | BudgetAI | budgetai.cc | ¥0.054 / ¥0.213 | ¥0.119 / ¥0.356 | 支付宝 / 加密货币 | $10 | 可开 |
 | 狸念API | api.linianai.com | ¥0.054 / ¥0.217 | ¥0.052 / ¥0.156 | — | — | — |
 | cloudroute | cloudroute.si | ¥0.055 / ¥0.22 | ¥0.247 / ¥0.743 | — | — | — |
-| 66API | 66api.live | ¥0.056 / ¥0.223 | ¥0.251 / ¥0.753 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
+| [66API](https://www.findbestapi.com/site/66api/) | 66api.live | ¥0.056 / ¥0.223 | ¥0.251 / ¥0.753 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
 | Helstare | api.star-mc.top | ¥0.06 / ¥0.24 | ¥0.379 / ¥1.14 | — | — | — |
 | 璃梦API | api.hakanaiktn.com | ¥0.06 / ¥0.24 | ¥0.45 / ¥1.35 | — | — | — |
 | 华龙算力 | hualong.online | ¥0.064 / ¥0.256 | ¥0.274 / ¥0.821 | — | — | 可开 |
@@ -243,4 +244,4 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 网页版：[DeepSeek中转站推荐：190+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-15</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-16</sub>

@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-15 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-16 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Sonnet 5.5 | Claude Fable 5.1 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -111,7 +111,6 @@
 | xfastapi | xfastapi.ai | ¥0.64 / ¥3.2 | ¥1.28 / ¥6.4 | ¥0.32 / ¥1.6 | ¥1.6 / ¥8 | airwallex / antom / USDT | ¥30 | — |
 | 阶跃星球AI | chenhijsdjklasdjkapsojdoa.asia | ¥0.64 / ¥3.2 | ¥1.28 / ¥6.4 | ¥0.32 / ¥1.6 | ¥1.6 / ¥8 | 易支付 | ¥1 | — |
 | 超稳API | apiniuma.com | ¥0.706 / ¥3.53 | ¥1.41 / ¥7.06 | ¥0.353 / ¥1.76 | — | — | — | — |
-| CatRouter | catrouter.io | ¥0.719 / ¥3.59 | ¥1.44 / ¥7.19 | ¥0.359 / ¥1.8 | — | — | — | — |
 | Dualseason API | dualseason.com | ¥0.72 / ¥3.6 | ¥1.44 / ¥7.2 | ¥0.36 / ¥1.8 | ¥1.8 / ¥9 | — | — | — |
 | 吉吉 API | jiji.cc | ¥0.72 / ¥3.6 | ¥1.44 / ¥7.2 | ¥0.36 / ¥1.8 | ¥1.8 / ¥9 | 易支付 / Stripe | ¥5 | — |
 | 夯炸了 | hangzhale.com | ¥0.72 / ¥3.6 | ¥1.44 / ¥7.2 | ¥0.36 / ¥1.8 | ¥1.8 / ¥9 | 支付宝 / 微信 | ¥1 | — |
@@ -189,7 +188,7 @@
 | YCY API | ycyapi.cn | ¥1.6 / ¥8 | ¥3.2 / ¥16 | ¥0.8 / ¥4 | ¥4 / ¥20 | — | — | — |
 | lucen | xixiapi.io | ¥1.6 / ¥8 | ¥3.2 / ¥16 | — | ¥4 / ¥20 | — | — | — |
 | 二道贩子API | middleman.asia | ¥1.6 / ¥8 | ¥42.67 / ¥213.36 | ¥0.8 / ¥4 | — | — | — | — |
-| 66API | 66api.live | ¥1.67 / ¥8.37 | ¥3.35 / ¥16.74 | ¥0.837 / ¥4.19 | — | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
+| [66API](https://www.findbestapi.com/site/66api/) | 66api.live | ¥1.67 / ¥8.37 | ¥3.35 / ¥16.74 | ¥0.837 / ¥4.19 | — | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
 | 星链 AI | aixlau.me | ¥1.68 / ¥8.4 | — | ¥0.84 / ¥4.2 | — | haozpay / nineplus / 支付宝 | ¥10 | — |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | ¥1.8 / ¥9 | ¥8 / ¥40 | ¥0.6 / ¥3 | ¥10 / ¥50 | 支付宝 / 微信 | ¥50 | 可开 |
 | DawCode | dawcode.ai | ¥1.8 / ¥9 | ¥8 / ¥40 | ¥0.9 / ¥4.5 | ¥10 / ¥50 | 微信 | ¥100 | — |
@@ -391,10 +390,10 @@
 
 **怎么挑 Claude 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 347 家里，支付宝能充 78 家、写明能开发票 49 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 346 家里，支付宝能充 78 家、写明能开发票 49 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Claude中转站推荐：340+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-15</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-16</sub>
