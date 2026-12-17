@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-16 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-17 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -151,6 +151,7 @@
 | x-llm | x-llm.net | ¥1 / ¥3 | 支付宝 | — | — |
 | 不吃坤肉 | img.yunfei.best | ¥1 / ¥3 | — | — | — |
 | 小丁AI | xdcn.top | ¥1 / ¥3 | 支付宝 | ¥1 | 可开 |
+| DGB 公益站 | freeapi.dgbmc.top | ¥1.07 / ¥1.6 | — | — | — |
 | CDNAI | cdnai.org | ¥1.18 / ¥3.53 | — | — | — |
 | 12API | api.12ai.org | ¥1.2 / ¥3.6 | — | — | — |
 | Global AI | globalai.vip | ¥1.2 / ¥3.6 | 支付宝 | ¥1 | — |
@@ -172,8 +173,8 @@
 | Apilio | apilio.ai | ¥2 / ¥6 | — | — | — |
 | Ark API | windhub.cc | ¥2 / ¥6 | — | — | — |
 | BMCCA | cca.maya.today | ¥2 / ¥6 | 支付宝 / 微信 | ¥1 | — |
-| comfly | ai.comfly.org | ¥2 / ¥6 | — | — | — |
 | Die Ge | diegeai.com | ¥2 / ¥6 | 微信 | ¥10 | 可开 |
+| I Code Easy | icodeeasy.ai | ¥2 / ¥6 | — | — | 可开 |
 | Kkaiapi | kkaiapi.com | ¥2 / ¥6 | — | — | — |
 | Uiuihao API | api.uiuihao.com | ¥2 / ¥6 | — | — | — |
 | 小水管 | api.pie-xian.com | ¥2 / ¥6 | — | — | — |
@@ -237,10 +238,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 193 家里，支付宝能充 36 家、写明能开发票 32 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 194 家里，支付宝能充 36 家、写明能开发票 33 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：190+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-16</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-17</sub>

@@ -2,7 +2,7 @@
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · **Codex** · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
-今天 Codex 线路最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），GPT-6.3 Astra 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
+今天 Codex 线路最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.02 / 输出 ¥0.1（MiloRouter），GPT-6.3 Astra 输入 ¥0.08 / 输出 ¥0.4（MiloRouter）。
 
 各家中转站今天 Codex 线路（渠道名带 Codex 的 GPT 分组）的报价，按价格从低到高排。
 
@@ -29,13 +29,13 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-15 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-17 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.3 Astra | GPT-6.2 Astra | GPT-6.1 Sol | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
+| MiloRouter | milorouter.com | ¥0.02 / ¥0.1 | ¥0.08 / ¥0.4 | ¥0.12 / ¥0.6 | — | — | $1 | — |
 | KiosAPI | kiosapi.com | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | ¥0.03 / ¥0.15 | — | — | — |
 | BudgetAI | budgetai.cc | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 | 可开 |
-| MiloRouter | milorouter.com | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | — | — | $1 | — |
 | 寒鹤的小破站 | api.hanhegufei.online | ¥0.05 / ¥0.25 | ¥0.2 / ¥1 | ¥0.2 / ¥1 | — | — | — | — |
 | [ai98pro](https://www.findbestapi.com/site/ai98pro/) | ai98pro.xyz | ¥0.058 / ¥0.29 | ¥0.232 / ¥1.16 | ¥0.232 / ¥1.16 | ¥0.058 / ¥0.29 | — | — | — |
 | OpenLux | openlux.ai | ¥0.073 / ¥0.368 | ¥0.294 / ¥1.47 | ¥0.294 / ¥1.47 | ¥0.073 / ¥0.368 | — | — | — |
@@ -142,7 +142,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | [TimiCC](https://www.findbestapi.com/site/timicc-com/) | timicc.com | ¥2 / ¥10 | ¥8 / ¥40.01 | ¥8 / ¥40.01 | ¥2 / ¥10 | — | — | — |
 | 维塔斯 AI | dmapi.ai | ¥2.1 / ¥10.5 | ¥16.8 / ¥84 | ¥16.8 / ¥84 | ¥4.2 / ¥21 | 支付宝 / 微信 | ¥10 | 可开 |
 | 枢码AI | hubcodex.fun | ¥2.4 / ¥12 | ¥9.6 / ¥48 | ¥9.6 / ¥48 | ¥3 / ¥4.5 | 易支付 | ¥1 | 可开 |
-| [Codeagent API](https://www.findbestapi.com/site/codeagent-cloud/) | codeagent.cloud | ¥3.2 / ¥16 | ¥12.8 / ¥64 | ¥12.8 / ¥64 | ¥3.2 / ¥16 | — | — | — |
 | FlyRouter | flyrouter.ai | ¥3.33 / ¥16.67 | ¥13.34 / ¥66.68 | ¥13.34 / ¥66.68 | — | — | — | — |
 | ccgo | ccgoai.club | ¥5 / ¥25 | — | — | ¥5 / ¥7.5 | 支付宝 / xunhupay / 微信 | ¥1 | — |
 | APIYI | api.apiyi.com | ¥6.67 / ¥33.34 | ¥26.67 / ¥133.35 | ¥26.67 / ¥133.35 | ¥6.67 / ¥33.34 | — | — | — |
@@ -176,10 +175,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 **怎么挑 Codex 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 126 家里，支付宝能充 39 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 125 家里，支付宝能充 39 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Codex中转站推荐：120+家Codex线路价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/codex/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-15</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-17</sub>

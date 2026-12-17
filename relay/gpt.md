@@ -29,17 +29,17 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-16 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-17 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.3 Astra | GPT-6.2 Astra | GPT-6.1 Sol | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
 | DWON API | api.ruan.dpdns.org | ¥0.01 / ¥0.05 | ¥0.04 / ¥0.2 | ¥0.04 / ¥0.2 | — | — | — | — |
+| MiloRouter | milorouter.com | ¥0.01 / ¥0.05 | ¥0.04 / ¥0.2 | ¥0.12 / ¥0.6 | — | — | $1 | — |
 | YunServer API | api.yunserver.cn | ¥0.015 / ¥0.075 | ¥0.06 / ¥0.3 | ¥0.06 / ¥0.3 | — | — | — | — |
 | ergouzi | ergouzi.life | ¥0.022 / ¥0.11 | ¥0.088 / ¥0.44 | ¥0.088 / ¥0.44 | — | — | — | — |
 | AI giá rẻ | llm.trnhieu.dev | ¥0.027 / ¥0.135 | ¥0.115 / ¥0.576 | ¥0.115 / ¥0.577 | — | — | — | — |
 | KiosAPI | kiosapi.com | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | ¥0.03 / ¥0.15 | — | — | — |
 | BudgetAI | budgetai.cc | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 | 可开 |
-| MiloRouter | milorouter.com | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | — | — | $1 | — |
 | SixthSense LLM | sixthsense-llm.com | ¥0.033 / ¥0.164 | ¥0.131 / ¥0.656 | ¥0.131 / ¥0.656 | ¥0.033 / ¥0.164 | — | — | — |
 | Kedaya AI 中转站 | kedaya.ai | ¥0.04 / ¥0.2 | ¥0.16 / ¥0.8 | ¥0.16 / ¥0.8 | ¥0.12 / ¥0.6 | — | — | — |
 | 寒鹤的小破站 | api.hanhegufei.online | ¥0.05 / ¥0.25 | ¥0.2 / ¥1 | ¥0.2 / ¥1 | — | — | — | — |
@@ -236,6 +236,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.8 / ¥4 | ¥3.2 / ¥16 | ¥3.2 / ¥16 | ¥0.8 / ¥4 | 支付宝 | — | 可开 |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥0.8 / ¥4 | ¥3.2 / ¥16 | ¥3.2 / ¥16 | ¥0.8 / ¥4 | 支付宝 / USDT | ¥10 | 可开 |
 | 球球Token | qiuqiutoken.net | ¥0.8 / ¥4 | ¥3.2 / ¥16 | ¥3.2 / ¥16 | ¥0.8 / ¥4 | 支付宝 / 微信 / Stripe | ¥1 | 可开 |
+| I Code Easy | icodeeasy.ai | ¥0.8 / ¥4 | ¥3.2 / ¥16 | — | — | — | — | 可开 |
 | BANK OF TOKEN | supply.boft.ai | ¥0.8 / ¥4 | — | — | ¥0.8 / ¥1.2 | 易支付 | ¥1 | — |
 | island AI Coding | codex789.com | ¥0.8 / ¥4 | — | — | ¥0.8 / ¥1.2 | 支付宝 | ¥10 | — |
 | OpenToken | otokapi.com | ¥0.8 / ¥4 | — | — | ¥0.8 / ¥1.2 | — | — | — |
@@ -291,7 +292,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | AI8 | ai8.my | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | — | — | — |
 | Apilio | apilio.ai | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | — | — | — |
 | BMCCA | cca.maya.today | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | 支付宝 / 微信 | ¥1 | — |
-| comfly | ai.comfly.org | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | — | — | — |
 | Kkaiapi | kkaiapi.com | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | — | — | — |
 | Muxueai API | muxueai.pro | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | — | — | — |
 | QweApi | qweapi.com | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | — | — | — |
@@ -310,7 +310,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 | Lumda AI | lumdatech.com | ¥2.8 / ¥14 | ¥11.2 / ¥56 | ¥11.2 / ¥56 | — | — | — | — |
 | V-API | v-api.de5.net | ¥2.92 / ¥14.6 | ¥11.68 / ¥58.4 | ¥11.68 / ¥58.4 | ¥2.92 / ¥14.6 | — | — | — |
 | Hyperapi | hyperapi.cc | ¥3 / ¥15 | ¥12 / ¥60 | ¥12 / ¥60 | ¥3 / ¥15 | — | — | — |
-| [Codeagent API](https://www.findbestapi.com/site/codeagent-cloud/) | codeagent.cloud | ¥3.2 / ¥16 | ¥12.8 / ¥64 | ¥12.8 / ¥64 | ¥3.2 / ¥16 | — | — | — |
 | CC中转 | yancc.cloud | ¥3.33 / ¥16.67 | ¥4.8 / ¥24 | ¥4.8 / ¥24 | ¥3.33 / ¥16.67 | — | — | — |
 | hiapi | hiapi.ai | ¥3.33 / ¥16.67 | ¥13.34 / ¥66.68 | ¥13.34 / ¥66.68 | ¥3.33 / ¥16.67 | — | — | — |
 | AgentGate | agentgate.cc | ¥3.33 / ¥16.67 | ¥13.34 / ¥66.68 | ¥13.34 / ¥66.68 | — | — | — | — |
@@ -383,10 +382,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥659 / 月。这笔钱按上面推荐�
 
 **怎么挑 GPT 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 333 家里，支付宝能充 66 家、写明能开发票 44 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 332 家里，支付宝能充 66 家、写明能开发票 45 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GPT中转站推荐：330+家OpenAI中转站价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gpt/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-16</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-17</sub>
