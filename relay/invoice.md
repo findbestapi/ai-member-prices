@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-17 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-18 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | YeToken | yetoken.vip | ¥0.14 / ¥0.7 | ¥0.16 / ¥0.8 | ¥0.33 / ¥1.65 | — | — |
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.151 / ¥0.753 | ¥0.384 / ¥1.92 | ¥0.379 / ¥1.89 | 支付宝 / 微信 | ¥10 |
 | Bot Compute Fabric | botcf.com | ¥0.16 / ¥0.8 | ¥0.48 / ¥2.4 | ¥0.45 / ¥2.25 | — | — |
+| 悟空API | wukong.support | ¥0.16 / ¥0.8 | ¥0.6 / ¥3 | ¥1.5 / ¥7.5 | 支付宝 | ¥1 |
 | AI 搬运工 | aimover.cc | ¥0.17 / ¥0.85 | ¥0.32 / ¥1.6 | — | 支付宝 | ¥1 |
 | Die Ge | diegeai.com | ¥0.18 / ¥0.9 | ¥1 / ¥5 | ¥1.5 / ¥7.5 | 微信 | ¥10 |
 | WAWA ZZ API | wawazz.xyz | ¥0.18 / ¥0.9 | ¥1.6 / ¥8 | ¥0.525 / ¥2.62 | — | — |
@@ -96,4 +97,4 @@
 
 网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-17</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-18</sub>
