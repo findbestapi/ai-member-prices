@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-18 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-19 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -90,6 +90,7 @@
 | MartLLM | martllm.com | ¥1.59 / ¥8.34 | ¥2.46 / ¥12.6 | — | — | — |
 | 555 | 555aiapi.com | ¥1.69 / ¥8.84 | ¥2.6 / ¥13 | — | — | — |
 | AutoRouter | autorouter.top | ¥1.95 / ¥10.2 | ¥3 / ¥15 | — | — | — |
+| CodingRouter | api.codingrouter.ai | ¥1.95 / ¥10.2 | ¥3 / ¥15 | Stripe | ¥10 | — |
 | DragonAPI | dragon3api.com | ¥1.95 / ¥10.2 | ¥3 / ¥15 | — | — | — |
 | Getezo中转 | getezo.com | ¥1.95 / ¥10.2 | ¥3 / ¥15 | — | — | — |
 | LaneAI | api.laneai.dev | ¥1.95 / ¥10.2 | ¥3 / ¥15 | — | — | — |
@@ -211,10 +212,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 171 家里，支付宝能充 27 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 172 家里，支付宝能充 27 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：170+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-18</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-19</sub>

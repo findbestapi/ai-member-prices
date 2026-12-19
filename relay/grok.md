@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-18 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-19 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -141,6 +141,7 @@
 | MagicPic | llm.magicpic.art | ¥0.54 / ¥1.62 | — | — | — |
 | 97api | 97api.com | ¥0.6 / ¥1.8 | — | — | — |
 | Codex2API | codex2api.com | ¥0.6 / ¥1.8 | 支付宝 / 微信 | ¥1 | — |
+| CodingRouter | api.codingrouter.ai | ¥0.6 / ¥1.8 | Stripe | ¥10 | — |
 | [LinkAI](https://www.findbestapi.com/site/linkai/) | linkai.pics | ¥0.6 / ¥1.8 | 支付宝 | ¥5 | 可开 |
 | Ruoli API | ruoli.dev | ¥0.6 / ¥1.8 | — | — | — |
 | Telangpu API | telangpuapi.com | ¥0.6 / ¥1.8 | — | — | — |
@@ -259,10 +260,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 215 家里，支付宝能充 37 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 216 家里，支付宝能充 37 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：210+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-18</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-19</sub>

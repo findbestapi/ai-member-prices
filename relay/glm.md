@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-18 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-19 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -96,6 +96,7 @@
 | 云枢 API | nextpro.top | ¥1.2 / ¥4.2 | ¥1.2 / ¥4.2 | — | — | — |
 | MagicPic | llm.magicpic.art | ¥1.36 / ¥4.76 | ¥1.36 / ¥4.76 | — | — | — |
 | Ark API | windhub.cc | ¥1.4 / ¥4.9 | ¥1.4 / ¥4.4 | — | — | — |
+| CodingRouter | api.codingrouter.ai | ¥1.4 / ¥4.9 | ¥1.4 / ¥4.4 | Stripe | ¥10 | — |
 | corealgos | corealgos.com | ¥1.42 / ¥4.98 | ¥1.42 / ¥7.11 | 微信 | ¥1 | — |
 | 冬雪API | api.snowinter.top | ¥1.44 / ¥5.04 | — | — | — | — |
 | 2Y API | yyapis.com | ¥1.6 / ¥5.6 | ¥1.6 / ¥5.6 | — | — | — |
@@ -212,10 +213,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 172 家里，支付宝能充 25 家、写明能开发票 24 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 173 家里，支付宝能充 25 家、写明能开发票 24 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：170+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-18</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-19</sub>
