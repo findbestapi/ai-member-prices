@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-18 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-20 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -55,7 +55,6 @@
 | 旺旺中转站 | api.bbww.top | ¥0.6 / ¥3 | ¥0.4 / ¥2 | ¥0.333 / ¥1.67 | USDT / Stripe | ¥1 |
 | [boxying](https://www.findbestapi.com/site/boxying/) | boxying.com | ¥0.6 / ¥3 | ¥1.2 / ¥6 | — | 支付宝 / 微信 | ¥1 |
 | Xcode | xcode.best | ¥0.6 / ¥3 | ¥6.8 / ¥34 | ¥1.5 / ¥7.5 | 支付宝 | ¥1 |
-| Luxery API | luxerycaseglobal.com | ¥0.6 / ¥3 | ¥7.2 / ¥36 | — | 支付宝 / 微信 | — |
 | SubRouter | subrouter.ai | ¥0.667 / ¥3.33 | ¥3.2 / ¥16 | ¥1.2 / ¥6 | — | — |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥3.6 / ¥18 | 支付宝 | ¥20 |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.8 / ¥4 | ¥1.2 / ¥6 | ¥0.9 / ¥4.5 | 支付宝 | — |
@@ -97,4 +96,4 @@
 
 网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-18</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-20</sub>

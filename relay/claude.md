@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-19 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-20 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Sonnet 5.5 | Claude Fable 5.1 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -336,7 +336,6 @@
 | Xcode | xcode.best | ¥6.8 / ¥34 | ¥13.6 / ¥68 | ¥3.4 / ¥17 | ¥17 / ¥85 | 支付宝 | ¥1 | 可开 |
 | YesCode | co.yes.vg | ¥6.8 / ¥34 | ¥13.6 / ¥68 | ¥3.4 / ¥17 | ¥17 / ¥85 | — | — | — |
 | Fantasy | fantasyapi.top | ¥7.11 / ¥35.52 | ¥14.21 / ¥71.05 | ¥3.55 / ¥17.76 | — | — | — | — |
-| Luxery API | luxerycaseglobal.com | ¥7.2 / ¥36 | ¥4.8 / ¥24 | — | ¥6 / ¥30 | 支付宝 / 微信 | — | 可开 |
 | kksj | cnapi.kksj.org | ¥7.2 / ¥36 | ¥14.4 / ¥72 | ¥2.4 / ¥12 | ¥18 / ¥45 | — | — | — |
 | [AiXor](https://www.findbestapi.com/site/aixor-org/) | aixor.dev | ¥7.2 / ¥36 | ¥54.4 / ¥272 | ¥3.6 / ¥18 | ¥68 / ¥340 | 支付宝 | ¥1 | — |
 | LingxiCode | new.050602.xyz | ¥7.2 / ¥36 | — | — | — | 支付宝 / 微信 | ¥10 | — |
@@ -428,10 +427,10 @@
 
 **怎么挑 Claude 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 384 家里，支付宝能充 79 家、写明能开发票 51 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 383 家里，支付宝能充 78 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Claude中转站推荐：380+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-19</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-20</sub>

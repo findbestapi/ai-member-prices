@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-19 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-20 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -115,7 +115,6 @@
 | Wokey | wokey.ai | ¥2.6 / ¥13.6 | ¥4 / ¥20 | — | — | — |
 | Zerouter | zerouter.ai | ¥2.6 / ¥13.6 | ¥4 / ¥20 | — | — | — |
 | Aiozium | aiozium.com | ¥2.67 / ¥13.34 | ¥1.6 / ¥6.4 | — | — | — |
-| Luxery API | luxerycaseglobal.com | ¥2.92 / ¥15.3 | ¥4.5 / ¥22.5 | 支付宝 / 微信 | — | 可开 |
 | I Code Easy | icodeeasy.ai | ¥3 / ¥14 | — | — | — | 可开 |
 | [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥3.25 / ¥17 | ¥5 / ¥25 | 支付宝 | ¥1 | 可开 |
 | apikl.ai | apikl.ai | ¥3.41 / ¥17.85 | ¥5.25 / ¥26.25 | — | — | 可开 |
@@ -212,10 +211,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 172 家里，支付宝能充 27 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 171 家里，支付宝能充 26 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：170+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-19</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-20</sub>
