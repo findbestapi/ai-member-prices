@@ -14,7 +14,7 @@
 | [66API](https://www.findbestapi.com/site/66api/) | ¥1.68 / ¥5.88 | — | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥2.4 / ¥8.4 | ¥2.4 / ¥8.4 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
-| [H API](https://www.findbestapi.com/site/h-api/) | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/h-api/) |
+| [H API](https://www.findbestapi.com/site/h-api/) | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | ¥5.33 / ¥18.67 | ¥5.33 / ¥18.67 | 微信 | ¥7 | — | [去官网](https://www.findbestapi.com/go/cooper-api-com/) |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/cctq/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-19 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-21 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -138,14 +138,13 @@
 | WAWA ZZ API | wawazz.xyz | ¥4 / ¥14 | ¥4 / ¥14 | — | — | 可开 |
 | Zeus-API | zeusnorun.com | ¥4 / ¥14 | ¥4 / ¥14 | 易支付 | ¥1 | — |
 | 乾行AI | qianxing.pro | ¥4 / ¥14 | ¥4 / ¥14 | 支付宝 | — | — |
-| EastX | eastx.ai | ¥4.2 / ¥14.71 | ¥4.2 / ¥13.2 | — | — | — |
 | YCY API | ycyapi.cn | ¥4.27 / ¥14.94 | ¥4.27 / ¥14.94 | — | — | — |
 | 佛爷API | 988665.xyz | ¥4.27 / ¥14.94 | ¥4.27 / ¥14.94 | — | — | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | 支付宝 / 微信 | ¥1 | 可开 |
 | 迈威AI | mxwell.ai | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | — | — | — |
 | Fantasy | fantasyapi.top | ¥4.48 / ¥15.68 | — | — | — | — |
 | OmniaKey | omniakey.com | ¥4.67 / ¥16.34 | ¥4.67 / ¥14.67 | 支付宝 / Stripe | ¥5 | 可开 |
-| [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | 支付宝 | ¥1 | 可开 |
+| [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | 支付宝 | ¥1 | — |
 | Muze AI | api.muzeai.top | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | — | — | — |
 | SoleAPI | soleapi.com | ¥4.8 / ¥16.8 | ¥4.8 / ¥16.8 | — | — | — |
 | 中仁惠恒-AI | llm.zrshuiwu.com | ¥4.8 / ¥16.8 | — | — | — | — |
@@ -213,10 +212,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 173 家里，支付宝能充 25 家、写明能开发票 24 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 172 家里，支付宝能充 25 家、写明能开发票 23 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：170+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-19</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-21</sub>
