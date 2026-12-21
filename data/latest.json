@@ -1,10 +1,22 @@
 {
   "_doc": "甄选 API 代充价格公开数据。字段白名单：shop/price/kind/wlabel/facts；不含店铺链接与联系方式。",
-  "data_ts": "2026-12-20 22:36",
+  "data_ts": "2026-12-21 22:42",
   "pages": {
     "chatgpt-go": {
       "name": "ChatGPT Go 代充",
       "rows": [
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 27.76,
+          "product": "ChatGPT Go",
+          "shop": "AI Club会员订阅源头",
+          "wlabel": "质保 30 天"
+        },
         {
           "facts": [
             "1 个月",
@@ -17,6 +29,18 @@
           "product": "ChatGPT Go",
           "shop": "大个儿",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 27.94,
+          "product": "ChatGPT Go",
+          "shop": "逐梦AI",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [],
@@ -48,36 +72,24 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 28.37,
-          "product": "ChatGPT Go",
-          "shop": "AI Club会员订阅源头",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 28.78,
-          "product": "ChatGPT Go",
-          "shop": "逐梦AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "质保 30 天"
           ],
           "kind": "code",
           "price": 29.5,
           "product": "ChatGPT Go",
           "shop": "幽羊 AI",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 29.57,
+          "product": "ChatGPT Go",
+          "shop": "小北AI",
           "wlabel": "质保 30 天"
         },
         {
@@ -142,30 +154,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 30.47,
-          "product": "ChatGPT Go",
-          "shop": "小北AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 30.53,
-          "product": "ChatGPT Go",
-          "shop": "土豆AI小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "1 个月",
             "带官方账单",
             "可开发票",
@@ -205,14 +193,15 @@
         },
         {
           "facts": [
-            "1 个月",
-            "带官方账单"
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
           ],
           "kind": "topup",
-          "price": 31.9,
+          "price": 31.74,
           "product": "ChatGPT Go",
-          "shop": "HZ AI",
-          "wlabel": ""
+          "shop": "三小",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -257,6 +246,17 @@
           "product": "ChatGPT Go",
           "shop": "各种ai代充 成品号",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单"
+          ],
+          "kind": "code",
+          "price": 33.0,
+          "product": "ChatGPT Go",
+          "shop": "My的Ai小铺",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -335,6 +335,18 @@
           "product": "ChatGPT Go",
           "shop": "麦门商店",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 34.54,
+          "product": "ChatGPT Go",
+          "shop": "拥抱AI",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -436,19 +448,6 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
-            "1 个月",
-            "iOS 渠道",
-            "到点下车"
-          ],
-          "kind": "topup",
-          "price": 35.0,
-          "product": "ChatGPT Go",
-          "shop": "店铺正在维护",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "质保 30 天"
           ],
           "kind": "code",
@@ -465,18 +464,6 @@
           "price": 35.0,
           "product": "ChatGPT Go",
           "shop": "狗儿",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 35.41,
-          "product": "ChatGPT Go",
-          "shop": "拥抱AI",
           "wlabel": "质保 30 天"
         },
         {
@@ -578,6 +565,17 @@
         },
         {
           "facts": [
+            "质保 30 天",
+            "1 个月"
+          ],
+          "kind": "code",
+          "price": 40.0,
+          "product": "ChatGPT Go",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -630,17 +628,6 @@
           "price": 41.36,
           "product": "ChatGPT Go",
           "shop": "长虹AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "菲区"
-          ],
-          "kind": "code",
-          "price": 42.0,
-          "product": "ChatGPT Go",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
           "wlabel": "质保 30 天"
         },
         {
@@ -737,12 +724,24 @@
           "wlabel": ""
         }
       ],
-      "shops": 64,
+      "shops": 63,
       "url": "https://www.findbestapi.com/chatgpt/chatgpt-go/"
     },
     "chatgpt-platform": {
       "name": "ChatGPT 各档会员",
       "rows": [
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 27.76,
+          "product": "ChatGPT Go",
+          "shop": "AI Club会员订阅源头",
+          "wlabel": "质保 30 天"
+        },
         {
           "facts": [
             "1 个月",
@@ -755,6 +754,18 @@
           "product": "ChatGPT Go",
           "shop": "大个儿",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 27.94,
+          "product": "ChatGPT Go",
+          "shop": "逐梦AI",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [],
@@ -786,46 +797,24 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 28.37,
-          "product": "ChatGPT Go",
-          "shop": "AI Club会员订阅源头",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 28.78,
-          "product": "ChatGPT Go",
-          "shop": "逐梦AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "可能降智"
-          ],
-          "kind": "share",
-          "price": 28.99,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "稳中求胜",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天"
           ],
           "kind": "code",
           "price": 29.5,
           "product": "ChatGPT Go",
           "shop": "幽羊 AI",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 29.57,
+          "product": "ChatGPT Go",
+          "shop": "小北AI",
           "wlabel": "质保 30 天"
         },
         {
@@ -890,30 +879,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 30.47,
-          "product": "ChatGPT Go",
-          "shop": "小北AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 30.53,
-          "product": "ChatGPT Go",
-          "shop": "土豆AI小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "1 个月",
             "带官方账单",
             "可开发票",
@@ -953,14 +918,15 @@
         },
         {
           "facts": [
-            "1 个月",
-            "带官方账单"
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
           ],
           "kind": "topup",
-          "price": 31.9,
+          "price": 31.74,
           "product": "ChatGPT Go",
-          "shop": "HZ AI",
-          "wlabel": ""
+          "shop": "三小",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -1005,6 +971,17 @@
           "product": "ChatGPT Go",
           "shop": "各种ai代充 成品号",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单"
+          ],
+          "kind": "code",
+          "price": 33.0,
+          "product": "ChatGPT Go",
+          "shop": "My的Ai小铺",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -1083,6 +1060,18 @@
           "product": "ChatGPT Go",
           "shop": "麦门商店",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 34.54,
+          "product": "ChatGPT Go",
+          "shop": "拥抱AI",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -1184,19 +1173,6 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
-            "1 个月",
-            "iOS 渠道",
-            "到点下车"
-          ],
-          "kind": "topup",
-          "price": 35.0,
-          "product": "ChatGPT Go",
-          "shop": "店铺正在维护",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "质保 30 天"
           ],
           "kind": "code",
@@ -1213,18 +1189,6 @@
           "price": 35.0,
           "product": "ChatGPT Go",
           "shop": "狗儿",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 35.41,
-          "product": "ChatGPT Go",
-          "shop": "拥抱AI",
           "wlabel": "质保 30 天"
         },
         {
@@ -1294,26 +1258,6 @@
         },
         {
           "facts": [
-            "质保 7 天"
-          ],
-          "kind": "share",
-          "price": 38.5,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "各种ai代充 成品号",
-          "wlabel": "质保 7 天"
-        },
-        {
-          "facts": [
-            "质保 7 天"
-          ],
-          "kind": "share",
-          "price": 38.5,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "小北AI",
-          "wlabel": "质保 7 天"
-        },
-        {
-          "facts": [
             "质保 30 天",
             "1 个月"
           ],
@@ -1342,6 +1286,17 @@
           "price": 39.84,
           "product": "ChatGPT Go",
           "shop": "希思罗AI",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月"
+          ],
+          "kind": "code",
+          "price": 40.0,
+          "product": "ChatGPT Go",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
           "wlabel": "质保 30 天"
         },
         {
@@ -1398,17 +1353,6 @@
           "price": 41.36,
           "product": "ChatGPT Go",
           "shop": "长虹AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "菲区"
-          ],
-          "kind": "code",
-          "price": 42.0,
-          "product": "ChatGPT Go",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
           "wlabel": "质保 30 天"
         },
         {
@@ -1482,9 +1426,9 @@
         {
           "facts": [],
           "kind": "share",
-          "price": 49.37,
+          "price": 47.88,
           "product": "ChatGPT Team / 商业版",
-          "shop": "冷热lab",
+          "shop": "iKun AI小铺",
           "wlabel": ""
         },
         {
@@ -1498,6 +1442,16 @@
           "product": "ChatGPT Go",
           "shop": "蜡笔小新",
           "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 55.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "cc cat",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -1529,17 +1483,6 @@
           "product": "ChatGPT Plus 代充",
           "shop": "王哈哈Ai",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "可能降智",
-            "到点下车"
-          ],
-          "kind": "share",
-          "price": 57.88,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "iKun AI小铺",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -1611,12 +1554,14 @@
         },
         {
           "facts": [
-            "1 个月"
+            "1 个月",
+            "菲区",
+            "自动发货"
           ],
           "kind": "code",
-          "price": 63.32,
+          "price": 63.74,
           "product": "ChatGPT Plus 代充",
-          "shop": "Muse海贼团",
+          "shop": "三小",
           "wlabel": ""
         },
         {
@@ -1679,6 +1624,18 @@
           "wlabel": ""
         },
         {
+          "facts": [
+            "1 个月",
+            "菲区",
+            "自动发货"
+          ],
+          "kind": "code",
+          "price": 65.59,
+          "product": "ChatGPT Plus 代充",
+          "shop": "Muse海贼团",
+          "wlabel": ""
+        },
+        {
           "facts": [],
           "kind": "code",
           "price": 66.82,
@@ -1695,16 +1652,6 @@
           "wlabel": ""
         },
         {
-          "facts": [
-            "到点下车"
-          ],
-          "kind": "share",
-          "price": 70.0,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "映核资源站",
-          "wlabel": ""
-        },
-        {
           "facts": [],
           "kind": "topup",
           "price": 74.02,
@@ -1718,38 +1665,6 @@
           "price": 74.02,
           "product": "ChatGPT Plus 代充",
           "shop": "派大星",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "48 个月",
-            "1 个月"
-          ],
-          "kind": "share",
-          "price": 77.05,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "北橘号铺",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "到点下车"
-          ],
-          "kind": "share",
-          "price": 80.0,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "ai能量小铺",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "48 个月",
-            "1 个月"
-          ],
-          "kind": "share",
-          "price": 80.75,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "天青优质",
           "wlabel": ""
         },
         {
@@ -1837,19 +1752,19 @@
           "kind": "share",
           "price": 87.18,
           "product": "ChatGPT Team / 商业版",
-          "shop": "自营AI 源头",
+          "shop": "三小",
           "wlabel": ""
         },
         {
           "facts": [
-            "质保 25 天",
-            "48 个月"
+            "48 个月",
+            "1 个月"
           ],
           "kind": "share",
-          "price": 89.58,
+          "price": 87.18,
           "product": "ChatGPT Team / 商业版",
-          "shop": "沐沐的店",
-          "wlabel": "质保 25 天"
+          "shop": "自营AI 源头",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -1908,6 +1823,17 @@
         },
         {
           "facts": [
+            "质保 30 天",
+            "菲区"
+          ],
+          "kind": "code",
+          "price": 108.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "小久",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
             "菲区",
             "自动发货"
           ],
@@ -1916,6 +1842,18 @@
           "product": "ChatGPT Plus 代充",
           "shop": "购物 DN发卡网",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 108.93,
+          "product": "ChatGPT Plus 代充",
+          "shop": "APIHub",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -1942,38 +1880,14 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 109.0,
-          "product": "ChatGPT Plus 代充",
-          "shop": "小二",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "1 个月",
-            "菲区",
-            "自动发货"
+            "菲区"
           ],
           "kind": "topup",
-          "price": 109.0,
+          "price": 109.9,
           "product": "ChatGPT Plus 代充",
           "shop": "还没想好",
           "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 109.99,
-          "product": "ChatGPT Plus 代充",
-          "shop": "AI源头",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -2000,14 +1914,14 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "菲区"
+            "质保整个订阅期",
+            "1 个月"
           ],
-          "kind": "code",
+          "kind": "topup",
           "price": 110.0,
           "product": "ChatGPT Plus 代充",
-          "shop": "小久",
-          "wlabel": "质保 30 天"
+          "shop": "小二",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -2062,33 +1976,10 @@
             "质保 30 天",
             "菲区"
           ],
-          "kind": "topup",
-          "price": 111.44,
-          "product": "ChatGPT Plus 代充",
-          "shop": "鲸鱼 AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "菲区"
-          ],
           "kind": "code",
           "price": 112.03,
           "product": "ChatGPT Plus 代充",
           "shop": "KCF卡网新手友好带教程 源头AI稳定供…",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 112.04,
-          "product": "ChatGPT Plus 代充",
-          "shop": "APIHub",
           "wlabel": "质保 30 天"
         },
         {
@@ -2104,24 +1995,25 @@
         {
           "facts": [
             "质保 30 天",
-            "可开发票",
-            "自动发货"
+            "菲区"
           ],
           "kind": "topup",
-          "price": 112.56,
+          "price": 112.05,
           "product": "ChatGPT Plus 代充",
-          "shop": "大鳄鱼官方代充",
+          "shop": "鲸鱼 AI",
           "wlabel": "质保 30 天"
         },
         {
           "facts": [
-            "无质保"
+            "质保整个订阅期",
+            "1 个月",
+            "自动发货"
           ],
           "kind": "topup",
-          "price": 113.07,
+          "price": 112.57,
           "product": "ChatGPT Plus 代充",
           "shop": "开放ai",
-          "wlabel": "无质保"
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -2168,30 +2060,6 @@
           "product": "ChatGPT Plus 代充",
           "shop": "未署名店铺-5",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 115.13,
-          "product": "ChatGPT Plus 代充",
-          "shop": "山姆AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 115.49,
-          "product": "ChatGPT Plus 代充",
-          "shop": "伽马AI小铺",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -2284,6 +2152,17 @@
         },
         {
           "facts": [
+            "质保整个订阅期",
+            "菲区"
+          ],
+          "kind": "code",
+          "price": 118.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
             "质保 30 天"
           ],
           "kind": "topup",
@@ -2367,23 +2246,35 @@
         },
         {
           "facts": [
+            "质保 30 天",
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 119.89,
+          "product": "ChatGPT Plus 代充",
+          "shop": "ai小铺",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 120.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "AI源头批发旗舰店",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
           "price": 120.0,
           "product": "ChatGPT Plus 代充",
           "shop": "Oiai",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保整个订阅期",
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 120.0,
-          "product": "ChatGPT Plus 代充",
-          "shop": "店铺正在维护",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -2395,18 +2286,6 @@
           "price": 120.0,
           "product": "ChatGPT Plus 代充",
           "shop": "未署名店铺-6",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 120.27,
-          "product": "ChatGPT Plus 代充",
-          "shop": "只为交朋友",
           "wlabel": "质保 30 天"
         },
         {
@@ -2448,18 +2327,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 120.99,
-          "product": "ChatGPT Plus 代充",
-          "shop": "CodexTool",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "1 个月",
             "带官方账单",
             "可开发票"
@@ -2482,18 +2349,6 @@
           "product": "ChatGPT Plus 代充",
           "shop": "ZH",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 123.19,
-          "product": "ChatGPT Plus 代充",
-          "shop": "AI 卡券主理人",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -2532,14 +2387,14 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "1 个月"
+            "1 个月",
+            "菲区"
           ],
           "kind": "topup",
           "price": 124.3,
           "product": "ChatGPT Plus 代充",
           "shop": "金幺の小店",
-          "wlabel": "质保 30 天"
+          "wlabel": ""
         },
         {
           "facts": [],
@@ -2657,6 +2512,18 @@
         },
         {
           "facts": [
+            "质保整个订阅期",
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 126.5,
+          "product": "ChatGPT Plus 代充",
+          "shop": "CodexTool",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
             "质保 30 天",
             "菲区"
           ],
@@ -2708,16 +2575,6 @@
         },
         {
           "facts": [
-            "质保整个订阅期"
-          ],
-          "kind": "topup",
-          "price": 129.0,
-          "product": "ChatGPT Plus 代充",
-          "shop": "G小铺",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "无质保"
           ],
           "kind": "topup",
@@ -2746,6 +2603,16 @@
         },
         {
           "facts": [
+            "资格号：还没开会员"
+          ],
+          "kind": "share",
+          "price": 130.0,
+          "product": "ChatGPT Team / 商业版",
+          "shop": "杰克Ai",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期",
             "1 个月",
             "菲区"
@@ -2755,18 +2622,6 @@
           "product": "ChatGPT Plus 代充",
           "shop": "词生量",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 130.55,
-          "product": "ChatGPT Plus 代充",
-          "shop": "绘梦小铺",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -2782,14 +2637,16 @@
         },
         {
           "facts": [
+            "质保 30 天",
             "1 个月",
-            "自动发货"
+            "美区",
+            "iOS 渠道"
           ],
           "kind": "topup",
-          "price": 131.98,
+          "price": 131.58,
           "product": "ChatGPT Plus 代充",
-          "shop": "AI OPC",
-          "wlabel": ""
+          "shop": "山姆AI",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -2825,18 +2682,6 @@
         {
           "facts": [
             "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 137.48,
-          "product": "ChatGPT Plus 代充",
-          "shop": "若依的小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
             "菲区"
           ],
           "kind": "code",
@@ -2844,6 +2689,18 @@
           "product": "ChatGPT Plus 代充",
           "shop": "兔子AI百宝箱",
           "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保整个订阅期",
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 137.5,
+          "product": "ChatGPT Plus 代充",
+          "shop": "若依的小铺",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -2877,7 +2734,7 @@
           "kind": "topup",
           "price": 139.0,
           "product": "ChatGPT Plus 代充",
-          "shop": "X AI",
+          "shop": "Gemini 小当家",
           "wlabel": "质保 30 天"
         },
         {
@@ -3071,6 +2928,17 @@
         },
         {
           "facts": [
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "code",
+          "price": 598.56,
+          "product": "ChatGPT Pro 5x",
+          "shop": "My的Ai小铺",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -3081,39 +2949,26 @@
         },
         {
           "facts": [
-            "1 个月",
-            "到点下车"
-          ],
-          "kind": "topup",
-          "price": 600.0,
-          "product": "ChatGPT Pro 5x",
-          "shop": "店铺正在维护",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "带官方账单",
             "自动发货"
           ],
           "kind": "code",
-          "price": 603.23,
+          "price": 604.26,
           "product": "ChatGPT Pro 5x",
           "shop": "AI Club会员订阅源头",
           "wlabel": "质保 30 天"
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
+            "质保整个订阅期",
             "自动发货"
           ],
           "kind": "topup",
-          "price": 604.46,
+          "price": 604.45,
           "product": "ChatGPT Pro 5x",
-          "shop": "AI源头",
-          "wlabel": "质保 30 天"
+          "shop": "天青优质",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -3150,17 +3005,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "自动发货"
-          ],
-          "kind": "code",
-          "price": 607.34,
-          "product": "ChatGPT Pro 5x",
-          "shop": "逐梦AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -3171,16 +3015,15 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
+            "1 个月",
+            "iOS 渠道",
             "自动发货"
           ],
           "kind": "topup",
-          "price": 617.4,
+          "price": 616.8,
           "product": "ChatGPT Pro 5x",
-          "shop": "JackBao AI 数码店",
-          "wlabel": "质保 30 天"
+          "shop": "Rekki的AI小店",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -3296,17 +3139,6 @@
         {
           "facts": [
             "质保 30 天",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 630.0,
-          "product": "ChatGPT Pro 5x",
-          "shop": "AI小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
             "1 个月"
           ],
           "kind": "topup",
@@ -3325,41 +3157,6 @@
           "product": "ChatGPT Pro 5x",
           "shop": "优质AI科技",
           "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 634.69,
-          "product": "ChatGPT Pro 5x",
-          "shop": "源点数字",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "1 个月"
-          ],
-          "kind": "code",
-          "price": 635.0,
-          "product": "ChatGPT Pro 5x",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 636.85,
-          "product": "ChatGPT Pro 5x",
-          "shop": "源头AI Bot",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -3411,16 +3208,14 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
+            "质保整个订阅期",
+            "菲区"
           ],
           "kind": "topup",
-          "price": 640.44,
-          "product": "ChatGPT Pro 5x",
-          "shop": "绘梦小铺",
-          "wlabel": "质保 30 天"
+          "price": 639.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "与世隔绝的AI小店",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -3450,22 +3245,24 @@
         },
         {
           "facts": [
-            "质保 30 天"
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
           ],
           "kind": "code",
-          "price": 647.64,
+          "price": 646.8,
           "product": "ChatGPT Pro 5x",
-          "shop": "小久",
+          "shop": "Muse海贼团",
           "wlabel": "质保 30 天"
         },
         {
           "facts": [
             "质保 30 天"
           ],
-          "kind": "topup",
+          "kind": "code",
           "price": 647.64,
           "product": "ChatGPT Pro 5x",
-          "shop": "希思罗AI",
+          "shop": "小久",
           "wlabel": "质保 30 天"
         },
         {
@@ -3525,40 +3322,6 @@
         {
           "facts": [
             "质保整个订阅期",
-            "菲区"
-          ],
-          "kind": "topup",
-          "price": 650.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "与世隔绝的AI小店",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "美区",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 650.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "海海星星AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 655.04,
-          "product": "ChatGPT Pro 5x",
-          "shop": "AI 卡券主理人",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保整个订阅期",
             "iOS 渠道"
           ],
           "kind": "topup",
@@ -3607,19 +3370,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 658.56,
-          "product": "ChatGPT Pro 5x",
-          "shop": "各种ai代充 成品号",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "iOS 渠道"
           ],
           "kind": "topup",
@@ -3665,29 +3415,6 @@
         {
           "facts": [
             "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 667.17,
-          "product": "ChatGPT Pro 5x",
-          "shop": "CodexTool",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月",
-            "iOS 渠道",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 667.17,
-          "product": "ChatGPT Pro 5x",
-          "shop": "Rekki的AI小店",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月",
             "带官方账单"
           ],
           "kind": "topup",
@@ -3715,6 +3442,16 @@
           "price": 668.2,
           "product": "ChatGPT Pro 5x",
           "shop": "大牛Ai集合站",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天"
+          ],
+          "kind": "topup",
+          "price": 668.2,
+          "product": "ChatGPT Pro 5x",
+          "shop": "希思罗AI",
           "wlabel": "质保 30 天"
         },
         {
@@ -3830,7 +3567,7 @@
           "kind": "topup",
           "price": 680.02,
           "product": "ChatGPT Pro 5x",
-          "shop": "一梦AI货源",
+          "shop": "源点数字",
           "wlabel": "质保 30 天"
         },
         {
@@ -3853,9 +3590,9 @@
             "带官方账单"
           ],
           "kind": "topup",
-          "price": 685.68,
+          "price": 686.65,
           "product": "ChatGPT Pro 5x",
-          "shop": "Muse海贼团",
+          "shop": "AI 卡券主理人",
           "wlabel": "质保 30 天"
         },
         {
@@ -3959,6 +3696,17 @@
           "wlabel": "质保 30 天"
         },
         {
+          "facts": [
+            "质保 30 天",
+            "带官方账单"
+          ],
+          "kind": "code",
+          "price": 699.04,
+          "product": "ChatGPT Pro 5x",
+          "shop": "绘梦小铺",
+          "wlabel": "质保 30 天"
+        },
+        {
           "facts": [],
           "kind": "topup",
           "price": 700.0,
@@ -4016,17 +3764,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 703.56,
-          "product": "ChatGPT Pro 5x",
-          "shop": "若依的小铺",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "1 个月",
             "iOS 渠道"
@@ -4057,7 +3794,7 @@
           "kind": "topup",
           "price": 715.0,
           "product": "ChatGPT Pro 5x",
-          "shop": "X AI",
+          "shop": "Gemini 小当家",
           "wlabel": ""
         },
         {
@@ -4184,6 +3921,40 @@
         },
         {
           "facts": [
+            "菲区",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 985.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "My的Ai小铺",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 989.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "还没想好",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 990.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "Aisou智充",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -4226,11 +3997,10 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
+            "菲区"
           ],
-          "kind": "topup",
-          "price": 995.1,
+          "kind": "code",
+          "price": 997.15,
           "product": "ChatGPT Pro 20x",
           "shop": "逐梦AI",
           "wlabel": ""
@@ -4250,14 +4020,16 @@
         },
         {
           "facts": [
-            "1 个月",
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
             "自动发货"
           ],
           "kind": "topup",
           "price": 997.16,
           "product": "ChatGPT Pro 20x",
           "shop": "AI源头",
-          "wlabel": ""
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -4281,23 +4053,13 @@
         },
         {
           "facts": [
-            "1 个月",
+            "质保 30 天",
             "菲区"
           ],
           "kind": "topup",
-          "price": 1000.0,
+          "price": 1006.93,
           "product": "ChatGPT Pro 20x",
-          "shop": "Aisou智充",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天"
-          ],
-          "kind": "topup",
-          "price": 1000.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "冷热lab",
+          "shop": "天青优质",
           "wlabel": "质保 30 天"
         },
         {
@@ -4332,6 +4094,30 @@
           "product": "ChatGPT Pro 20x",
           "shop": "yi",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 1017.72,
+          "product": "ChatGPT Pro 20x",
+          "shop": "三小",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1018.5,
+          "product": "ChatGPT Pro 20x",
+          "shop": "JackBao AI 数码店",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -4389,6 +4175,17 @@
         },
         {
           "facts": [
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1026.97,
+          "product": "ChatGPT Pro 20x",
+          "shop": "Rekki的AI小店",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "无质保"
           ],
           "kind": "topup",
@@ -4396,17 +4193,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "开放ai",
           "wlabel": "无质保"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1027.07,
-          "product": "ChatGPT Pro 20x",
-          "shop": "源头AI Bot",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -4432,17 +4218,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "ZH",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1028.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "大鳄鱼官方代充",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -4481,18 +4256,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "1 个月",
-            "菲区"
-          ],
-          "kind": "code",
-          "price": 1030.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "菲区"
           ],
           "kind": "code",
@@ -4500,6 +4263,16 @@
           "product": "ChatGPT Pro 20x",
           "shop": "奥特曼严选",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "无质保"
+          ],
+          "kind": "topup",
+          "price": 1030.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "海海星星AI",
+          "wlabel": "无质保"
         },
         {
           "facts": [
@@ -4546,6 +4319,18 @@
         },
         {
           "facts": [
+            "菲区",
+            "带官方账单",
+            "可开发票"
+          ],
+          "kind": "topup",
+          "price": 1044.75,
+          "product": "ChatGPT Pro 20x",
+          "shop": "AI搬运工",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "1 个月",
             "菲区"
           ],
@@ -4557,14 +4342,16 @@
         },
         {
           "facts": [
-            "1 个月",
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
             "自动发货"
           ],
           "kind": "topup",
           "price": 1047.02,
           "product": "ChatGPT Pro 20x",
           "shop": "一梦AI货源",
-          "wlabel": ""
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -4586,19 +4373,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "AI奥特曼",
           "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1048.56,
-          "product": "ChatGPT Pro 20x",
-          "shop": "老源头AI 可开发票可对公 量大谈价",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -4702,17 +4476,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1067.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "珠世AI",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "菲区"
           ],
@@ -4790,6 +4553,17 @@
         },
         {
           "facts": [
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1078.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "珠世AI",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保 30 天",
             "可开发票"
           ],
@@ -4819,6 +4593,19 @@
           "price": 1079.4,
           "product": "ChatGPT Pro 20x",
           "shop": "皮特小铺",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1079.4,
+          "product": "ChatGPT Pro 20x",
+          "shop": "老源头AI 可开发票可对公 量大谈价",
           "wlabel": "质保 30 天"
         },
         {
@@ -4908,28 +4695,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1096.1,
-          "product": "ChatGPT Pro 20x",
-          "shop": "各种ai代充 成品号",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1096.88,
-          "product": "ChatGPT Pro 20x",
-          "shop": "CodexTool",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "带官方账单"
           ],
@@ -5014,17 +4779,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1108.18,
-          "product": "ChatGPT Pro 20x",
-          "shop": "Rekki的AI小店",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保整个订阅期",
             "1 个月",
             "带官方账单",
@@ -5038,6 +4792,17 @@
         },
         {
           "facts": [
+            "质保整个订阅期",
+            "菲区"
+          ],
+          "kind": "code",
+          "price": 1109.21,
+          "product": "ChatGPT Pro 20x",
+          "shop": "源头AI Bot",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
             "菲区"
           ],
           "kind": "code",
@@ -5045,6 +4810,20 @@
           "product": "ChatGPT Pro 20x",
           "shop": "小猴源头",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月",
+            "带官方账单",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1111.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "各种ai代充 成品号",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -5113,6 +4892,17 @@
           "wlabel": "质保 30 天"
         },
         {
+          "facts": [
+            "质保 30 天",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 1130.8,
+          "product": "ChatGPT Pro 20x",
+          "shop": "CodexTool",
+          "wlabel": "质保 30 天"
+        },
+        {
           "facts": [],
           "kind": "topup",
           "price": 1130.8,
@@ -5143,17 +4933,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "牟利ai",
           "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "菲区"
-          ],
-          "kind": "topup",
-          "price": 1144.16,
-          "product": "ChatGPT Pro 20x",
-          "shop": "天青优质",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -5231,17 +5010,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1164.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "JackBao AI 数码店",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "菲区"
           ],
@@ -5266,7 +5034,6 @@
           "facts": [
             "质保 30 天",
             "1 个月",
-            "iOS 渠道",
             "可开发票"
           ],
           "kind": "topup",
@@ -5308,17 +5075,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "哈基米站",
           "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "到点下车"
-          ],
-          "kind": "topup",
-          "price": 1180.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "店铺正在维护",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -5445,7 +5201,7 @@
           "kind": "topup",
           "price": 1270.0,
           "product": "ChatGPT Pro 20x",
-          "shop": "X AI",
+          "shop": "Gemini 小当家",
           "wlabel": ""
         },
         {
@@ -5467,6 +5223,19 @@
           "price": 1275.0,
           "product": "ChatGPT Pro 20x",
           "shop": "Tiger AI・源头工厂",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "美区",
+            "iOS 渠道",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "code",
+          "price": 1285.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "AI源头",
           "wlabel": ""
         },
         {
@@ -5534,12 +5303,22 @@
           "wlabel": "无质保"
         }
       ],
-      "shops": 177,
+      "shops": 173,
       "url": "https://www.findbestapi.com/chatgpt/"
     },
     "chatgpt-plus-recharge": {
       "name": "ChatGPT Plus 代充",
       "rows": [
+        {
+          "facts": [
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 55.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "cc cat",
+          "wlabel": ""
+        },
         {
           "facts": [
             "菲区"
@@ -5630,12 +5409,14 @@
         },
         {
           "facts": [
-            "1 个月"
+            "1 个月",
+            "菲区",
+            "自动发货"
           ],
           "kind": "code",
-          "price": 63.32,
+          "price": 63.74,
           "product": "ChatGPT Plus 代充",
-          "shop": "Muse海贼团",
+          "shop": "三小",
           "wlabel": ""
         },
         {
@@ -5684,6 +5465,18 @@
           "product": "ChatGPT Plus 代充",
           "shop": "壹号铺",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "菲区",
+            "自动发货"
+          ],
+          "kind": "code",
+          "price": 65.59,
+          "product": "ChatGPT Plus 代充",
+          "shop": "Muse海贼团",
+          "wlabel": ""
         },
         {
           "facts": [],
@@ -5740,6 +5533,17 @@
         },
         {
           "facts": [
+            "质保 30 天",
+            "菲区"
+          ],
+          "kind": "code",
+          "price": 108.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "小久",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
             "菲区",
             "自动发货"
           ],
@@ -5748,6 +5552,18 @@
           "product": "ChatGPT Plus 代充",
           "shop": "购物 DN发卡网",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 108.93,
+          "product": "ChatGPT Plus 代充",
+          "shop": "APIHub",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -5774,38 +5590,14 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 109.0,
-          "product": "ChatGPT Plus 代充",
-          "shop": "小二",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "1 个月",
-            "菲区",
-            "自动发货"
+            "菲区"
           ],
           "kind": "topup",
-          "price": 109.0,
+          "price": 109.9,
           "product": "ChatGPT Plus 代充",
           "shop": "还没想好",
           "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 109.99,
-          "product": "ChatGPT Plus 代充",
-          "shop": "AI源头",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -5832,14 +5624,14 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "菲区"
+            "质保整个订阅期",
+            "1 个月"
           ],
-          "kind": "code",
+          "kind": "topup",
           "price": 110.0,
           "product": "ChatGPT Plus 代充",
-          "shop": "小久",
-          "wlabel": "质保 30 天"
+          "shop": "小二",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -5894,33 +5686,10 @@
             "质保 30 天",
             "菲区"
           ],
-          "kind": "topup",
-          "price": 111.44,
-          "product": "ChatGPT Plus 代充",
-          "shop": "鲸鱼 AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "菲区"
-          ],
           "kind": "code",
           "price": 112.03,
           "product": "ChatGPT Plus 代充",
           "shop": "KCF卡网新手友好带教程 源头AI稳定供…",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 112.04,
-          "product": "ChatGPT Plus 代充",
-          "shop": "APIHub",
           "wlabel": "质保 30 天"
         },
         {
@@ -5936,24 +5705,25 @@
         {
           "facts": [
             "质保 30 天",
-            "可开发票",
-            "自动发货"
+            "菲区"
           ],
           "kind": "topup",
-          "price": 112.56,
+          "price": 112.05,
           "product": "ChatGPT Plus 代充",
-          "shop": "大鳄鱼官方代充",
+          "shop": "鲸鱼 AI",
           "wlabel": "质保 30 天"
         },
         {
           "facts": [
-            "无质保"
+            "质保整个订阅期",
+            "1 个月",
+            "自动发货"
           ],
           "kind": "topup",
-          "price": 113.07,
+          "price": 112.57,
           "product": "ChatGPT Plus 代充",
           "shop": "开放ai",
-          "wlabel": "无质保"
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -6000,30 +5770,6 @@
           "product": "ChatGPT Plus 代充",
           "shop": "未署名店铺-5",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 115.13,
-          "product": "ChatGPT Plus 代充",
-          "shop": "山姆AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 115.49,
-          "product": "ChatGPT Plus 代充",
-          "shop": "伽马AI小铺",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -6116,6 +5862,17 @@
         },
         {
           "facts": [
+            "质保整个订阅期",
+            "菲区"
+          ],
+          "kind": "code",
+          "price": 118.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
             "质保 30 天"
           ],
           "kind": "topup",
@@ -6199,23 +5956,35 @@
         },
         {
           "facts": [
+            "质保 30 天",
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 119.89,
+          "product": "ChatGPT Plus 代充",
+          "shop": "ai小铺",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 120.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "AI源头批发旗舰店",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
           "price": 120.0,
           "product": "ChatGPT Plus 代充",
           "shop": "Oiai",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保整个订阅期",
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 120.0,
-          "product": "ChatGPT Plus 代充",
-          "shop": "店铺正在维护",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -6227,18 +5996,6 @@
           "price": 120.0,
           "product": "ChatGPT Plus 代充",
           "shop": "未署名店铺-6",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 120.27,
-          "product": "ChatGPT Plus 代充",
-          "shop": "只为交朋友",
           "wlabel": "质保 30 天"
         },
         {
@@ -6280,18 +6037,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 120.99,
-          "product": "ChatGPT Plus 代充",
-          "shop": "CodexTool",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "1 个月",
             "带官方账单",
             "可开发票"
@@ -6314,18 +6059,6 @@
           "product": "ChatGPT Plus 代充",
           "shop": "ZH",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 123.19,
-          "product": "ChatGPT Plus 代充",
-          "shop": "AI 卡券主理人",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -6364,14 +6097,14 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "1 个月"
+            "1 个月",
+            "菲区"
           ],
           "kind": "topup",
           "price": 124.3,
           "product": "ChatGPT Plus 代充",
           "shop": "金幺の小店",
-          "wlabel": "质保 30 天"
+          "wlabel": ""
         },
         {
           "facts": [],
@@ -6489,6 +6222,18 @@
         },
         {
           "facts": [
+            "质保整个订阅期",
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 126.5,
+          "product": "ChatGPT Plus 代充",
+          "shop": "CodexTool",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
             "质保 30 天",
             "菲区"
           ],
@@ -6540,16 +6285,6 @@
         },
         {
           "facts": [
-            "质保整个订阅期"
-          ],
-          "kind": "topup",
-          "price": 129.0,
-          "product": "ChatGPT Plus 代充",
-          "shop": "G小铺",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "无质保"
           ],
           "kind": "topup",
@@ -6591,18 +6326,6 @@
         {
           "facts": [
             "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 130.55,
-          "product": "ChatGPT Plus 代充",
-          "shop": "绘梦小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
             "1 个月",
             "菲区"
           ],
@@ -6614,14 +6337,16 @@
         },
         {
           "facts": [
+            "质保 30 天",
             "1 个月",
-            "自动发货"
+            "美区",
+            "iOS 渠道"
           ],
           "kind": "topup",
-          "price": 131.98,
+          "price": 131.58,
           "product": "ChatGPT Plus 代充",
-          "shop": "AI OPC",
-          "wlabel": ""
+          "shop": "山姆AI",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -6657,18 +6382,6 @@
         {
           "facts": [
             "质保 30 天",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 137.48,
-          "product": "ChatGPT Plus 代充",
-          "shop": "若依的小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
             "菲区"
           ],
           "kind": "code",
@@ -6676,6 +6389,18 @@
           "product": "ChatGPT Plus 代充",
           "shop": "兔子AI百宝箱",
           "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保整个订阅期",
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 137.5,
+          "product": "ChatGPT Plus 代充",
+          "shop": "若依的小铺",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -6709,7 +6434,7 @@
           "kind": "topup",
           "price": 139.0,
           "product": "ChatGPT Plus 代充",
-          "shop": "X AI",
+          "shop": "Gemini 小当家",
           "wlabel": "质保 30 天"
         },
         {
@@ -6782,9 +6507,22 @@
           "product": "ChatGPT Plus 代充",
           "shop": "稳问AI AI 大玩家",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "美区",
+            "iOS 渠道",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "code",
+          "price": 1285.0,
+          "product": "ChatGPT Plus 代充",
+          "shop": "AI源头",
+          "wlabel": ""
         }
       ],
-      "shops": 111,
+      "shops": 108,
       "url": "https://www.findbestapi.com/chatgpt/chatgpt-plus-recharge/"
     },
     "chatgpt-pro-20x": {
@@ -6796,22 +6534,10 @@
             "菲区"
           ],
           "kind": "topup",
-          "price": 650.0,
+          "price": 639.0,
           "product": "ChatGPT Pro 20x",
           "shop": "与世隔绝的AI小店",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "美区",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 650.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "海海星星AI",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -6868,6 +6594,40 @@
         },
         {
           "facts": [
+            "菲区",
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 985.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "My的Ai小铺",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 989.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "还没想好",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 990.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "Aisou智充",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -6910,11 +6670,10 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
+            "菲区"
           ],
-          "kind": "topup",
-          "price": 995.1,
+          "kind": "code",
+          "price": 997.15,
           "product": "ChatGPT Pro 20x",
           "shop": "逐梦AI",
           "wlabel": ""
@@ -6934,14 +6693,16 @@
         },
         {
           "facts": [
-            "1 个月",
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
             "自动发货"
           ],
           "kind": "topup",
           "price": 997.16,
           "product": "ChatGPT Pro 20x",
           "shop": "AI源头",
-          "wlabel": ""
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -6957,23 +6718,13 @@
         },
         {
           "facts": [
-            "1 个月",
+            "质保 30 天",
             "菲区"
           ],
           "kind": "topup",
-          "price": 1000.0,
+          "price": 1006.93,
           "product": "ChatGPT Pro 20x",
-          "shop": "Aisou智充",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天"
-          ],
-          "kind": "topup",
-          "price": 1000.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "冷热lab",
+          "shop": "天青优质",
           "wlabel": "质保 30 天"
         },
         {
@@ -7008,6 +6759,30 @@
           "product": "ChatGPT Pro 20x",
           "shop": "yi",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 1017.72,
+          "product": "ChatGPT Pro 20x",
+          "shop": "三小",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1018.5,
+          "product": "ChatGPT Pro 20x",
+          "shop": "JackBao AI 数码店",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -7065,6 +6840,17 @@
         },
         {
           "facts": [
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1026.97,
+          "product": "ChatGPT Pro 20x",
+          "shop": "Rekki的AI小店",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "无质保"
           ],
           "kind": "topup",
@@ -7072,17 +6858,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "开放ai",
           "wlabel": "无质保"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1027.07,
-          "product": "ChatGPT Pro 20x",
-          "shop": "源头AI Bot",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -7108,17 +6883,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "ZH",
           "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1028.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "大鳄鱼官方代充",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -7157,18 +6921,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "1 个月",
-            "菲区"
-          ],
-          "kind": "code",
-          "price": 1030.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "菲区"
           ],
           "kind": "code",
@@ -7176,6 +6928,16 @@
           "product": "ChatGPT Pro 20x",
           "shop": "奥特曼严选",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "无质保"
+          ],
+          "kind": "topup",
+          "price": 1030.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "海海星星AI",
+          "wlabel": "无质保"
         },
         {
           "facts": [
@@ -7222,6 +6984,18 @@
         },
         {
           "facts": [
+            "菲区",
+            "带官方账单",
+            "可开发票"
+          ],
+          "kind": "topup",
+          "price": 1044.75,
+          "product": "ChatGPT Pro 20x",
+          "shop": "AI搬运工",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "1 个月",
             "菲区"
           ],
@@ -7233,14 +7007,16 @@
         },
         {
           "facts": [
-            "1 个月",
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
             "自动发货"
           ],
           "kind": "topup",
           "price": 1047.02,
           "product": "ChatGPT Pro 20x",
           "shop": "一梦AI货源",
-          "wlabel": ""
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -7262,19 +7038,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "AI奥特曼",
           "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1048.56,
-          "product": "ChatGPT Pro 20x",
-          "shop": "老源头AI 可开发票可对公 量大谈价",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -7378,17 +7141,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1067.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "珠世AI",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "菲区"
           ],
@@ -7466,6 +7218,17 @@
         },
         {
           "facts": [
+            "1 个月",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1078.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "珠世AI",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保 30 天",
             "可开发票"
           ],
@@ -7495,6 +7258,19 @@
           "price": 1079.4,
           "product": "ChatGPT Pro 20x",
           "shop": "皮特小铺",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "带官方账单",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1079.4,
+          "product": "ChatGPT Pro 20x",
+          "shop": "老源头AI 可开发票可对公 量大谈价",
           "wlabel": "质保 30 天"
         },
         {
@@ -7584,28 +7360,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1096.1,
-          "product": "ChatGPT Pro 20x",
-          "shop": "各种ai代充 成品号",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1096.88,
-          "product": "ChatGPT Pro 20x",
-          "shop": "CodexTool",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "带官方账单"
           ],
@@ -7690,17 +7444,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1108.18,
-          "product": "ChatGPT Pro 20x",
-          "shop": "Rekki的AI小店",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保整个订阅期",
             "1 个月",
             "带官方账单",
@@ -7714,6 +7457,17 @@
         },
         {
           "facts": [
+            "质保整个订阅期",
+            "菲区"
+          ],
+          "kind": "code",
+          "price": 1109.21,
+          "product": "ChatGPT Pro 20x",
+          "shop": "源头AI Bot",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
             "菲区"
           ],
           "kind": "code",
@@ -7721,6 +7475,20 @@
           "product": "ChatGPT Pro 20x",
           "shop": "小猴源头",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月",
+            "带官方账单",
+            "可开发票",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1111.0,
+          "product": "ChatGPT Pro 20x",
+          "shop": "各种ai代充 成品号",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -7789,6 +7557,17 @@
           "wlabel": "质保 30 天"
         },
         {
+          "facts": [
+            "质保 30 天",
+            "菲区"
+          ],
+          "kind": "topup",
+          "price": 1130.8,
+          "product": "ChatGPT Pro 20x",
+          "shop": "CodexTool",
+          "wlabel": "质保 30 天"
+        },
+        {
           "facts": [],
           "kind": "topup",
           "price": 1130.8,
@@ -7819,17 +7598,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "牟利ai",
           "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "菲区"
-          ],
-          "kind": "topup",
-          "price": 1144.16,
-          "product": "ChatGPT Pro 20x",
-          "shop": "天青优质",
-          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -7907,17 +7675,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1164.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "JackBao AI 数码店",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "菲区"
           ],
@@ -7942,7 +7699,6 @@
           "facts": [
             "质保 30 天",
             "1 个月",
-            "iOS 渠道",
             "可开发票"
           ],
           "kind": "topup",
@@ -7984,17 +7740,6 @@
           "product": "ChatGPT Pro 20x",
           "shop": "哈基米站",
           "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "到点下车"
-          ],
-          "kind": "topup",
-          "price": 1180.0,
-          "product": "ChatGPT Pro 20x",
-          "shop": "店铺正在维护",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -8121,7 +7866,7 @@
           "kind": "topup",
           "price": 1270.0,
           "product": "ChatGPT Pro 20x",
-          "shop": "X AI",
+          "shop": "Gemini 小当家",
           "wlabel": ""
         },
         {
@@ -8238,6 +7983,17 @@
         },
         {
           "facts": [
+            "带官方账单",
+            "自动发货"
+          ],
+          "kind": "code",
+          "price": 598.56,
+          "product": "ChatGPT Pro 5x",
+          "shop": "My的Ai小铺",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -8248,39 +8004,26 @@
         },
         {
           "facts": [
-            "1 个月",
-            "到点下车"
-          ],
-          "kind": "topup",
-          "price": 600.0,
-          "product": "ChatGPT Pro 5x",
-          "shop": "店铺正在维护",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "带官方账单",
             "自动发货"
           ],
           "kind": "code",
-          "price": 603.23,
+          "price": 604.26,
           "product": "ChatGPT Pro 5x",
           "shop": "AI Club会员订阅源头",
           "wlabel": "质保 30 天"
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
+            "质保整个订阅期",
             "自动发货"
           ],
           "kind": "topup",
-          "price": 604.46,
+          "price": 604.45,
           "product": "ChatGPT Pro 5x",
-          "shop": "AI源头",
-          "wlabel": "质保 30 天"
+          "shop": "天青优质",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -8317,17 +8060,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "自动发货"
-          ],
-          "kind": "code",
-          "price": 607.34,
-          "product": "ChatGPT Pro 5x",
-          "shop": "逐梦AI",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -8338,16 +8070,15 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
+            "1 个月",
+            "iOS 渠道",
             "自动发货"
           ],
           "kind": "topup",
-          "price": 617.4,
+          "price": 616.8,
           "product": "ChatGPT Pro 5x",
-          "shop": "JackBao AI 数码店",
-          "wlabel": "质保 30 天"
+          "shop": "Rekki的AI小店",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -8463,17 +8194,6 @@
         {
           "facts": [
             "质保 30 天",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 630.0,
-          "product": "ChatGPT Pro 5x",
-          "shop": "AI小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
             "1 个月"
           ],
           "kind": "topup",
@@ -8492,41 +8212,6 @@
           "product": "ChatGPT Pro 5x",
           "shop": "优质AI科技",
           "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 634.69,
-          "product": "ChatGPT Pro 5x",
-          "shop": "源点数字",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "1 个月"
-          ],
-          "kind": "code",
-          "price": 635.0,
-          "product": "ChatGPT Pro 5x",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 636.85,
-          "product": "ChatGPT Pro 5x",
-          "shop": "源头AI Bot",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -8579,19 +8264,6 @@
         {
           "facts": [
             "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 640.44,
-          "product": "ChatGPT Pro 5x",
-          "shop": "绘梦小铺",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
             "1 个月",
             "美区",
             "iOS 渠道",
@@ -8617,22 +8289,24 @@
         },
         {
           "facts": [
-            "质保 30 天"
+            "质保 30 天",
+            "带官方账单",
+            "自动发货"
           ],
           "kind": "code",
-          "price": 647.64,
+          "price": 646.8,
           "product": "ChatGPT Pro 5x",
-          "shop": "小久",
+          "shop": "Muse海贼团",
           "wlabel": "质保 30 天"
         },
         {
           "facts": [
             "质保 30 天"
           ],
-          "kind": "topup",
+          "kind": "code",
           "price": 647.64,
           "product": "ChatGPT Pro 5x",
-          "shop": "希思罗AI",
+          "shop": "小久",
           "wlabel": "质保 30 天"
         },
         {
@@ -8691,17 +8365,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 655.04,
-          "product": "ChatGPT Pro 5x",
-          "shop": "AI 卡券主理人",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保整个订阅期",
             "iOS 渠道"
           ],
@@ -8751,19 +8414,6 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "带官方账单",
-            "可开发票",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 658.56,
-          "product": "ChatGPT Pro 5x",
-          "shop": "各种ai代充 成品号",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
             "iOS 渠道"
           ],
           "kind": "topup",
@@ -8809,29 +8459,6 @@
         {
           "facts": [
             "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 667.17,
-          "product": "ChatGPT Pro 5x",
-          "shop": "CodexTool",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月",
-            "iOS 渠道",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 667.17,
-          "product": "ChatGPT Pro 5x",
-          "shop": "Rekki的AI小店",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月",
             "带官方账单"
           ],
           "kind": "topup",
@@ -8859,6 +8486,16 @@
           "price": 668.2,
           "product": "ChatGPT Pro 5x",
           "shop": "大牛Ai集合站",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天"
+          ],
+          "kind": "topup",
+          "price": 668.2,
+          "product": "ChatGPT Pro 5x",
+          "shop": "希思罗AI",
           "wlabel": "质保 30 天"
         },
         {
@@ -8963,7 +8600,7 @@
           "kind": "topup",
           "price": 680.02,
           "product": "ChatGPT Pro 5x",
-          "shop": "一梦AI货源",
+          "shop": "源点数字",
           "wlabel": "质保 30 天"
         },
         {
@@ -8986,9 +8623,9 @@
             "带官方账单"
           ],
           "kind": "topup",
-          "price": 685.68,
+          "price": 686.65,
           "product": "ChatGPT Pro 5x",
-          "shop": "Muse海贼团",
+          "shop": "AI 卡券主理人",
           "wlabel": "质保 30 天"
         },
         {
@@ -9092,6 +8729,17 @@
           "wlabel": "质保 30 天"
         },
         {
+          "facts": [
+            "质保 30 天",
+            "带官方账单"
+          ],
+          "kind": "code",
+          "price": 699.04,
+          "product": "ChatGPT Pro 5x",
+          "shop": "绘梦小铺",
+          "wlabel": "质保 30 天"
+        },
+        {
           "facts": [],
           "kind": "topup",
           "price": 700.0,
@@ -9139,17 +8787,6 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 703.56,
-          "product": "ChatGPT Pro 5x",
-          "shop": "若依的小铺",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保 30 天",
             "1 个月",
             "iOS 渠道"
@@ -9180,7 +8817,7 @@
           "kind": "topup",
           "price": 715.0,
           "product": "ChatGPT Pro 5x",
-          "shop": "X AI",
+          "shop": "Gemini 小当家",
           "wlabel": ""
         },
         {
@@ -9254,7 +8891,7 @@
           "wlabel": "质保 30 天"
         }
       ],
-      "shops": 91,
+      "shops": 82,
       "url": "https://www.findbestapi.com/chatgpt/chatgpt-pro-5x/"
     },
     "claude-platform": {
@@ -9271,16 +8908,6 @@
           "product": "Claude Team 标准版",
           "shop": "Claude Pro独享席位",
           "wlabel": "无质保"
-        },
-        {
-          "facts": [
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 126.0,
-          "product": "Claude Pro 月付",
-          "shop": "店铺正在维护",
-          "wlabel": ""
         },
         {
           "facts": [
@@ -9331,13 +8958,23 @@
         },
         {
           "facts": [
-            "1 个月"
+            "质保整个订阅期"
           ],
-          "kind": "code",
-          "price": 154.0,
+          "kind": "topup",
+          "price": 149.0,
           "product": "Claude Pro 月付",
-          "shop": "chiyu",
-          "wlabel": ""
+          "shop": "小二",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 149.0,
+          "product": "Claude Pro 月付",
+          "shop": "幽羊 AI",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -9391,16 +9028,6 @@
         },
         {
           "facts": [
-            "质保整个订阅期"
-          ],
-          "kind": "topup",
-          "price": 156.26,
-          "product": "Claude Pro 月付",
-          "shop": "大鳄鱼官方代充",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "质保整个订阅期",
             "iOS 渠道"
           ],
@@ -9409,6 +9036,17 @@
           "product": "Claude Pro 月付",
           "shop": "拥抱AI",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "不售后"
+          ],
+          "kind": "topup",
+          "price": 158.0,
+          "product": "Claude Pro 月付",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -9495,9 +9133,29 @@
             "质保整个订阅期"
           ],
           "kind": "topup",
+          "price": 163.9,
+          "product": "Claude Pro 月付",
+          "shop": "chiyu",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
           "price": 166.54,
           "product": "Claude Pro 月付",
           "shop": "壹号铺",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 169.62,
+          "product": "Claude Pro 月付",
+          "shop": "大鳄鱼官方代充",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -9522,16 +9180,6 @@
         },
         {
           "facts": [
-            "1 个月"
-          ],
-          "kind": "code",
-          "price": 180.0,
-          "product": "Claude Pro 月付",
-          "shop": "青蛙AI",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -9552,23 +9200,13 @@
         },
         {
           "facts": [
-            "1 个月"
+            "质保整个订阅期"
           ],
-          "kind": "code",
-          "price": 188.28,
+          "kind": "topup",
+          "price": 193.7,
           "product": "Claude Pro 月付",
-          "shop": "未署名店铺-3",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月"
-          ],
-          "kind": "code",
-          "price": 190.0,
-          "product": "Claude Pro 月付",
-          "shop": "YUJI",
-          "wlabel": ""
+          "shop": "狗儿",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -9596,6 +9234,26 @@
             "质保整个订阅期"
           ],
           "kind": "topup",
+          "price": 720.0,
+          "product": "Claude Max 5x",
+          "shop": "小二",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 720.0,
+          "product": "Claude Max 5x",
+          "shop": "幽羊 AI",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
           "price": 740.16,
           "product": "Claude Max 5x",
           "shop": "小久",
@@ -9613,26 +9271,6 @@
         },
         {
           "facts": [
-            "质保整个订阅期"
-          ],
-          "kind": "topup",
-          "price": 760.72,
-          "product": "Claude Max 5x",
-          "shop": "壹号铺",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保整个订阅期"
-          ],
-          "kind": "topup",
-          "price": 771.0,
-          "product": "Claude Max 5x",
-          "shop": "土豆AI小铺",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "质保整个订阅期",
             "iOS 渠道"
           ],
@@ -9644,13 +9282,22 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
-            "iOS 渠道"
+            "质保整个订阅期"
           ],
           "kind": "topup",
-          "price": 780.0,
+          "price": 791.56,
           "product": "Claude Max 5x",
-          "shop": "幽羊 AI",
+          "shop": "大鳄鱼官方代充",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 792.0,
+          "product": "Claude Max 5x",
+          "shop": "chiyu",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -9756,28 +9403,6 @@
           "price": 841.5,
           "product": "Claude Max 5x",
           "shop": "NiuGe AI 加钟站",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保整个订阅期",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 841.5,
-          "product": "Claude Max 5x",
-          "shop": "chiyu",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保整个订阅期",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 841.5,
-          "product": "Claude Max 5x",
-          "shop": "小二",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -9893,6 +9518,37 @@
           "price": 925.2,
           "product": "Claude Max 5x",
           "shop": "AI OPC",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期",
+            "iOS 渠道"
+          ],
+          "kind": "topup",
+          "price": 925.2,
+          "product": "Claude Max 5x",
+          "shop": "三小",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 936.0,
+          "product": "Claude Max 5x",
+          "shop": "ALL IN ASI",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 936.0,
+          "product": "Claude Max 5x",
+          "shop": "狗儿",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -10052,9 +9708,9 @@
         {
           "facts": [],
           "kind": "topup",
-          "price": 1539.94,
+          "price": 1600.0,
           "product": "Claude Max 20x",
-          "shop": "土豆AI小铺",
+          "shop": "Tiger AI・源头工厂",
           "wlabel": ""
         },
         {
@@ -10277,16 +9933,6 @@
       "rows": [
         {
           "facts": [
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 126.0,
-          "product": "Claude Pro 月付",
-          "shop": "店铺正在维护",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "1 个月",
             "iOS 渠道"
           ],
@@ -10334,13 +9980,23 @@
         },
         {
           "facts": [
-            "1 个月"
+            "质保整个订阅期"
           ],
-          "kind": "code",
-          "price": 154.0,
+          "kind": "topup",
+          "price": 149.0,
           "product": "Claude Pro 月付",
-          "shop": "chiyu",
-          "wlabel": ""
+          "shop": "小二",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 149.0,
+          "product": "Claude Pro 月付",
+          "shop": "幽羊 AI",
+          "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
@@ -10394,16 +10050,6 @@
         },
         {
           "facts": [
-            "质保整个订阅期"
-          ],
-          "kind": "topup",
-          "price": 156.26,
-          "product": "Claude Pro 月付",
-          "shop": "大鳄鱼官方代充",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "质保整个订阅期",
             "iOS 渠道"
           ],
@@ -10412,6 +10058,17 @@
           "product": "Claude Pro 月付",
           "shop": "拥抱AI",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "不售后"
+          ],
+          "kind": "topup",
+          "price": 158.0,
+          "product": "Claude Pro 月付",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -10498,9 +10155,29 @@
             "质保整个订阅期"
           ],
           "kind": "topup",
+          "price": 163.9,
+          "product": "Claude Pro 月付",
+          "shop": "chiyu",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
           "price": 166.54,
           "product": "Claude Pro 月付",
           "shop": "壹号铺",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期"
+          ],
+          "kind": "topup",
+          "price": 169.62,
+          "product": "Claude Pro 月付",
+          "shop": "大鳄鱼官方代充",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -10525,16 +10202,6 @@
         },
         {
           "facts": [
-            "1 个月"
-          ],
-          "kind": "code",
-          "price": 180.0,
-          "product": "Claude Pro 月付",
-          "shop": "青蛙AI",
-          "wlabel": ""
-        },
-        {
-          "facts": [
             "质保整个订阅期"
           ],
           "kind": "topup",
@@ -10555,23 +10222,13 @@
         },
         {
           "facts": [
-            "1 个月"
+            "质保整个订阅期"
           ],
-          "kind": "code",
-          "price": 188.28,
+          "kind": "topup",
+          "price": 193.7,
           "product": "Claude Pro 月付",
-          "shop": "未署名店铺-3",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月"
-          ],
-          "kind": "code",
-          "price": 190.0,
-          "product": "Claude Pro 月付",
-          "shop": "YUJI",
-          "wlabel": ""
+          "shop": "狗儿",
+          "wlabel": "质保整个订阅期"
         }
       ],
       "shops": 30,
@@ -10580,26 +10237,6 @@
     "gemini-platform": {
       "name": "Gemini 会员",
       "rows": [
-        {
-          "facts": [
-            "3 个月"
-          ],
-          "kind": "code",
-          "price": 15.6,
-          "product": "Gemini Pro 年付",
-          "shop": "HZ AI",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "3 个月"
-          ],
-          "kind": "code",
-          "price": 19.5,
-          "product": "Gemini Pro 年付",
-          "shop": "NiuGe AI 加钟站",
-          "wlabel": ""
-        },
         {
           "facts": [
             "日区"
@@ -10612,24 +10249,12 @@
         },
         {
           "facts": [
-            "无质保",
-            "3 个月",
-            "不售后"
+            "日区"
           ],
-          "kind": "topup",
+          "kind": "share",
           "price": 24.0,
           "product": "Gemini Pro 年付",
-          "shop": "AI小家",
-          "wlabel": "无质保"
-        },
-        {
-          "facts": [
-            "3 个月"
-          ],
-          "kind": "code",
-          "price": 25.0,
-          "product": "Gemini Pro 年付",
-          "shop": "未署名店铺-3",
+          "shop": "追梦AI",
           "wlabel": ""
         },
         {
@@ -10643,23 +10268,15 @@
           "wlabel": ""
         },
         {
-          "facts": [],
-          "kind": "code",
-          "price": 38.0,
-          "product": "Gemini Pro 年付",
-          "shop": "熊猫卡网",
-          "wlabel": ""
-        },
-        {
           "facts": [
-            "质保 1 天",
+            "质保 7 天",
             "美区"
           ],
           "kind": "topup",
-          "price": 71.96,
+          "price": 61.68,
           "product": "Gemini Pro 代充",
           "shop": "小轩轩",
-          "wlabel": "质保 1 天"
+          "wlabel": "质保 7 天"
         },
         {
           "facts": [
@@ -10680,9 +10297,9 @@
             "可开发票"
           ],
           "kind": "topup",
-          "price": 95.6,
+          "price": 95.7,
           "product": "Gemini Pro 代充",
-          "shop": "土豆AI小铺",
+          "shop": "效率派",
           "wlabel": "质保 30 天"
         },
         {
@@ -10694,7 +10311,7 @@
           "kind": "topup",
           "price": 95.7,
           "product": "Gemini Pro 代充",
-          "shop": "效率派",
+          "shop": "珠世AI",
           "wlabel": "质保 30 天"
         },
         {
@@ -10739,7 +10356,7 @@
             "1 个月"
           ],
           "kind": "topup",
-          "price": 105.0,
+          "price": 103.0,
           "product": "Gemini Pro 代充",
           "shop": "Ai稳定供应",
           "wlabel": "质保整个订阅期"
@@ -10848,6 +10465,18 @@
           "kind": "topup",
           "price": 111.8,
           "product": "Gemini Pro 代充",
+          "shop": "大牛Ai集合站",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月",
+            "可开发票"
+          ],
+          "kind": "topup",
+          "price": 111.8,
+          "product": "Gemini Pro 代充",
           "shop": "的Ai小店",
           "wlabel": "质保 30 天"
         },
@@ -10866,12 +10495,13 @@
         {
           "facts": [
             "质保整个订阅期",
-            "1 个月"
+            "1 个月",
+            "iOS 渠道"
           ],
           "kind": "topup",
           "price": 120.0,
           "product": "Gemini Pro 代充",
-          "shop": "店铺正在维护",
+          "shop": "小恐龙发卡网",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -10880,21 +10510,31 @@
             "1 个月"
           ],
           "kind": "topup",
-          "price": 121.0,
+          "price": 123.0,
           "product": "Gemini Pro 代充",
           "shop": "海海星星AI",
           "wlabel": "质保整个订阅期"
         },
         {
           "facts": [
+            "质保 30 天",
+            "1 个月"
+          ],
+          "kind": "topup",
+          "price": 123.75,
+          "product": "Gemini Pro 代充",
+          "shop": "llcuio",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
             "质保整个订阅期",
-            "1 个月",
-            "iOS 渠道"
+            "1 个月"
           ],
           "kind": "topup",
           "price": 125.0,
           "product": "Gemini Pro 代充",
-          "shop": "小恐龙发卡网",
+          "shop": "小久",
           "wlabel": "质保整个订阅期"
         },
         {
@@ -11016,6 +10656,17 @@
         {
           "facts": [
             "质保整个订阅期",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 135.3,
+          "product": "Gemini Pro 代充",
+          "shop": "chiyu",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保整个订阅期",
             "1 个月"
           ],
           "kind": "topup",
@@ -11026,11 +10677,18 @@
         },
         {
           "facts": [
-            "1 个月",
-            "自动发货"
+            "1 个月"
           ],
           "kind": "topup",
           "price": 136.0,
+          "product": "Gemini Pro 代充",
+          "shop": "幻境MirageAI",
+          "wlabel": ""
+        },
+        {
+          "facts": [],
+          "kind": "topup",
+          "price": 140.0,
           "product": "Gemini Pro 代充",
           "shop": "AI小家",
           "wlabel": ""
@@ -11082,14 +10740,21 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
             "1 个月"
           ],
           "kind": "topup",
           "price": 145.0,
           "product": "Gemini Pro 代充",
-          "shop": "小久",
-          "wlabel": "质保整个订阅期"
+          "shop": "ai能量小铺",
+          "wlabel": ""
+        },
+        {
+          "facts": [],
+          "kind": "topup",
+          "price": 149.0,
+          "product": "Gemini Pro 代充",
+          "shop": "小二",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -11104,12 +10769,12 @@
         },
         {
           "facts": [
-            "1 个月"
+            "iOS 渠道"
           ],
           "kind": "topup",
           "price": 150.0,
           "product": "Gemini Pro 代充",
-          "shop": "ai能量小铺",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
           "wlabel": ""
         },
         {
@@ -11147,13 +10812,13 @@
         },
         {
           "facts": [
-            "iOS 渠道",
-            "自动发货"
+            "1 个月",
+            "人工处理，不是秒到"
           ],
           "kind": "topup",
-          "price": 155.0,
+          "price": 159.0,
           "product": "Gemini Pro 代充",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
+          "shop": "Tora 雪诺AI代购娘小铺",
           "wlabel": ""
         },
         {
@@ -11168,15 +10833,55 @@
           "wlabel": ""
         },
         {
+          "facts": [],
+          "kind": "share",
+          "price": 1025.94,
+          "product": "Google AI Ultra 20x",
+          "shop": "土豆AI小铺",
+          "wlabel": ""
+        },
+        {
           "facts": [
-            "1 个月",
-            "人工处理，不是秒到"
+            "1 个月"
           ],
           "kind": "topup",
-          "price": 163.0,
-          "product": "Gemini Pro 代充",
-          "shop": "Tora 雪诺AI代购娘小铺",
+          "price": 1130.8,
+          "product": "Google AI Ultra 20x",
+          "shop": "派大星",
           "wlabel": ""
+        },
+        {
+          "facts": [
+            "1 个月"
+          ],
+          "kind": "topup",
+          "price": 1243.88,
+          "product": "Google AI Ultra 20x",
+          "shop": "源头ai",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保整个订阅期",
+            "1 个月"
+          ],
+          "kind": "topup",
+          "price": 1250.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "小久",
+          "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月",
+            "iOS 渠道"
+          ],
+          "kind": "topup",
+          "price": 1269.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "与世隔绝的AI小店",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -11191,6 +10896,30 @@
         },
         {
           "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1300.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "还没想好",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1312.5,
+          "product": "Google AI Ultra 20x",
+          "shop": "Oiai",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期",
             "1 个月"
           ],
@@ -11199,6 +10928,29 @@
           "product": "Google AI Ultra 20x",
           "shop": "Orange AI",
           "wlabel": "质保整个订阅期"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1320.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "奥特曼严选",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "iOS 渠道"
+          ],
+          "kind": "topup",
+          "price": 1330.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "Ai稳定供应",
+          "wlabel": "质保 30 天"
         },
         {
           "facts": [
@@ -11214,24 +10966,67 @@
         },
         {
           "facts": [
-            "质保 30 天",
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 1331.26,
-          "product": "Google AI Ultra 20x",
-          "shop": "派大星",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
+            "1 个月",
             "iOS 渠道",
             "自动发货"
           ],
           "kind": "topup",
-          "price": 1365.0,
+          "price": 1347.5,
           "product": "Google AI Ultra 20x",
-          "shop": "Ai小铺 源头供货 招代理 分销码 k6…",
+          "shop": "优质AI科技",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "质保 30 天"
+          ],
+          "kind": "topup",
+          "price": 1350.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "ai能量小铺",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月"
+          ],
+          "kind": "topup",
+          "price": 1350.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "flyai.qzz.io",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1350.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "海海星星AI",
+          "wlabel": ""
+        },
+        {
+          "facts": [],
+          "kind": "topup",
+          "price": 1368.42,
+          "product": "Google AI Ultra 20x",
+          "shop": "AI小家",
+          "wlabel": ""
+        },
+        {
+          "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1375.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "冷热lab",
           "wlabel": ""
         },
         {
@@ -11246,23 +11041,20 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 1380.0,
-          "product": "Google AI Ultra 20x",
-          "shop": "La ai",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
             "1 个月"
           ],
           "kind": "topup",
           "price": 1380.0,
           "product": "Google AI Ultra 20x",
           "shop": "幻境MirageAI",
+          "wlabel": ""
+        },
+        {
+          "facts": [],
+          "kind": "code",
+          "price": 1387.8,
+          "product": "Google AI Ultra 20x",
+          "shop": "拥抱AI",
           "wlabel": ""
         },
         {
@@ -11290,14 +11082,25 @@
         },
         {
           "facts": [
-            "质保整个订阅期",
-            "1 个月"
+            "质保 30 天"
           ],
           "kind": "topup",
           "price": 1400.0,
           "product": "Google AI Ultra 20x",
-          "shop": "小久",
-          "wlabel": "质保整个订阅期"
+          "shop": "La ai",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1400.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "小二",
+          "wlabel": ""
         },
         {
           "facts": [],
@@ -11340,48 +11143,45 @@
         },
         {
           "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "topup",
+          "price": 1410.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "稳中求胜",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保 30 天",
             "1 个月"
           ],
           "kind": "topup",
-          "price": 1424.5,
+          "price": 1430.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "各种ai代充 成品号",
+          "wlabel": "质保 30 天"
+        },
+        {
+          "facts": [
+            "质保 30 天",
+            "1 个月"
+          ],
+          "kind": "topup",
+          "price": 1430.0,
           "product": "Google AI Ultra 20x",
           "shop": "瑕蝶AI",
           "wlabel": "质保 30 天"
         },
         {
-          "facts": [],
-          "kind": "code",
-          "price": 1439.2,
-          "product": "Google AI Ultra 20x",
-          "shop": "拥抱AI",
-          "wlabel": ""
-        },
-        {
-          "facts": [],
-          "kind": "topup",
-          "price": 1440.0,
-          "product": "Google AI Ultra 20x",
-          "shop": "AI小家",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "1 个月"
-          ],
-          "kind": "topup",
-          "price": 1440.0,
-          "product": "Google AI Ultra 20x",
-          "shop": "CallAI小铺",
-          "wlabel": ""
-        },
-        {
           "facts": [
             "质保 30 天",
             "1 个月"
           ],
           "kind": "topup",
-          "price": 1444.34,
+          "price": 1449.48,
           "product": "Google AI Ultra 20x",
           "shop": "华润",
           "wlabel": "质保 30 天"
@@ -11398,23 +11198,16 @@
           "wlabel": ""
         },
         {
-          "facts": [],
-          "kind": "topup",
-          "price": 1470.0,
-          "product": "Google AI Ultra 20x",
-          "shop": "海海星星AI",
-          "wlabel": ""
-        },
-        {
           "facts": [
-            "质保整个订阅期",
-            "1 个月"
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
           ],
           "kind": "topup",
-          "price": 1480.0,
+          "price": 1450.0,
           "product": "Google AI Ultra 20x",
-          "shop": "稳中求胜",
-          "wlabel": "质保整个订阅期"
+          "shop": "HZ AI",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -11438,29 +11231,6 @@
           "price": 1490.6,
           "product": "Google AI Ultra 20x",
           "shop": "老源头AI 可开发票可对公 量大谈价",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保整个订阅期",
-            "美区",
-            "自动发货"
-          ],
-          "kind": "topup",
-          "price": 1500.0,
-          "product": "Google AI Ultra 20x",
-          "shop": "还没想好",
-          "wlabel": "质保整个订阅期"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "iOS 渠道"
-          ],
-          "kind": "topup",
-          "price": 1518.0,
-          "product": "Google AI Ultra 20x",
-          "shop": "优质AI科技",
           "wlabel": "质保 30 天"
         },
         {
@@ -11497,6 +11267,18 @@
         },
         {
           "facts": [
+            "1 个月",
+            "iOS 渠道",
+            "自动发货"
+          ],
+          "kind": "code",
+          "price": 1560.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "Shop 蔚莱云Ai出海跨境账号",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期",
             "美区",
             "自动发货"
@@ -11528,7 +11310,7 @@
           "wlabel": ""
         }
       ],
-      "shops": 65,
+      "shops": 73,
       "url": "https://www.findbestapi.com/gemini/"
     },
     "shared-seats": {
@@ -11558,12 +11340,12 @@
         },
         {
           "facts": [
-            "可能降智"
+            "日区"
           ],
           "kind": "share",
-          "price": 28.99,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "稳中求胜",
+          "price": 24.0,
+          "product": "Gemini Pro 年付",
+          "shop": "追梦AI",
           "wlabel": ""
         },
         {
@@ -11575,26 +11357,6 @@
           "product": "Gemini Pro 年付",
           "shop": "云边小铺",
           "wlabel": ""
-        },
-        {
-          "facts": [
-            "质保 7 天"
-          ],
-          "kind": "share",
-          "price": 38.5,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "各种ai代充 成品号",
-          "wlabel": "质保 7 天"
-        },
-        {
-          "facts": [
-            "质保 7 天"
-          ],
-          "kind": "share",
-          "price": 38.5,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "小北AI",
-          "wlabel": "质保 7 天"
         },
         {
           "facts": [
@@ -11619,62 +11381,9 @@
         {
           "facts": [],
           "kind": "share",
-          "price": 49.37,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "冷热lab",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "可能降智",
-            "到点下车"
-          ],
-          "kind": "share",
-          "price": 57.88,
+          "price": 47.88,
           "product": "ChatGPT Team / 商业版",
           "shop": "iKun AI小铺",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "到点下车"
-          ],
-          "kind": "share",
-          "price": 70.0,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "映核资源站",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "48 个月",
-            "1 个月"
-          ],
-          "kind": "share",
-          "price": 77.05,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "北橘号铺",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "到点下车"
-          ],
-          "kind": "share",
-          "price": 80.0,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "ai能量小铺",
-          "wlabel": ""
-        },
-        {
-          "facts": [
-            "48 个月",
-            "1 个月"
-          ],
-          "kind": "share",
-          "price": 80.75,
-          "product": "ChatGPT Team / 商业版",
-          "shop": "天青优质",
           "wlabel": ""
         },
         {
@@ -11762,19 +11471,19 @@
           "kind": "share",
           "price": 87.18,
           "product": "ChatGPT Team / 商业版",
-          "shop": "自营AI 源头",
+          "shop": "三小",
           "wlabel": ""
         },
         {
           "facts": [
-            "质保 25 天",
-            "48 个月"
+            "48 个月",
+            "1 个月"
           ],
           "kind": "share",
-          "price": 89.58,
+          "price": 87.18,
           "product": "ChatGPT Team / 商业版",
-          "shop": "沐沐的店",
-          "wlabel": "质保 25 天"
+          "shop": "自营AI 源头",
+          "wlabel": ""
         },
         {
           "facts": [
@@ -11812,6 +11521,16 @@
         },
         {
           "facts": [
+            "资格号：还没开会员"
+          ],
+          "kind": "share",
+          "price": 130.0,
+          "product": "ChatGPT Team / 商业版",
+          "shop": "杰克Ai",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保 30 天",
             "2 件起买"
           ],
@@ -11819,17 +11538,6 @@
           "price": 170.0,
           "product": "ChatGPT Team / 商业版",
           "shop": "AI源头",
-          "wlabel": "质保 30 天"
-        },
-        {
-          "facts": [
-            "质保 30 天",
-            "家庭组"
-          ],
-          "kind": "share",
-          "price": 189.0,
-          "product": "Google AI Ultra 20x",
-          "shop": "未署名店铺",
           "wlabel": "质保 30 天"
         },
         {
@@ -11923,6 +11631,16 @@
         },
         {
           "facts": [
+            "家庭组"
+          ],
+          "kind": "share",
+          "price": 400.0,
+          "product": "Google AI Ultra 20x",
+          "shop": "杰克Ai",
+          "wlabel": ""
+        },
+        {
+          "facts": [
             "质保整个订阅期",
             "1 个月",
             "家庭组"
@@ -11964,21 +11682,29 @@
         {
           "facts": [],
           "kind": "share",
+          "price": 1025.94,
+          "product": "Google AI Ultra 20x",
+          "shop": "土豆AI小铺",
+          "wlabel": ""
+        },
+        {
+          "facts": [],
+          "kind": "share",
           "price": 1233.6,
           "product": "Claude Team 高级版",
           "shop": "未署名店铺-4",
           "wlabel": ""
         }
       ],
-      "shops": 41,
+      "shops": 36,
       "url": "https://www.findbestapi.com/recharge/"
     }
   },
   "site": "https://www.findbestapi.com",
   "totals": {
     "products": 13,
-    "rows": 619,
-    "shops": 182
+    "rows": 613,
+    "shops": 181
   },
   "tz": "Asia/Shanghai"
 }

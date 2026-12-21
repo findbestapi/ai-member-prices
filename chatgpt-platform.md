@@ -1,42 +1,40 @@
 # ChatGPT 各档会员代充：Plus、Pro、Go、Team 报价汇总
 
-> 数据时间：2026-12-20 22:36（北京时间）· 今天 177 家店在售，共 431 条报价
+> 数据时间：2026-12-21 22:42（北京时间）· 今天 173 家店在售，共 411 条报价
 
 把 ChatGPT 的 Plus、Pro 5x、Pro 20x、Go、Team 几档放在一页，按交付方式分组，每行标明是哪一档。
 不同档位价格差几十倍，比价只在同一档里比；Team 是共享席位，不是开在你自己号上。
 
 ## 今日逐店报价
 
-### 代充到自己号（298 条）
+### 代充到自己号（279 条）
 
 | 商品 | 店铺 | 价格 | 交付方式 | 地区 / 时长 | 质保 |
 |---|---|---|---|---|---|
+| ChatGPT Go | AI Club会员订阅源头 | ¥27.76 | 代充到自己号 | — | 30 天 |
 | ChatGPT Go | 大个儿 | ¥27.76 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Go | AI Club会员订阅源头 | ¥28.37 | 代充到自己号 | — | 30 天 |
-| ChatGPT Go | 逐梦AI | ¥28.78 | 代充到自己号 | — | 30 天 |
+| ChatGPT Go | 逐梦AI | ¥27.94 | 代充到自己号 | — | 30 天 |
+| ChatGPT Go | 小北AI | ¥29.57 | 代充到自己号 | — | 30 天 |
 | ChatGPT Go | 效率派 | ¥29.92 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 未署名店铺-2 | ¥29.92 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 珠世AI | ¥29.92 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Go | 小北AI | ¥30.47 | 代充到自己号 | — | 30 天 |
-| ChatGPT Go | 土豆AI小铺 | ¥30.53 | 代充到自己号 | — | 30 天 |
 | ChatGPT Go | AI小墨 | ¥30.76 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | Rekki的AI小店 | ¥30.76 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | llcuio | ¥31.2 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Go | HZ AI | ¥31.9 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Go | 三小 | ¥31.74 | 代充到自己号 | — | 30 天 |
 | ChatGPT Go | Oiai | ¥31.9 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 各种ai代充 成品号 | ¥32.99 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Go | AI OPC | ¥33.55 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | jz的店 | ¥33.92 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Go | 直连AI | ¥34 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 麦门商店 | ¥34 | 代充到自己号 | 1 个月 | 整个订阅期 |
+| ChatGPT Go | 拥抱AI | ¥34.54 | 代充到自己号 | — | 30 天 |
 | ChatGPT Go | Tcc谷歌邮箱 | ¥34.95 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 云际 Aixuvo | ¥34.95 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 兔子AI百宝箱 | ¥34.95 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 柯炀网络 | ¥34.95 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 源头ai | ¥34.95 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Go | 小久 | ¥35 | 代充到自己号 | 印区 | — |
-| ChatGPT Go | 店铺正在维护 | ¥35 | 代充到自己号 | 1 个月 | 整个订阅期 |
-| ChatGPT Go | 拥抱AI | ¥35.41 | 代充到自己号 | — | 30 天 |
 | ChatGPT Go | 皮特小铺 | ¥37.01 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Go | 源点数字 | ¥38.12 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Go | Apexqt | ¥38.5 | 代充到自己号 | 1 个月 | 30 天 |
@@ -53,6 +51,7 @@
 | ChatGPT Go | 浅梦杂货铺 | ¥45.23 | 代充到自己号 | 1 个月 · 菲区 | 30 天 |
 | ChatGPT Go | 海螺AI服务 | ¥46 | 代充到自己号 | 1 个月 · 菲区 | 30 天 |
 | ChatGPT Go | 蜡笔小新 | ¥51.4 | 代充到自己号 | 1 个月 · 菲区 | 30 天 |
+| ChatGPT Plus 代充 | cc cat | ¥55 | 代充到自己号 | 菲区 | — |
 | ChatGPT Plus 代充 | 王哈哈Ai | ¥56 | 代充到自己号 | 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | 小恐龙发卡网 | ¥60 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | yi | ¥61.68 | 代充到自己号 | — | 30 天 |
@@ -62,25 +61,21 @@
 | ChatGPT Plus 代充 | 华润 | ¥74.02 | 代充到自己号 | — | — |
 | ChatGPT Plus 代充 | 派大星 | ¥74.02 | 代充到自己号 | — | — |
 | ChatGPT Plus 代充 | CallAI小铺 | ¥108 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Plus 代充 | APIHub | ¥108.93 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Plus 代充 | Ai稳定供应 | ¥109 | 代充到自己号 | 菲区 | 30 天 |
-| ChatGPT Plus 代充 | 小二 | ¥109 | 代充到自己号 | 1 个月 | 整个订阅期 |
-| ChatGPT Plus 代充 | 还没想好 | ¥109 | 代充到自己号 | 1 个月 · 菲区 | — |
-| ChatGPT Plus 代充 | AI源头 | ¥109.99 | 代充到自己号 | — | 30 天 |
+| ChatGPT Plus 代充 | 还没想好 | ¥109.9 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | GiPiTa 菲区源头 | ¥110 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
+| ChatGPT Plus 代充 | 小二 | ¥110 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | 一起AI | ¥110.92 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Plus 代充 | 以太 AI服务订阅充值 | ¥111 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | 大牛Ai集合站 | ¥111.02 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | 逐梦AI | ¥111.02 | 代充到自己号 | 1 个月 | 整个订阅期 |
-| ChatGPT Plus 代充 | 鲸鱼 AI | ¥111.44 | 代充到自己号 | 菲区 | 30 天 |
-| ChatGPT Plus 代充 | APIHub | ¥112.04 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Plus 代充 | 野马AI | ¥112.04 | 代充到自己号 | — | 无质保 |
-| ChatGPT Plus 代充 | 大鳄鱼官方代充 | ¥112.56 | 代充到自己号 | — | 30 天 |
-| ChatGPT Plus 代充 | 开放ai | ¥113.07 | 代充到自己号 | — | 无质保 |
+| ChatGPT Plus 代充 | 鲸鱼 AI | ¥112.05 | 代充到自己号 | 菲区 | 30 天 |
+| ChatGPT Plus 代充 | 开放ai | ¥112.57 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | KK发卡网 | ¥113.08 | 代充到自己号 | 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | 烈阳AI | ¥113.08 | 代充到自己号 | — | 30 天 |
 | ChatGPT Plus 代充 | 源点数字 | ¥114.39 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Plus 代充 | 山姆AI | ¥115.13 | 代充到自己号 | — | 30 天 |
-| ChatGPT Plus 代充 | 伽马AI小铺 | ¥115.49 | 代充到自己号 | — | 30 天 |
 | ChatGPT Plus 代充 | Apexqt | ¥116.6 | 代充到自己号 | — | 无质保 |
 | ChatGPT Plus 代充 | 各种ai代充 成品号 | ¥116.63 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | flyai.qzz.io | ¥117 | 代充到自己号 | 1 个月 · 菲区 | — |
@@ -92,18 +87,16 @@
 | ChatGPT Plus 代充 | 哇哇好用Ai | ¥118.36 | 代充到自己号 | 1 个月 · 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 会员专卖 | ¥119.76 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | 一梦AI货源 | ¥119.86 | 代充到自己号 | 1 个月 | 整个订阅期 |
+| ChatGPT Plus 代充 | ai小铺 | ¥119.89 | 代充到自己号 | 1 个月 | 30 天 |
+| ChatGPT Plus 代充 | AI源头批发旗舰店 | ¥120 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | Oiai | ¥120 | 代充到自己号 | — | 整个订阅期 |
-| ChatGPT Plus 代充 | 店铺正在维护 | ¥120 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | 未署名店铺-6 | ¥120 | 代充到自己号 | — | 30 天 |
-| ChatGPT Plus 代充 | 只为交朋友 | ¥120.27 | 代充到自己号 | — | 30 天 |
 | ChatGPT Plus 代充 | AI哈哈小胖 | ¥120.43 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | 办办ai | ¥120.43 | 代充到自己号 | 1 个月 | 整个订阅期 |
-| ChatGPT Plus 代充 | CodexTool | ¥120.99 | 代充到自己号 | — | 30 天 |
 | ChatGPT Plus 代充 | 云际 Aixuvo | ¥122.13 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Plus 代充 | AI 卡券主理人 | ¥123.19 | 代充到自己号 | — | 30 天 |
 | ChatGPT Plus 代充 | 教父 | ¥123.2 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | 源头ai | ¥123.35 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
-| ChatGPT Plus 代充 | 金幺の小店 | ¥124.3 | 代充到自己号 | 1 个月 | 30 天 |
+| ChatGPT Plus 代充 | 金幺の小店 | ¥124.3 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | sms | ¥125 | 代充到自己号 | — | — |
 | ChatGPT Plus 代充 | 猫咔 Gemini源头 | ¥125 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | 麦门商店 | ¥125 | 代充到自己号 | 1 个月 | 无质保 |
@@ -113,22 +106,21 @@
 | ChatGPT Plus 代充 | 瑕蝶AI | ¥125.4 | 代充到自己号 | 1 个月 · 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 雷动九天 | ¥125.4 | 代充到自己号 | 1 个月 · 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 一元 AI | ¥125.42 | 代充到自己号 | — | 30 天 |
+| ChatGPT Plus 代充 | CodexTool | ¥126.5 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | Daling | ¥127.1 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | QX店铺 源头ai | ¥128.5 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | Ai俱乐部 | ¥129 | 代充到自己号 | — | — |
-| ChatGPT Plus 代充 | G小铺 | ¥129 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Plus 代充 | Free专卖店 | ¥130 | 代充到自己号 | — | 无质保 |
 | ChatGPT Plus 代充 | 御風AI | ¥130 | 代充到自己号 | — | — |
 | ChatGPT Plus 代充 | 词生量 | ¥130 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
-| ChatGPT Plus 代充 | 绘梦小铺 | ¥130.55 | 代充到自己号 | — | 30 天 |
 | ChatGPT Plus 代充 | 海螺AI服务 | ¥131.1 | 代充到自己号 | 1 个月 · 菲区 | 30 天 |
-| ChatGPT Plus 代充 | AI OPC | ¥131.98 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Plus 代充 | 山姆AI | ¥131.58 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
 | ChatGPT Plus 代充 | 柯炀网络 | ¥132 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | ai能量小铺 | ¥136 | 代充到自己号 | — | 30 天 |
-| ChatGPT Plus 代充 | 若依的小铺 | ¥137.48 | 代充到自己号 | — | 30 天 |
+| ChatGPT Plus 代充 | 若依的小铺 | ¥137.5 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | TxyxT小店 GPT Plus GPT… | ¥138 | 代充到自己号 | 菲区 | — |
 | ChatGPT Plus 代充 | xxxyan | ¥138 | 代充到自己号 | 1 个月 | 30 天 |
-| ChatGPT Plus 代充 | X AI | ¥139 | 代充到自己号 | — | 30 天 |
+| ChatGPT Plus 代充 | Gemini 小当家 | ¥139 | 代充到自己号 | — | 30 天 |
 | ChatGPT Plus 代充 | Tora 雪诺AI代购娘小铺 | ¥139.9 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | 小猫AI工作室 | ¥140.8 | 代充到自己号 | 美区 | 30 天 |
 | ChatGPT Plus 代充 | AI Club会员订阅源头 | ¥141.86 | 代充到自己号 | 美区 | 30 天 |
@@ -136,12 +128,11 @@
 | ChatGPT Plus 代充 | 稳问AI AI 大玩家 | ¥150 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | CallAI小铺 | ¥595 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 小二 | ¥599 | 代充到自己号 | — | 整个订阅期 |
-| ChatGPT Pro 5x | 店铺正在维护 | ¥600 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 5x | AI源头 | ¥604.46 | 代充到自己号 | — | 30 天 |
+| ChatGPT Pro 5x | 天青优质 | ¥604.45 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 5x | Aisou智充 | ¥605 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 大个儿 | ¥606.31 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | CC卡网 | ¥610 | 代充到自己号 | — | 整个订阅期 |
-| ChatGPT Pro 5x | JackBao AI 数码店 | ¥617.4 | 代充到自己号 | — | 30 天 |
+| ChatGPT Pro 5x | Rekki的AI小店 | ¥616.8 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 冷热lab | ¥620 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 小恐龙发卡网 | ¥620 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 5x | 大鳄鱼官方代充 | ¥621.94 | 代充到自己号 | 1 个月 | — |
@@ -150,33 +141,24 @@
 | ChatGPT Pro 5x | AI奥特曼 | ¥627.08 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
 | ChatGPT Pro 5x | 拥抱AI | ¥627.08 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 5x | AI搬运工 | ¥627.3 | 代充到自己号 | — | 30 天 |
-| ChatGPT Pro 5x | AI小铺 | ¥630 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 5x | flyai.qzz.io | ¥630 | 代充到自己号 | 1 个月 | 30 天 |
-| ChatGPT Pro 5x | 源点数字 | ¥634.69 | 代充到自己号 | — | 30 天 |
-| ChatGPT Pro 5x | 源头AI Bot | ¥636.85 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 未署名店铺-5 | ¥637.36 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
 | ChatGPT Pro 5x | 橙子卡网 | ¥637.36 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 与世隔绝的AI小店 | ¥639 | 代充到自己号 | — | 整个订阅期 |
-| ChatGPT Pro 5x | 绘梦小铺 | ¥640.44 | 代充到自己号 | — | 30 天 |
+| ChatGPT Pro 20x | 与世隔绝的AI小店 | ¥639 | 代充到自己号 | 菲区 | 整个订阅期 |
 | ChatGPT Pro 5x | 开放ai | ¥642.5 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
-| ChatGPT Pro 5x | 希思罗AI | ¥647.64 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 5x | 派大星 | ¥647.64 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 5x | 老源头AI 可开发票可对公 量大谈价 | ¥647.64 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | Ai俱乐部 | ¥648 | 代充到自己号 | — | — |
 | ChatGPT Pro 5x | 北橘号铺 | ¥649.53 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 5x | AI源头批发旗舰店 | ¥650 | 代充到自己号 | — | 30 天 |
-| ChatGPT Pro 20x | 与世隔绝的AI小店 | ¥650 | 代充到自己号 | 菲区 | 整个订阅期 |
-| ChatGPT Pro 20x | 海海星星AI | ¥650 | 代充到自己号 | 美区 | 30 天 |
-| ChatGPT Pro 5x | AI 卡券主理人 | ¥655.04 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 与世隔绝的AI店铺 | ¥656.89 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 5x | 只为交朋友 | ¥657.92 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
-| ChatGPT Pro 5x | 各种ai代充 成品号 | ¥658.56 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 5x | La ai | ¥660 | 代充到自己号 | — | — |
 | ChatGPT Pro 5x | 优质AI科技 | ¥660 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 5x | AI小墨 | ¥667.17 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 5x | CodexTool | ¥667.17 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 5x | Rekki的AI小店 | ¥667.17 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | AI大肥鱼 | ¥668.2 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Pro 5x | 希思罗AI | ¥668.2 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 5x | TxyxT小店 GPT Plus GPT… | ¥670 | 代充到自己号 | — | — |
 | ChatGPT Pro 5x | 商家 | ¥671 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
 | ChatGPT Pro 5x | 效率派 | ¥671 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
@@ -185,9 +167,9 @@
 | ChatGPT Pro 5x | 会员专卖 | ¥680 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 5x | 词生量 | ¥680 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 5x | 麦门商店 | ¥680 | 代充到自己号 | 1 个月 | 无质保 |
-| ChatGPT Pro 5x | 一梦AI货源 | ¥680.02 | 代充到自己号 | 1 个月 | 30 天 |
+| ChatGPT Pro 5x | 源点数字 | ¥680.02 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 5x | 樱花AI小店 | ¥682.5 | 代充到自己号 | — | 整个订阅期 |
-| ChatGPT Pro 5x | Muse海贼团 | ¥685.68 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
+| ChatGPT Pro 5x | AI 卡券主理人 | ¥686.65 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
 | ChatGPT Pro 5x | 蜡笔小新 | ¥688.76 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 5x | Apexqt | ¥693 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 5x | llcuio | ¥693 | 代充到自己号 | 1 个月 | 30 天 |
@@ -200,10 +182,9 @@
 | ChatGPT Pro 5x | 金幺の小店 | ¥700 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 5x | 若真AI | ¥701.1 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Pro 5x | 海螺AI服务 | ¥701.5 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
-| ChatGPT Pro 5x | 若依的小铺 | ¥703.56 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 5x | 柯炀网络 | ¥712.4 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 5x | 浅梦杂货铺 | ¥712.4 | 代充到自己号 | 1 个月 | 30 天 |
-| ChatGPT Pro 5x | X AI | ¥715 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Pro 5x | Gemini 小当家 | ¥715 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 壹号铺 | ¥735.02 | 代充到自己号 | 菲区 | 整个订阅期 |
 | ChatGPT Pro 5x | YUJI | ¥738 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 5x | 青蛙AI | ¥740 | 代充到自己号 | 1 个月 | — |
@@ -211,31 +192,34 @@
 | ChatGPT Pro 5x | 月饼科技社 | ¥750 | 代充到自己号 | — | 无质保 |
 | ChatGPT Pro 5x | Tiger AI・源头工厂 | ¥762.5 | 代充到自己号 | 1 个月 · 美区 | 30 天 |
 | ChatGPT Pro 20x | CallAI小铺 | ¥985 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Pro 20x | My的Ai小铺 | ¥985 | 代充到自己号 | 菲区 | — |
+| ChatGPT Pro 20x | 还没想好 | ¥989 | 代充到自己号 | 1 个月 · 菲区 | — |
+| ChatGPT Pro 20x | Aisou智充 | ¥990 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Pro 20x | 小二 | ¥990 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 20x | 野马AI | ¥992.02 | 代充到自己号 | — | 无质保 |
-| ChatGPT Pro 20x | 逐梦AI | ¥995.1 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 20x | AI源头 | ¥997.16 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 20x | Aisou智充 | ¥1000 | 代充到自己号 | 1 个月 · 菲区 | — |
-| ChatGPT Pro 20x | 冷热lab | ¥1000 | 代充到自己号 | — | 30 天 |
+| ChatGPT Pro 20x | AI源头 | ¥997.16 | 代充到自己号 | — | 30 天 |
+| ChatGPT Pro 20x | 天青优质 | ¥1006.93 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 大个儿 | ¥1007.43 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | jz的店 | ¥1007.44 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 20x | yi | ¥1015.66 | 代充到自己号 | 1 个月 · 菲区 | 整个订阅期 |
+| ChatGPT Pro 20x | 三小 | ¥1017.72 | 代充到自己号 | 1 个月 · 菲区 | — |
+| ChatGPT Pro 20x | JackBao AI 数码店 | ¥1018.5 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 20x | flyai.qzz.io | ¥1020 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 20x | llcuio | ¥1020 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 小恐龙发卡网 | ¥1020 | 代充到自己号 | 菲区 | 整个订阅期 |
 | ChatGPT Pro 20x | 直连AI | ¥1025 | 代充到自己号 | 1 个月 · 菲区 | — |
+| ChatGPT Pro 20x | Rekki的AI小店 | ¥1026.97 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 开放ai | ¥1026.97 | 代充到自己号 | — | 无质保 |
-| ChatGPT Pro 20x | 源头AI Bot | ¥1027.07 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | APIHub | ¥1028 | 代充到自己号 | 1 个月 | 30 天 |
-| ChatGPT Pro 20x | 大鳄鱼官方代充 | ¥1028 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 小久 | ¥1028 | 代充到自己号 | 菲区 | 30 天 |
+| ChatGPT Pro 20x | 海海星星AI | ¥1030 | 代充到自己号 | — | 无质保 |
 | ChatGPT Pro 20x | Ai稳定供应 | ¥1035 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | Tcc谷歌邮箱 | ¥1037.66 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 源点数字 | ¥1037.66 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | GiPiTa 菲区源头 | ¥1038.28 | 代充到自己号 | — | — |
+| ChatGPT Pro 20x | AI搬运工 | ¥1044.75 | 代充到自己号 | 菲区 | — |
 | ChatGPT Pro 20x | Oiai | ¥1044.75 | 代充到自己号 | 1 个月 · 菲区 | — |
-| ChatGPT Pro 20x | 一梦AI货源 | ¥1047.02 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 20x | 老源头AI 可开发票可对公 量大谈价 | ¥1048.56 | 代充到自己号 | — | 30 天 |
+| ChatGPT Pro 20x | 一梦AI货源 | ¥1047.02 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 20x | AI小家 | ¥1050 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Pro 20x | AI源头批发旗舰店 | ¥1050 | 代充到自己号 | 1 个月 | 整个订阅期 |
 | ChatGPT Pro 20x | moyanovo | ¥1050 | 代充到自己号 | 1 个月 · 菲区 | — |
@@ -245,15 +229,16 @@
 | ChatGPT Pro 20x | 橙子卡网 | ¥1058.84 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Pro 20x | Apexqt | ¥1061.5 | 代充到自己号 | — | 无质保 |
 | ChatGPT Pro 20x | 优质AI科技 | ¥1061.5 | 代充到自己号 | — | 无质保 |
-| ChatGPT Pro 20x | 珠世AI | ¥1067 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | Orange AI | ¥1069.12 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 麦当劳AI | ¥1069.12 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 20x | 优质AI科技 | ¥1075 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Pro 20x | 效率派 | ¥1078 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 未署名店铺-2 | ¥1078 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Pro 20x | 珠世AI | ¥1078 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | KCF卡网新手友好带教程 源头AI稳定供… | ¥1078.37 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 20x | AI一手源头 | ¥1079.4 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 皮特小铺 | ¥1079.4 | 代充到自己号 | 1 个月 | 30 天 |
+| ChatGPT Pro 20x | 老源头AI 可开发票可对公 量大谈价 | ¥1079.4 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 20x | Aqvyn Token超市 | ¥1079.96 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | La ai | ¥1080 | 代充到自己号 | 菲区 | — |
 | ChatGPT Pro 20x | 以太 AI服务订阅充值 | ¥1080 | 代充到自己号 | 菲区 | — |
@@ -262,36 +247,32 @@
 | ChatGPT Pro 20x | 兔子AI百宝箱 | ¥1089.68 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 派大星 | ¥1089.68 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 北橘号铺 | ¥1091.8 | 代充到自己号 | 菲区 | 30 天 |
-| ChatGPT Pro 20x | 各种ai代充 成品号 | ¥1096.1 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 20x | CodexTool | ¥1096.88 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | ai能量小铺 | ¥1100 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 20x | 商家 | ¥1100 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 词生量 | ¥1100 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 长虹AI | ¥1100 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | AI小墨 | ¥1105.1 | 代充到自己号 | 1 个月 | — |
-| ChatGPT Pro 20x | Rekki的AI小店 | ¥1108.18 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 若真AI | ¥1108.18 | 代充到自己号 | 1 个月 | 整个订阅期 |
+| ChatGPT Pro 20x | 各种ai代充 成品号 | ¥1111 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 20x | NiuGe AI 加钟站 | ¥1114.4 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Pro 20x | Daling | ¥1115.05 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 20x | 华润 | ¥1115.38 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 会员专卖 | ¥1118.7 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 希思罗AI | ¥1120.52 | 代充到自己号 | 菲区 | 整个订阅期 |
+| ChatGPT Pro 20x | CodexTool | ¥1130.8 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 金刚AI | ¥1130.8 | 代充到自己号 | — | — |
 | ChatGPT Pro 20x | 源头ai | ¥1142.11 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 20x | 牟利ai | ¥1144 | 代充到自己号 | 菲区 | — |
-| ChatGPT Pro 20x | 天青优质 | ¥1144.16 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | YUJI | ¥1149.89 | 代充到自己号 | 菲区 | — |
 | ChatGPT Pro 20x | AI小铺 | ¥1150 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Pro 20x | 艾琳 | ¥1150 | 代充到自己号 | — | — |
 | ChatGPT Pro 20x | AI OPC | ¥1150.74 | 代充到自己号 | — | 无质保 |
 | ChatGPT Pro 20x | Ai俱乐部 | ¥1159 | 代充到自己号 | 菲区 | — |
 | ChatGPT Pro 20x | 阿秋AI | ¥1161.64 | 代充到自己号 | — | 整个订阅期 |
-| ChatGPT Pro 20x | JackBao AI 数码店 | ¥1164 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | 小少 | ¥1166 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 雷动九天 | ¥1166 | 代充到自己号 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | AI源头供货商 | ¥1171.92 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 20x | 源头Ai供应 | ¥1171.92 | 代充到自己号 | 1 个月 | 30 天 |
-| ChatGPT Pro 20x | 店铺正在维护 | ¥1180 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | AI贝贝 | ¥1182.2 | 代充到自己号 | 1 个月 · 菲区 | — |
 | ChatGPT Pro 20x | 源头Ai供货 | ¥1182.2 | 代充到自己号 | 1 个月 | 30 天 |
 | ChatGPT Pro 20x | 一元 AI | ¥1192.48 | 代充到自己号 | — | 30 天 |
@@ -302,7 +283,7 @@
 | ChatGPT Pro 20x | 麦门商店 | ¥1200 | 代充到自己号 | 1 个月 | 无质保 |
 | ChatGPT Pro 20x | 烈阳AI | ¥1219.21 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 20x | 云际 Aixuvo | ¥1241.31 | 代充到自己号 | 菲区 | 30 天 |
-| ChatGPT Pro 20x | X AI | ¥1270 | 代充到自己号 | 1 个月 | — |
+| ChatGPT Pro 20x | Gemini 小当家 | ¥1270 | 代充到自己号 | 1 个月 | — |
 | ChatGPT Pro 20x | AI主理人 | ¥1272.96 | 代充到自己号 | — | 30 天 |
 | ChatGPT Pro 20x | xxxyan | ¥1300 | 代充到自己号 | — | — |
 | ChatGPT Pro 20x | 星连ai旗舰店 | ¥1310 | 代充到自己号 | 美区 | 30 天 |
@@ -310,7 +291,7 @@
 | ChatGPT Pro 20x | ALL IN ASI | ¥1342 | 代充到自己号 | — | 整个订阅期 |
 | ChatGPT Pro 20x | 月饼科技社 | ¥1600 | 代充到自己号 | — | 无质保 |
 
-### 卡密兑换码（98 条）
+### 卡密兑换码（104 条）
 
 | 商品 | 店铺 | 价格 | 交付方式 | 地区 / 时长 | 质保 |
 |---|---|---|---|---|---|
@@ -322,6 +303,7 @@
 | ChatGPT Go | 购物 DN发卡网 | ¥30 | 卡密兑换码 | — | — |
 | ChatGPT Go | Aisou智充 | ¥32 | 卡密兑换码 | 1 个月 | — |
 | ChatGPT Go | Apexqt | ¥32.79 | 卡密兑换码 | 1 个月 | 整个订阅期 |
+| ChatGPT Go | My的Ai小铺 | ¥33 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Go | 小恐龙发卡网 | ¥33 | 卡密兑换码 | — | 整个订阅期 |
 | ChatGPT Go | DN卡密小铺 | ¥33.92 | 卡密兑换码 | — | 整个订阅期 |
 | ChatGPT Go | 小久 | ¥33.92 | 卡密兑换码 | 印区 | 30 天 |
@@ -332,28 +314,30 @@
 | ChatGPT Go | 哈基米站 | ¥36.4 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Go | CodexTool | ¥37.32 | 卡密兑换码 | 印区 | 30 天 |
 | ChatGPT Go | 希思罗AI | ¥39.84 | 卡密兑换码 | — | 30 天 |
-| ChatGPT Go | Ai小铺 源头供货 招代理 分销码 k6… | ¥42 | 卡密兑换码 | 菲区 | 30 天 |
+| ChatGPT Go | Shop 蔚莱云Ai出海跨境账号 | ¥40 | 卡密兑换码 | 1 个月 | 30 天 |
 | ChatGPT Plus 代充 | Aisou智充 | ¥56 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Plus 代充 | 沐风源头 | ¥56 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Plus 代充 | 熊猫卡网 | ¥62 | 卡密兑换码 | 1 个月 | 整个订阅期 |
 | ChatGPT Plus 代充 | 土豆AI小铺 | ¥62.71 | 卡密兑换码 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | llcuio | ¥63 | 卡密兑换码 | 1 个月 · 菲区 | — |
-| ChatGPT Plus 代充 | Muse海贼团 | ¥63.32 | 卡密兑换码 | 1 个月 | — |
+| ChatGPT Plus 代充 | 三小 | ¥63.74 | 卡密兑换码 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | 小北AI | ¥63.8 | 卡密兑换码 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | 效率派 | ¥63.8 | 卡密兑换码 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | 珠世AI | ¥63.8 | 卡密兑换码 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | 壹号铺 | ¥64.25 | 卡密兑换码 | 1 个月 | 整个订阅期 |
+| ChatGPT Plus 代充 | Muse海贼团 | ¥65.59 | 卡密兑换码 | 1 个月 · 菲区 | — |
 | ChatGPT Plus 代充 | DN卡密小铺 | ¥66.82 | 卡密兑换码 | — | — |
 | ChatGPT Plus 代充 | AI 小店 | ¥106 | 卡密兑换码 | 1 个月 | 整个订阅期 |
+| ChatGPT Plus 代充 | 小久 | ¥108 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 购物 DN发卡网 | ¥108 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Plus 代充 | CC卡网 | ¥109 | 卡密兑换码 | 菲区 | 整个订阅期 |
-| ChatGPT Plus 代充 | 小久 | ¥110 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 小久 | ¥110 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | KCF卡网新手友好带教程 源头AI稳定供… | ¥112.03 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 未署名店铺-5 | ¥115.01 | 卡密兑换码 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | Orange AI | ¥117.2 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 商家 | ¥117.7 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | 长虹AI | ¥117.7 | 卡密兑换码 | 菲区 | 30 天 |
+| ChatGPT Plus 代充 | Shop 蔚莱云Ai出海跨境账号 | ¥118 | 卡密兑换码 | 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | 樱花AI小店 | ¥118.8 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Plus 代充 | Apexqt | ¥120.86 | 卡密兑换码 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Plus 代充 | ZH | ¥122.33 | 卡密兑换码 | 1 个月 · 菲区 | 整个订阅期 |
@@ -367,15 +351,15 @@
 | ChatGPT Plus 代充 | AI海外账号 将于1月1号搬迁 | ¥146.9 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Go | 未署名店铺 | ¥231.84 | 卡密兑换码 | 1 个月 | — |
 | ChatGPT Pro 5x | 购物 DN发卡网 | ¥590 | 卡密兑换码 | — | — |
-| ChatGPT Pro 5x | AI Club会员订阅源头 | ¥603.23 | 卡密兑换码 | — | 30 天 |
+| ChatGPT Pro 5x | My的Ai小铺 | ¥598.56 | 卡密兑换码 | — | — |
+| ChatGPT Pro 5x | AI Club会员订阅源头 | ¥604.26 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | DN卡密小铺 | ¥606.52 | 卡密兑换码 | — | 整个订阅期 |
-| ChatGPT Pro 5x | 逐梦AI | ¥607.34 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | yi | ¥621.73 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | cc cat | ¥625 | 卡密兑换码 | — | — |
 | ChatGPT Pro 5x | 优质AI科技 | ¥631.3 | 卡密兑换码 | 1 个月 | 30 天 |
-| ChatGPT Pro 5x | Ai小铺 源头供货 招代理 分销码 k6… | ¥635 | 卡密兑换码 | 1 个月 | 30 天 |
 | ChatGPT Pro 5x | 鲸鱼 AI | ¥637.15 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | ZH | ¥643.53 | 卡密兑换码 | 1 个月 | 整个订阅期 |
+| ChatGPT Pro 5x | Muse海贼团 | ¥646.8 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | 小久 | ¥647.64 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | 华润 | ¥657.71 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | 教父 | ¥658.17 | 卡密兑换码 | 1 个月 | 整个订阅期 |
@@ -384,18 +368,19 @@
 | ChatGPT Pro 5x | 大牛Ai集合站 | ¥668.2 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | 星连ai旗舰店 | ¥676 | 卡密兑换码 | 美区 | 30 天 |
 | ChatGPT Pro 5x | 玉米的AI小铺 | ¥688 | 卡密兑换码 | — | — |
+| ChatGPT Pro 5x | 绘梦小铺 | ¥699.04 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 5x | 未署名店铺-3 | ¥725.7 | 卡密兑换码 | — | 整个订阅期 |
 | ChatGPT Pro 20x | 购物 DN发卡网 | ¥970 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | 王哈哈Ai | ¥980 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | 沐风源头 | ¥990 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | 熊猫卡网 | ¥990 | 卡密兑换码 | 1 个月 | 整个订阅期 |
+| ChatGPT Pro 20x | 逐梦AI | ¥997.15 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | AI Club会员订阅源头 | ¥997.16 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | DN卡密小铺 | ¥997.16 | 卡密兑换码 | 菲区 | 整个订阅期 |
 | ChatGPT Pro 20x | cc cat | ¥1020 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | ZH | ¥1028 | 卡密兑换码 | 1 个月 · 菲区 | 整个订阅期 |
 | ChatGPT Pro 20x | 阳羊 AI | ¥1028 | 卡密兑换码 | 菲区 | 30 天 |
 | ChatGPT Pro 20x | 未署名店铺-5 | ¥1028.82 | 卡密兑换码 | 1 个月 · 菲区 | 整个订阅期 |
-| ChatGPT Pro 20x | Ai小铺 源头供货 招代理 分销码 k6… | ¥1030 | 卡密兑换码 | 1 个月 · 菲区 | 30 天 |
 | ChatGPT Pro 20x | 奥特曼严选 | ¥1030 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | AI咕咕嘎嘎 | ¥1048.56 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | AI奥特曼 | ¥1048.56 | 卡密兑换码 | 菲区 | — |
@@ -404,6 +389,7 @@
 | ChatGPT Pro 20x | 小猫AI工作室 | ¥1100 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | 教父 | ¥1100 | 卡密兑换码 | 1 个月 | — |
 | ChatGPT Pro 20x | 琪琪科技 | ¥1100 | 卡密兑换码 | 菲区 | — |
+| ChatGPT Pro 20x | 源头AI Bot | ¥1109.21 | 卡密兑换码 | 菲区 | 整个订阅期 |
 | ChatGPT Pro 20x | 小猴源头 | ¥1110 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | 绘梦小铺 | ¥1125.15 | 卡密兑换码 | — | 30 天 |
 | ChatGPT Pro 20x | 大牛Ai集合站 | ¥1151.36 | 卡密兑换码 | 菲区 | 30 天 |
@@ -411,23 +397,16 @@
 | ChatGPT Pro 20x | 哈基米站 | ¥1176 | 卡密兑换码 | 1 个月 · 菲区 | 30 天 |
 | ChatGPT Pro 20x | 狗儿 | ¥1194 | 卡密兑换码 | 菲区 | — |
 | ChatGPT Pro 20x | Tiger AI・源头工厂 | ¥1275 | 卡密兑换码 | 菲区 | — |
+| ChatGPT Plus 代充 | AI源头 | ¥1285 | 卡密兑换码 | 美区 | — |
 | ChatGPT Pro 20x | 蜡笔小新 | ¥1356.96 | 卡密兑换码 | 菲区 | 30 天 |
 
-### 拼车 / 共享席位（35 条）
+### 拼车 / 共享席位（28 条）
 
 | 商品 | 店铺 | 价格 | 交付方式 | 地区 / 时长 | 质保 |
 |---|---|---|---|---|---|
-| ChatGPT Team / 商业版 | 稳中求胜 | ¥28.99 | 拼车 / 共享席位 | — | — |
-| ChatGPT Team / 商业版 | 各种ai代充 成品号 | ¥38.5 | 拼车 / 共享席位 | — | 7 天 |
-| ChatGPT Team / 商业版 | 小北AI | ¥38.5 | 拼车 / 共享席位 | — | 7 天 |
 | ChatGPT Team / 商业版 | 源头Ai供应 | ¥46.26 | 拼车 / 共享席位 | 7 天 | — |
 | ChatGPT Team / 商业版 | 源头Ai供货 | ¥46.26 | 拼车 / 共享席位 | 7 天 | — |
-| ChatGPT Team / 商业版 | 冷热lab | ¥49.37 | 拼车 / 共享席位 | — | — |
-| ChatGPT Team / 商业版 | iKun AI小铺 | ¥57.88 | 拼车 / 共享席位 | — | — |
-| ChatGPT Team / 商业版 | 映核资源站 | ¥70 | 拼车 / 共享席位 | — | — |
-| ChatGPT Team / 商业版 | 北橘号铺 | ¥77.05 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
-| ChatGPT Team / 商业版 | ai能量小铺 | ¥80 | 拼车 / 共享席位 | — | — |
-| ChatGPT Team / 商业版 | 天青优质 | ¥80.75 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
+| ChatGPT Team / 商业版 | iKun AI小铺 | ¥47.88 | 拼车 / 共享席位 | — | — |
 | ChatGPT Team / 商业版 | Apexqt | ¥82.29 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
 | ChatGPT Team / 商业版 | 商家 | ¥82.29 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
 | ChatGPT Team / 商业版 | 小少 | ¥82.29 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
@@ -435,11 +414,12 @@
 | ChatGPT Team / 商业版 | 长虹AI | ¥82.29 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
 | ChatGPT Team / 商业版 | 雷动九天 | ¥82.29 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
 | ChatGPT Team / 商业版 | 海螺AI服务 | ¥86.03 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
+| ChatGPT Team / 商业版 | 三小 | ¥87.18 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
 | ChatGPT Team / 商业版 | 自营AI 源头 | ¥87.18 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
-| ChatGPT Team / 商业版 | 沐沐的店 | ¥89.58 | 拼车 / 共享席位 | 48 个月 | 25 天 |
 | ChatGPT Team / 商业版 | 华润 | ¥90.46 | 拼车 / 共享席位 | — | — |
 | ChatGPT Team / 商业版 | 蜡笔小新 | ¥91.51 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
 | ChatGPT Team / 商业版 | 希思罗AI | ¥96.13 | 拼车 / 共享席位 | 48 个月 · 1 个月 | — |
+| ChatGPT Team / 商业版 | 杰克Ai | ¥130 | 拼车 / 共享席位 | — | — |
 | ChatGPT Team / 商业版 | AI源头 | ¥170 | 拼车 / 共享席位 | — | 30 天 |
 | ChatGPT Team / 商业版 | JackBao AI 数码店 | ¥212.5 | 拼车 / 共享席位 | — | 30 天 |
 | ChatGPT Team / 商业版 | 未署名店铺-5 | ¥259.06 | 拼车 / 共享席位 | — | 整个订阅期 |
@@ -455,12 +435,12 @@
 
 ## 各档位今天最低价
 
-ChatGPT Go 起价 ¥27.76、ChatGPT Team / 商业版 起价 ¥28.99、ChatGPT Plus 代充 起价 ¥56、ChatGPT Pro 5x 起价 ¥590、ChatGPT Pro 20x 起价 ¥650。同一档位在不同店之间的差价，看下面逐店表。
+ChatGPT Go 起价 ¥27.76、ChatGPT Team / 商业版 起价 ¥46.26、ChatGPT Plus 代充 起价 ¥55、ChatGPT Pro 5x 起价 ¥590、ChatGPT Pro 20x 起价 ¥639。同一档位在不同店之间的差价，看下面逐店表。
 
-质保一列今天这么写：「30 天」166 条，「—」164 条，「整个订阅期」82 条，「无质保」16 条，「7 天」2 条，「25 天」1 条。
+质保一列今天这么写：「30 天」156 条，「—」154 条，「整个订阅期」85 条，「无质保」16 条。
 
 ---
 
 成品号（连号带密码给你）、速刷号（便宜但一两天就掉）不在这张表里——价格差得多，风险也不是一回事。含这些卖法的完整逐店报价在 [甄选 API 的 ChatGPT 各档会员页](https://www.findbestapi.com/chatgpt/?utm_source=github&utm_medium=referral&utm_campaign=ai-member-prices)。
 
-<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2026-12-20 22:36（北京时间）</sub>
+<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2026-12-21 22:42（北京时间）</sub>
