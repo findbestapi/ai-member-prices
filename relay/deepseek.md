@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-21 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-22 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -76,7 +76,6 @@
 | x-llm | x-llm.net | ¥0.1 / ¥0.4 | ¥0.45 / ¥1.35 | 支付宝 | — | — |
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.1 / ¥0.4 | ¥0.45 / ¥1.35 | — | ¥1 | 可开 |
 | VBCode.io | vbcode.io | ¥0.1 / ¥0.4 | ¥1.12 / ¥3.38 | — | — | — |
-| Vidr | vidr.si | ¥0.105 / ¥0.42 | ¥0.462 / ¥1.39 | — | — | — |
 | 汪汪の中转站 | api.hyhawang.com | ¥0.105 / ¥0.42 | ¥0.462 / ¥1.39 | — | — | — |
 | 鑫旺Neko API | 790053500.com | ¥0.11 / ¥0.44 | ¥0.495 / ¥1.49 | — | — | — |
 | SuperCodes | supercodes.vip | ¥0.11 / ¥0.33 | ¥1.35 / ¥4.05 | — | — | — |
@@ -208,6 +207,7 @@
 | 即刻Router API | api.routellm.cn | ¥1.05 / ¥3.15 | ¥3.15 / ¥9.45 | — | — | — |
 | 迈威AI | mxwell.ai | ¥1.05 / ¥3.15 | ¥3.15 / ¥9.45 | — | — | — |
 | 反正稳AI | fzw.ai | ¥1.1 / ¥4.4 | — | — | — | — |
+| EastX | eastx.ai | ¥1.1 / ¥4.4 | ¥7.04 / ¥21.12 | — | — | — |
 | Fantasy | fantasyapi.top | ¥1.12 / ¥4.48 | ¥5.04 / ¥15.12 | — | — | — |
 | 小红马AIGS | aigs.cc | ¥1.17 / ¥4.66 | ¥5.73 / ¥17.18 | — | — | — |
 | Bot Compute Fabric | botcf.com | ¥1.2 / ¥4.8 | ¥5.4 / ¥16.2 | — | — | 可开 |
@@ -280,4 +280,4 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 网页版：[DeepSeek中转站推荐：230+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-21</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-22</sub>

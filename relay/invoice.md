@@ -2,13 +2,13 @@
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · **能开发票**
 
-今天能开发票的 API 中转站有 40+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），Claude Opus 5.5 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
+今天能开发票的 API 中转站有 40+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），Claude Opus 5.6 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
 
 今天写明能开发票的 API 中转站，按 GPT 价格从低到高排，同时列出支付方式和起充金额。
 
 ## 甄选推荐
 
-| 站名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 | 开票 | 入口 |
+| 站名 | GPT-6.2 Sol | Claude Opus 5.6 | Gemini 4 Neon | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|---|
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | ¥0.2 / ¥1 | ¥0.28 / ¥1.4 | ¥0.3 / ¥1.5 | 微信 / USDT | ¥12.5 | 可开 | [去官网](https://www.findbestapi.com/go/api-gpt-ge/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.24 / ¥1.2 | ¥1.6 / ¥8 | ¥0.45 / ¥2.25 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
@@ -23,9 +23,9 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-21 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-22 更新</sub>
 
-| 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.5 | Gemini 4 Neon | 支付方式 | 起充 |
+| 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.6 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
 | BudgetAI | budgetai.cc | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 |
 | 词元交易市场 | tk1688.com | ¥0.069 / ¥0.347 | ¥0.384 / ¥1.92 | ¥0.88 / ¥4.4 | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 |
@@ -95,4 +95,4 @@
 
 网页版：[能开发票的API中转站 2026：40+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-21</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-22</sub>

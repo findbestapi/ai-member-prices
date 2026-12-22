@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-21 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-22 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini Helium | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -212,7 +212,6 @@
 | 一路API | yiluapi.top | ¥3 / ¥15 | ¥8 / ¥40 | ¥8 / ¥40 | ¥1.5 / ¥7.5 | — | — | — |
 | 球球Token | qiuqiutoken.net | ¥3 / ¥15 | ¥8 / ¥40 | ¥8 / ¥40 | ¥1.5 / ¥7.5 | 支付宝 / 微信 / Stripe | ¥1 | 可开 |
 | 雨落 API | api.yuluocloud.com | ¥3 / ¥15 | ¥8 / ¥40 | — | ¥1.5 / ¥7.5 | — | — | — |
-| Vidr | vidr.si | ¥3 / ¥15 | — | — | ¥1.5 / ¥7.5 | — | — | — |
 | yibuapi | yibuapi.com | ¥3 / ¥15 | — | — | — | — | — | — |
 | Yunbay | yunbay.xyz | ¥3 / ¥15 | — | — | — | — | ¥1 | — |
 | YCY API | ycyapi.cn | ¥3 / ¥15 | ¥8 / ¥40.01 | ¥8 / ¥40.01 | ¥1.5 / ¥7.5 | — | — | — |
@@ -335,10 +334,10 @@
 
 **怎么挑 Gemini 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 291 家里，支付宝能充 52 家、写明能开发票 37 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 290 家里，支付宝能充 52 家、写明能开发票 37 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Gemini中转站推荐：290+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-21</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-22</sub>
