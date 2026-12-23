@@ -10,7 +10,6 @@
 
 | 站名 | Grok 4.7 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.024 / ¥0.072 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [66API](https://www.findbestapi.com/site/66api/) | ¥0.101 / ¥0.302 | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.12 / ¥0.36 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.2 / ¥0.599 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
@@ -20,10 +19,11 @@
 | [LinkAI](https://www.findbestapi.com/site/linkai/) | ¥0.6 / ¥1.8 | 支付宝 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/linkai/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥0.64 / ¥1.92 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥0.8 / ¥2.4 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
+| [APINebula](https://www.findbestapi.com/site/apinebula-com/) | ¥1 / ¥3 | 支付宝 | ¥20 | 可开 | [去官网](https://www.findbestapi.com/go/apinebula-com/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-22 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -31,7 +31,6 @@
 | Code-Plan（内部站点） | o-ai.me | ¥0.02 / ¥0.06 | — | — | — |
 | Pipio | pipio.io | ¥0.02 / ¥0.06 | — | — | — |
 | 鑫旺Neko API | 790053500.com | ¥0.02 / ¥0.06 | — | — | — |
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.024 / ¥0.072 | — | — | — |
 | PRY API | bearlab.ai | ¥0.04 / ¥0.12 | 支付宝 / 微信 | ¥10 | — |
 | ergouzi | ergouzi.life | ¥0.052 / ¥0.156 | — | — | — |
 | SixthSense LLM | sixthsense-llm.com | ¥0.055 / ¥0.164 | — | — | — |
@@ -58,7 +57,6 @@
 | 合租 Ink | hezubus.cc | ¥0.16 / ¥0.48 | — | — | — |
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.162 / ¥0.485 | 支付宝 / 微信 | ¥10 | 可开 |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥0.2 / ¥0.599 | 支付宝 | ¥1 | 可开 |
-| Cavoti AI | cavoti.com | ¥0.2 / ¥0.6 | 支付宝 / 微信 / USDT / Stripe | ¥1 | — |
 | Jasper | api.yjs.im | ¥0.2 / ¥0.6 | — | — | — |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.2 / ¥0.6 | 支付宝 | — | 可开 |
 | SuperCodes | supercodes.vip | ¥0.2 / ¥0.6 | — | — | — |
@@ -196,7 +194,6 @@
 | I Code Easy | icodeeasy.ai | ¥2 / ¥6 | — | — | 可开 |
 | Kkaiapi | kkaiapi.com | ¥2 / ¥6 | — | — | — |
 | Uiuihao API | api.uiuihao.com | ¥2 / ¥6 | — | — | — |
-| 小水管 | api.pie-xian.com | ¥2 / ¥6 | — | — | — |
 | 枢码AI | hubcodex.fun | ¥2 / ¥6 | 易支付 | ¥1 | 可开 |
 | HaoAI | hao.ai | ¥2 / ¥6 | — | — | — |
 | Yili API | api-yili.top | ¥2 / ¥6 | — | — | — |
@@ -218,7 +215,6 @@
 | MoleAPI | home.moleapi.com | ¥4 / ¥12 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
 | Passion8 API | passion8.cc | ¥4 / ¥12 | — | — | — |
 | 星期天AI | weekly-day.top | ¥4 / ¥12 | — | — | — |
-| 卡皮巴拉API | kapibala.asia | ¥5 / ¥30 | 支付宝 | ¥3 | 可开 |
 | Kie.ai | kie.ai | ¥5.33 / ¥16 | — | — | — |
 | Lanln | ai.venlacy.com | ¥5.6 / ¥16.8 | — | — | — |
 | hiapi | hiapi.ai | ¥5.6 / ¥16.8 | — | — | — |
@@ -261,10 +257,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 217 家里，支付宝能充 38 家、写明能开发票 33 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 213 家里，支付宝能充 36 家、写明能开发票 32 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：210+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-22</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>

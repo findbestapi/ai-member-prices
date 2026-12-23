@@ -10,7 +10,6 @@
 
 | 站名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.308 / ¥0.968 | ¥0.112 / ¥0.352 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [66API](https://www.findbestapi.com/site/66api/) | ¥1.68 / ¥5.88 | — | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥2.4 / ¥8.4 | ¥2.4 / ¥8.4 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥4.4 / ¥15.4 | ¥4.4 / ¥15.4 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
@@ -23,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-22 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -42,7 +41,6 @@
 | For API | foropencode.com | ¥0.28 / ¥0.98 | ¥0.28 / ¥0.88 | 支付宝 | — | — |
 | 璃梦API | api.hakanaiktn.com | ¥0.28 / ¥0.98 | ¥0.28 / ¥0.88 | — | — | — |
 | 飞速API | flyapi.pro | ¥0.28 / ¥0.98 | ¥0.28 / ¥0.88 | — | — | — |
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.308 / ¥0.968 | ¥0.112 / ¥0.352 | — | — | — |
 | 嘀嘀嘀 AI | dddai.dev | ¥0.322 / ¥1.13 | ¥0.322 / ¥1.01 | — | — | — |
 | 可乐AI | code28.ccwu.cc | ¥0.35 / ¥1.22 | ¥0.35 / ¥1.1 | — | — | — |
 | TVTAPI | tvtapi.com | ¥0.364 / ¥1.14 | — | — | — | — |
@@ -193,7 +191,6 @@
 | 二道贩子API | middleman.asia | ¥24 / ¥84.01 | ¥24 / ¥84.01 | — | — | — |
 | UniAPI | uniapi.ai | ¥26.67 / ¥93.35 | ¥26.67 / ¥93.35 | — | — | — |
 | V-API | api.vveai.com | ¥26.67 / ¥93.35 | ¥26.67 / ¥93.35 | — | — | — |
-| 卡皮巴拉API | kapibala.asia | ¥32 / ¥112 | ¥32 / ¥112 | 支付宝 | ¥3 | 可开 |
 | Qiny API | openai.chatnewai.com | ¥42.67 / ¥149.36 | ¥42.67 / ¥149.36 | — | — | — |
 | CaMeL AI | api.camel-hub.com | ¥53.34 / ¥186.69 | ¥53.34 / ¥186.69 | — | — | — |
 | NassaAPI | api.nassaapi.xyz | ¥53.34 / ¥186.69 | ¥53.34 / ¥106.68 | — | — | — |
@@ -213,10 +210,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 173 家里，支付宝能充 25 家、写明能开发票 23 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 171 家里，支付宝能充 24 家、写明能开发票 22 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：170+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-22</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>

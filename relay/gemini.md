@@ -14,16 +14,16 @@
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.45 / ¥2.25 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | ¥0.9 / ¥4.5 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | 支付宝 | — | 可开 | [去官网](https://www.findbestapi.com/go/right-codes/) |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | ¥0.945 / ¥4.72 | ¥1.26 / ¥6.3 | ¥1.26 / ¥6.3 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/linkapi-ai/) |
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.994 / ¥4.97 | ¥1.6 / ¥8 | ¥1.87 / ¥9.33 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥1.6 / ¥8 | ¥2.13 / ¥10.66 | ¥1.2 / ¥6 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
 | [66API](https://www.findbestapi.com/site/66api/) | ¥1.93 / ¥9.66 | ¥2.58 / ¥12.88 | ¥2.58 / ¥12.88 | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | ¥2.1 / ¥10.5 | ¥2.8 / ¥14 | ¥2.8 / ¥14 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/api-ikuncode-cc/) |
 | [云影 API](https://www.findbestapi.com/site/yyapi-cloud/) | ¥2.1 / ¥10.5 | ¥2.8 / ¥14 | ¥2.8 / ¥14 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/yyapi-cloud/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥2.1 / ¥10.5 | ¥5.6 / ¥28 | ¥1.8 / ¥9 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/h-api/) |
+| [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | ¥2.4 / ¥12 | ¥3.2 / ¥16 | ¥3.2 / ¥16 | 支付宝 | ¥10 | 可开 | [去官网](https://www.findbestapi.com/go/bytecatcode-org/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-22 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini Helium | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -113,7 +113,6 @@
 | TokenDuo | tokenduo.cc | ¥0.903 / ¥4.51 | — | — | ¥0.451 / ¥2.26 | — | — | — |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | linkapi.ai | ¥0.945 / ¥4.72 | ¥1.26 / ¥6.3 | ¥1.26 / ¥6.3 | — | 支付宝 / 微信 | ¥1 | — |
 | AI神鸡 | aishenji.top | ¥0.96 / ¥4.8 | — | — | — | 易支付 / USDT | ¥1 | — |
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.994 / ¥4.97 | ¥1.6 / ¥8 | ¥1.87 / ¥9.33 | ¥0.455 / ¥2.28 | — | — | — |
 | TokOne | tokone.ai | ¥1.05 / ¥5.25 | ¥2.8 / ¥14 | ¥2.8 / ¥14 | ¥0.525 / ¥2.62 | — | — | — |
 | AIHub | aihub.dog | ¥1.05 / ¥5.25 | — | — | — | 易支付 | ¥1 | — |
 | gods | meisgold.top | ¥1.05 / ¥5.25 | — | — | — | 易支付 | — | — |
@@ -212,6 +211,7 @@
 | 一路API | yiluapi.top | ¥3 / ¥15 | ¥8 / ¥40 | ¥8 / ¥40 | ¥1.5 / ¥7.5 | — | — | — |
 | 球球Token | qiuqiutoken.net | ¥3 / ¥15 | ¥8 / ¥40 | ¥8 / ¥40 | ¥1.5 / ¥7.5 | 支付宝 / 微信 / Stripe | ¥1 | 可开 |
 | 雨落 API | api.yuluocloud.com | ¥3 / ¥15 | ¥8 / ¥40 | — | ¥1.5 / ¥7.5 | — | — | — |
+| Vidr | vidr.si | ¥3 / ¥15 | — | — | ¥1.5 / ¥7.5 | — | — | — |
 | yibuapi | yibuapi.com | ¥3 / ¥15 | — | — | — | — | — | — |
 | Yunbay | yunbay.xyz | ¥3 / ¥15 | — | — | — | — | ¥1 | — |
 | YCY API | ycyapi.cn | ¥3 / ¥15 | ¥8 / ¥40.01 | ¥8 / ¥40.01 | ¥1.5 / ¥7.5 | — | — | — |
@@ -340,4 +340,4 @@
 
 网页版：[Gemini中转站推荐：290+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-22</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>

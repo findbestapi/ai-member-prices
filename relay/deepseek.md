@@ -10,7 +10,6 @@
 
 | 站名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|
-| [A6API](https://www.findbestapi.com/site/a6api/) | ¥0.021 / ¥0.085 | ¥0.256 / ¥0.768 | — | — | — | [去官网](https://www.findbestapi.com/go/a6api/) |
 | [66API](https://www.findbestapi.com/site/66api/) | ¥0.056 / ¥0.223 | ¥0.251 / ¥0.753 | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥0.6 / ¥2.4 | ¥2.7 / ¥8.1 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/h-api/) |
@@ -23,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-22 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -41,7 +40,6 @@
 | DWON API | api.ruan.dpdns.org | ¥0.02 / ¥0.08 | — | — | — | — |
 | 小肥鱼 | caillo.icu | ¥0.02 / ¥0.08 | — | — | — | — |
 | CC API | chu-api.top | ¥0.021 / ¥0.084 | ¥0.172 / ¥0.515 | — | — | — |
-| [A6API](https://www.findbestapi.com/site/a6api/) | a6api.com | ¥0.021 / ¥0.085 | ¥0.256 / ¥0.768 | — | — | — |
 | MZLynk | mzlynk.top | ¥0.022 / ¥0.066 | ¥0.092 / ¥0.277 | — | — | — |
 | 云舟API | yzapi.dev | ¥0.022 / ¥0.089 | ¥0.1 / ¥0.3 | — | — | — |
 | yier | api.lukyface.com | ¥0.03 / ¥0.12 | ¥0.07 / ¥0.139 | — | — | — |
@@ -76,6 +74,7 @@
 | x-llm | x-llm.net | ¥0.1 / ¥0.4 | ¥0.45 / ¥1.35 | 支付宝 | — | — |
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.1 / ¥0.4 | ¥0.45 / ¥1.35 | — | ¥1 | 可开 |
 | VBCode.io | vbcode.io | ¥0.1 / ¥0.4 | ¥1.12 / ¥3.38 | — | — | — |
+| Vidr | vidr.si | ¥0.105 / ¥0.42 | ¥0.462 / ¥1.39 | — | — | — |
 | 汪汪の中转站 | api.hyhawang.com | ¥0.105 / ¥0.42 | ¥0.462 / ¥1.39 | — | — | — |
 | 鑫旺Neko API | 790053500.com | ¥0.11 / ¥0.44 | ¥0.495 / ¥1.49 | — | — | — |
 | SuperCodes | supercodes.vip | ¥0.11 / ¥0.33 | ¥1.35 / ¥4.05 | — | — | — |
@@ -246,7 +245,6 @@
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | linksapi.cn | ¥3 / ¥12 | ¥13.5 / ¥40.5 | 支付宝 / 微信 / Stripe | ¥1 | — |
 | V-API | api.vveai.com | ¥3.33 / ¥13.34 | ¥15 / ¥45.01 | — | — | — |
 | ZZ OneAPI Console | zzone.cc.cd | ¥3.47 / ¥13.87 | ¥15.6 / ¥46.81 | — | — | — |
-| 卡皮巴拉API | kapibala.asia | ¥4.5 / ¥18 | ¥15.75 / ¥47.25 | 支付宝 | ¥3 | 可开 |
 | 烁 | elysiver.h-e.top | ¥5 / ¥20 | — | — | — | — |
 | CC中转 | yancc.cloud | ¥5.33 / ¥21.34 | ¥24 / ¥72.01 | — | — | — |
 | 元衡 API | meta-api.vip | ¥6 / ¥24 | ¥27 / ¥81 | — | — | — |
@@ -274,10 +272,10 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 **怎么挑 DeepSeek 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 234 家里，支付宝能充 30 家、写明能开发票 28 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 233 家里，支付宝能充 29 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[DeepSeek中转站推荐：230+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-22</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>
