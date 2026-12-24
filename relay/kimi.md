@@ -1,4 +1,4 @@
-# Kimi中转站推荐：160+家API价格对比 2026
+# Kimi中转站推荐：170+家API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · **Kimi** · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-24 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -60,6 +60,7 @@
 | Krisphyn API | api.krisphyn.cc | ¥0.91 / ¥4.76 | ¥1.4 / ¥7 | — | — | — |
 | 老喵AI | laomiaoai.com | ¥0.91 / ¥4.76 | ¥1.4 / ¥7 | — | — | — |
 | VideoCaptioner API | videocaptioner.cn | ¥0.936 / ¥4.9 | ¥1.44 / ¥7.2 | — | — | — |
+| 小水管 | api.pie-xian.com | ¥0.975 / ¥5.1 | ¥1.5 / ¥7.5 | — | — | — |
 | Code-Plan（内部站点） | o-ai.me | ¥1.04 / ¥5.44 | ¥1.6 / ¥8 | — | — | — |
 | 华龙算力 | hualong.online | ¥1.04 / ¥5.44 | ¥1.6 / ¥8 | — | — | 可开 |
 | RelayCat | relaycat.best | ¥1.17 / ¥6.12 | ¥0.27 / ¥1.35 | — | — | — |
@@ -145,10 +146,12 @@
 | Fantasy | fantasyapi.top | ¥7.28 / ¥38.08 | — | — | — | — |
 | AiHao - AI智能体的加油站 | aihao.ai | ¥7.8 / ¥40.8 | ¥12 / ¥60 | — | — | — |
 | APIDDD | apiddd.com | ¥7.8 / ¥40.8 | ¥12 / ¥60 | — | — | — |
+| xiaojing | open.xiaojingai.com | ¥7.8 / ¥40.8 | ¥12 / ¥60 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
 | 中仁惠恒-AI | llm.zrshuiwu.com | ¥7.8 / ¥40.8 | ¥12 / ¥60 | — | — | — |
 | 旋转智能｜Radius to Core | ai.rtoc.cc | ¥7.8 / ¥40.8 | ¥12 / ¥60 | — | — | — |
 | 维塔斯 AI | dmapi.ai | ¥7.8 / ¥40.8 | ¥12 / ¥60 | 支付宝 / 微信 | ¥10 | 可开 |
 | EastX | eastx.ai | ¥8.45 / ¥44.21 | ¥13 / ¥65.01 | — | — | — |
+| STA1N API | cdn.sta1n.cn | ¥8.84 / ¥46.24 | ¥13.6 / ¥68 | — | — | — |
 | Yili API | api-yili.top | ¥8.84 / ¥46.25 | ¥13.6 / ¥68.01 | — | — | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥9.1 / ¥47.6 | ¥13 / ¥65 | 支付宝 / 微信 | ¥1 | 可开 |
 | 12API | api.12ai.org | ¥9.1 / ¥47.6 | ¥14 / ¥70 | — | — | — |
@@ -208,10 +211,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 169 家里，支付宝能充 26 家、写明能开发票 24 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 172 家里，支付宝能充 27 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[Kimi中转站推荐：160+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[Kimi中转站推荐：170+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-24</sub>

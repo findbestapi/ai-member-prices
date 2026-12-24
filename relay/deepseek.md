@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-24 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -108,11 +108,11 @@
 | yfcfm | yfcym.top | ¥0.2 / ¥0.8 | ¥0.9 / ¥2.7 | — | — | — |
 | 云枢 API | nextpro.top | ¥0.2 / ¥0.8 | ¥0.9 / ¥2.7 | — | — | — |
 | 寒鹤的小破站 | api.hanhegufei.online | ¥0.2 / ¥0.8 | ¥0.9 / ¥2.7 | — | — | — |
+| 知界API | zjapi.com | ¥0.2 / ¥0.8 | ¥8.8 / ¥26.4 | — | — | — |
 | 無忧 Ai | wuyouai.online | ¥0.2 / ¥0.8 | — | — | — | — |
 | OtterAPI | otterapi.top | ¥0.24 / ¥0.96 | ¥1.08 / ¥3.24 | — | — | — |
 | QYAI | ai.qystart.top | ¥0.24 / ¥0.96 | ¥1.08 / ¥3.24 | — | — | — |
 | 星域AI | xywg.cn | ¥0.24 / ¥0.96 | ¥7.2 / ¥21.6 | — | — | — |
-| XINGYI API | xingyi888.com | ¥0.25 / ¥1 | — | — | — | — |
 | 555 | 555aiapi.com | ¥0.26 / ¥1.04 | ¥1.17 / ¥3.51 | — | — | — |
 | Telangpu API | telangpuapi.com | ¥0.26 / ¥1.04 | ¥1.17 / ¥3.51 | — | — | — |
 | myAPI | myapi-ai.com | ¥0.28 / ¥1.12 | ¥1.26 / ¥3.78 | — | — | — |
@@ -148,6 +148,7 @@
 | 可乐AI | code28.ccwu.cc | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | — | — | — |
 | 悟空API | wukong.support | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | 支付宝 | ¥1 | 可开 |
 | apikl.ai | apikl.ai | ¥0.5 / ¥2 | ¥2.31 / ¥6.93 | — | — | 可开 |
+| STA1N API | cdn.sta1n.cn | ¥0.5 / ¥2 | ¥3.6 / ¥10.8 | — | — | — |
 | GoAI | goai.im | ¥0.5 / ¥1 | ¥6 / ¥12 | Stripe / 易支付 | ¥1 | — |
 | FlyRouter | flyrouter.ai | ¥0.5 / ¥2 | ¥2.2 / ¥6.6 | — | — | — |
 | ooioo | ooioo.work | ¥0.525 / ¥2.1 | ¥2.31 / ¥6.93 | — | — | — |
@@ -205,6 +206,7 @@
 | YCY API | ycyapi.cn | ¥1 / ¥3 | — | — | — | — |
 | 即刻Router API | api.routellm.cn | ¥1.05 / ¥3.15 | ¥3.15 / ¥9.45 | — | — | — |
 | 迈威AI | mxwell.ai | ¥1.05 / ¥3.15 | ¥3.15 / ¥9.45 | — | — | — |
+| xiaojing | open.xiaojingai.com | ¥1.1 / ¥4.4 | ¥5.94 / ¥17.82 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
 | 反正稳AI | fzw.ai | ¥1.1 / ¥4.4 | — | — | — | — |
 | EastX | eastx.ai | ¥1.1 / ¥4.4 | ¥7.04 / ¥21.12 | — | — | — |
 | Fantasy | fantasyapi.top | ¥1.12 / ¥4.48 | ¥5.04 / ¥15.12 | — | — | — |
@@ -245,6 +247,7 @@
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | linksapi.cn | ¥3 / ¥12 | ¥13.5 / ¥40.5 | 支付宝 / 微信 / Stripe | ¥1 | — |
 | V-API | api.vveai.com | ¥3.33 / ¥13.34 | ¥15 / ¥45.01 | — | — | — |
 | ZZ OneAPI Console | zzone.cc.cd | ¥3.47 / ¥13.87 | ¥15.6 / ¥46.81 | — | — | — |
+| 卡皮巴拉API | kapibala.asia | ¥4.5 / ¥18 | ¥15.75 / ¥47.25 | 支付宝 | ¥3 | 可开 |
 | 烁 | elysiver.h-e.top | ¥5 / ¥20 | — | — | — | — |
 | CC中转 | yancc.cloud | ¥5.33 / ¥21.34 | ¥24 / ¥72.01 | — | — | — |
 | 元衡 API | meta-api.vip | ¥6 / ¥24 | ¥27 / ¥81 | — | — | — |
@@ -272,10 +275,10 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 **怎么挑 DeepSeek 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 233 家里，支付宝能充 29 家、写明能开发票 27 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 236 家里，支付宝能充 31 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[DeepSeek中转站推荐：230+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-24</sub>

@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-24 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -133,6 +133,7 @@
 | Bot Compute Fabric | botcf.com | ¥4 / ¥14 | ¥4 / ¥14 | — | — | 可开 |
 | Lumda AI | lumdatech.com | ¥4 / ¥14 | ¥4 / ¥14 | — | — | — |
 | Rainbow Gate AI | rainbowgate.top | ¥4 / ¥14 | ¥4 / ¥24 | 支付宝 | — | — |
+| STA1N API | cdn.sta1n.cn | ¥4 / ¥14 | ¥4 / ¥14 | — | — | — |
 | WAWA ZZ API | wawazz.xyz | ¥4 / ¥14 | ¥4 / ¥14 | — | — | 可开 |
 | Zeus-API | zeusnorun.com | ¥4 / ¥14 | ¥4 / ¥14 | 易支付 | ¥1 | — |
 | 乾行AI | qianxing.pro | ¥4 / ¥14 | ¥4 / ¥14 | 支付宝 | — | — |
@@ -153,6 +154,7 @@
 | 12API | api.12ai.org | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | — | — | — |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | cctq.ai | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | — |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | 可开 |
+| xiaojing | open.xiaojingai.com | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
 | 即刻Router API | api.routellm.cn | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | — | — | — |
 | hiapi | hiapi.ai | ¥5.7 / ¥19.94 | ¥5.7 / ¥19.95 | — | — | — |
 | Xcode | xcode.best | ¥6 / ¥21 | ¥6 / ¥21 | 支付宝 | ¥1 | 可开 |
@@ -191,6 +193,7 @@
 | 二道贩子API | middleman.asia | ¥24 / ¥84.01 | ¥24 / ¥84.01 | — | — | — |
 | UniAPI | uniapi.ai | ¥26.67 / ¥93.35 | ¥26.67 / ¥93.35 | — | — | — |
 | V-API | api.vveai.com | ¥26.67 / ¥93.35 | ¥26.67 / ¥93.35 | — | — | — |
+| 卡皮巴拉API | kapibala.asia | ¥32 / ¥112 | ¥32 / ¥112 | 支付宝 | ¥3 | 可开 |
 | Qiny API | openai.chatnewai.com | ¥42.67 / ¥149.36 | ¥42.67 / ¥149.36 | — | — | — |
 | CaMeL AI | api.camel-hub.com | ¥53.34 / ¥186.69 | ¥53.34 / ¥186.69 | — | — | — |
 | NassaAPI | api.nassaapi.xyz | ¥53.34 / ¥186.69 | ¥53.34 / ¥106.68 | — | — | — |
@@ -210,10 +213,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 171 家里，支付宝能充 24 家、写明能开发票 22 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 174 家里，支付宝能充 26 家、写明能开发票 24 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：170+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-24</sub>

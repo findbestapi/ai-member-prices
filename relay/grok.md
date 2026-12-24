@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-23 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-24 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -60,7 +60,7 @@
 | Jasper | api.yjs.im | ¥0.2 / ¥0.6 | — | — | — |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.2 / ¥0.6 | 支付宝 | — | 可开 |
 | SuperCodes | supercodes.vip | ¥0.2 / ¥0.6 | — | — | — |
-| XINGYI API | xingyi888.com | ¥0.2 / ¥0.6 | — | — | — |
+| xiaojing | open.xiaojingai.com | ¥0.2 / ¥0.6 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
 | yfcfm | yfcym.top | ¥0.2 / ¥0.6 | — | — | — |
 | 观天 | guantian.vip | ¥0.2 / ¥0.6 | — | — | — |
 | 飞速API | flyapi.pro | ¥0.2 / ¥0.6 | — | — | — |
@@ -194,6 +194,7 @@
 | I Code Easy | icodeeasy.ai | ¥2 / ¥6 | — | — | 可开 |
 | Kkaiapi | kkaiapi.com | ¥2 / ¥6 | — | — | — |
 | Uiuihao API | api.uiuihao.com | ¥2 / ¥6 | — | — | — |
+| 小水管 | api.pie-xian.com | ¥2 / ¥6 | — | — | — |
 | 枢码AI | hubcodex.fun | ¥2 / ¥6 | 易支付 | ¥1 | 可开 |
 | HaoAI | hao.ai | ¥2 / ¥6 | — | — | — |
 | Yili API | api-yili.top | ¥2 / ¥6 | — | — | — |
@@ -215,6 +216,7 @@
 | MoleAPI | home.moleapi.com | ¥4 / ¥12 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
 | Passion8 API | passion8.cc | ¥4 / ¥12 | — | — | — |
 | 星期天AI | weekly-day.top | ¥4 / ¥12 | — | — | — |
+| 卡皮巴拉API | kapibala.asia | ¥5 / ¥30 | 支付宝 | ¥3 | 可开 |
 | Kie.ai | kie.ai | ¥5.33 / ¥16 | — | — | — |
 | Lanln | ai.venlacy.com | ¥5.6 / ¥16.8 | — | — | — |
 | hiapi | hiapi.ai | ¥5.6 / ¥16.8 | — | — | — |
@@ -236,6 +238,7 @@
 | OmniaKey | omniakey.com | ¥21.34 / ¥64.01 | 支付宝 / Stripe | ¥5 | 可开 |
 | V-API | api.vveai.com | ¥26.67 / ¥80.01 | — | — | — |
 | 睿库API | rkapi.com | ¥26.67 / ¥80.01 | — | — | — |
+| 知界API | zjapi.com | ¥26.67 / ¥80.01 | — | — | — |
 | Dualseason API | dualseason.com | ¥36.75 / ¥36.75 | — | — | — |
 | Neco Api | api.sbbbbbbbbb.xyz | ¥66.68 / ¥200.03 | — | — | — |
 | 烁 | elysiver.h-e.top | ¥66.68 / ¥200.03 | — | — | — |
@@ -257,10 +260,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 213 家里，支付宝能充 36 家、写明能开发票 32 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 216 家里，支付宝能充 38 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：210+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-23</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-24</sub>
