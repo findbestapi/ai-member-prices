@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-24 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-25 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -38,7 +38,6 @@
 | 無忧 Ai | wuyouai.online | ¥0.06 / ¥0.18 | — | — | — |
 | 100 Hub | sub.aiboys.xyz | ¥0.08 / ¥0.24 | 易支付 / USDT | ¥10 | — |
 | KiosAPI | kiosapi.com | ¥0.08 / ¥0.24 | — | — | — |
-| TokenSOS | tokensos.net | ¥0.08 / ¥0.24 | — | — | — |
 | AI 搬运工 | aimover.cc | ¥0.1 / ¥0.3 | 支付宝 | ¥1 | 可开 |
 | Factory.pub | factory.pub | ¥0.1 / ¥0.3 | — | — | — |
 | Flux | tryflux.net | ¥0.1 / ¥0.3 | — | — | — |
@@ -61,6 +60,7 @@
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.2 / ¥0.6 | 支付宝 | — | 可开 |
 | SuperCodes | supercodes.vip | ¥0.2 / ¥0.6 | — | — | — |
 | xiaojing | open.xiaojingai.com | ¥0.2 / ¥0.6 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
+| XINGYI API | xingyi888.com | ¥0.2 / ¥0.6 | — | — | — |
 | yfcfm | yfcym.top | ¥0.2 / ¥0.6 | — | — | — |
 | 观天 | guantian.vip | ¥0.2 / ¥0.6 | — | — | — |
 | 飞速API | flyapi.pro | ¥0.2 / ¥0.6 | — | — | — |
@@ -266,4 +266,4 @@
 
 网页版：[Grok中转站推荐：210+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-24</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-25</sub>

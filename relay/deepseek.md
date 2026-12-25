@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-24 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-25 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -80,7 +80,6 @@
 | SuperCodes | supercodes.vip | ¥0.11 / ¥0.33 | ¥1.35 / ¥4.05 | — | — | — |
 | NikoAPI | nikoapi.xyz | ¥0.12 / ¥0.48 | ¥0.54 / ¥1.62 | — | — | — |
 | SuperAI | superai.sbs | ¥0.12 / ¥0.48 | ¥0.54 / ¥1.62 | — | — | — |
-| TokenSOS | tokensos.net | ¥0.12 / ¥0.48 | ¥0.54 / ¥1.62 | — | — | — |
 | 哈基米biu | o10.top | ¥0.12 / ¥0.48 | ¥0.54 / ¥1.62 | — | — | — |
 | 梦幻AI | menghuan.si | ¥0.12 / ¥0.48 | ¥0.9 / ¥2.7 | — | — | — |
 | 芒果ai | ai.mggoo.com | ¥0.13 / ¥0.52 | ¥0.585 / ¥1.75 | — | — | — |
@@ -113,6 +112,7 @@
 | OtterAPI | otterapi.top | ¥0.24 / ¥0.96 | ¥1.08 / ¥3.24 | — | — | — |
 | QYAI | ai.qystart.top | ¥0.24 / ¥0.96 | ¥1.08 / ¥3.24 | — | — | — |
 | 星域AI | xywg.cn | ¥0.24 / ¥0.96 | ¥7.2 / ¥21.6 | — | — | — |
+| XINGYI API | xingyi888.com | ¥0.25 / ¥1 | — | — | — | — |
 | 555 | 555aiapi.com | ¥0.26 / ¥1.04 | ¥1.17 / ¥3.51 | — | — | — |
 | Telangpu API | telangpuapi.com | ¥0.26 / ¥1.04 | ¥1.17 / ¥3.51 | — | — | — |
 | myAPI | myapi-ai.com | ¥0.28 / ¥1.12 | ¥1.26 / ¥3.78 | — | — | — |
@@ -281,4 +281,4 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 网页版：[DeepSeek中转站推荐：230+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-24</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-25</sub>
