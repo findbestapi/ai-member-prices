@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-25 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-26 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -127,7 +127,6 @@
 | ApiPorter | apiporter.cn | ¥0.44 / ¥1.32 | — | — | — |
 | OtterAPI | otterapi.top | ¥0.44 / ¥1.32 | — | — | — |
 | API SPACE | apispace.top | ¥0.48 / ¥0.96 | — | — | — |
-| 2Y API | yyapis.com | ¥0.5 / ¥1.5 | — | — | — |
 | API VibeCoding | apiclaude.cc | ¥0.5 / ¥1.5 | 易支付 | ¥1 | — |
 | Bot Compute Fabric | botcf.com | ¥0.5 / ¥1.5 | — | — | 可开 |
 | Muze AI | api.muzeai.top | ¥0.5 / ¥1.5 | — | — | — |
@@ -174,7 +173,6 @@
 | TokOne | tokone.ai | ¥1.2 / ¥3.6 | — | — | — |
 | [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥1.2 / ¥3.6 | — | — | 可开 |
 | 即刻Router API | api.routellm.cn | ¥1.3 / ¥3.9 | — | — | — |
-| TinyGate | tinygate.top | ¥1.33 / ¥4 | — | — | — |
 | GPTeam | portal.gpteamservices.com | ¥1.33 / ¥4 | 支付宝 / 微信 | ¥7 | — |
 | [TimiCC](https://www.findbestapi.com/site/timicc-com/) | timicc.com | ¥1.33 / ¥4 | — | — | — |
 | 鱼鱼连线 | yylx.io | ¥1.33 / ¥4 | — | — | — |
@@ -197,7 +195,6 @@
 | 小水管 | api.pie-xian.com | ¥2 / ¥6 | — | — | — |
 | 枢码AI | hubcodex.fun | ¥2 / ¥6 | 易支付 | ¥1 | 可开 |
 | HaoAI | hao.ai | ¥2 / ¥6 | — | — | — |
-| Yili API | api-yili.top | ¥2 / ¥6 | — | — | — |
 | AIAPI World | aiapi.world | ¥2.08 / ¥6.24 | — | — | — |
 | FlyRouter | flyrouter.ai | ¥2.13 / ¥6.4 | — | — | — |
 | CoreCode | corecode.live | ¥2.4 / ¥7.2 | 支付宝 / 微信 / 信用卡 / USDT | ¥10 | 可开 |
@@ -260,10 +257,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 216 家里，支付宝能充 38 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 213 家里，支付宝能充 38 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：210+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-25</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-26</sub>

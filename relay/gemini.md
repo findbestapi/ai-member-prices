@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-25 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-26 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini Helium | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -102,7 +102,6 @@
 | SparkCode | sparkcode.top | ¥0.9 / ¥4.5 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | — | — | — | — |
 | 超稳API | apiniuma.com | ¥0.9 / ¥4.5 | ¥2.12 / ¥10.59 | ¥2.4 / ¥12 | ¥0.45 / ¥2.25 | — | — | — |
 | 寒鹤的小破站 | api.hanhegufei.online | ¥0.9 / ¥4.5 | ¥2.4 / ¥12 | ¥1.2 / ¥6 | ¥0.45 / ¥2.25 | — | — | — |
-| 2Y API | yyapis.com | ¥0.9 / ¥4.5 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.45 / ¥2.25 | — | — | — |
 | [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.9 / ¥4.5 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.45 / ¥2.25 | 支付宝 | — | 可开 |
 | 葫芦AI | hoolooai.com | ¥0.9 / ¥4.5 | ¥3.2 / ¥16 | ¥3.2 / ¥16 | ¥0.45 / ¥2.25 | — | — | — |
 | BANK OF TOKEN | supply.boft.ai | ¥0.9 / ¥4.5 | — | — | — | 易支付 | ¥1 | — |
@@ -313,7 +312,6 @@
 | OtterAPI | otterapi.top | — | ¥2.8 / ¥14 | ¥2.8 / ¥14 | ¥1.05 / ¥5.25 | — | — | — |
 | YQI AI · 元启 | api.yqiai.ai | — | ¥7.2 / ¥36 | — | — | — | — | — |
 | ximo | ximo.mom | — | ¥8 / ¥40 | ¥8 / ¥40 | — | — | — | — |
-| Yili API | api-yili.top | — | ¥12 / ¥60.01 | ¥12 / ¥60.01 | — | — | — | — |
 | BudgetAI | budgetai.cc | — | — | ¥0.24 / ¥1.2 | — | 支付宝 / 加密货币 | $10 | 可开 |
 | 瀛光 AI | ai.yzy15.dpdns.org | — | — | ¥2.8 / ¥14 | — | — | — | — |
 | Tokenaas | tokenaas.ai | — | — | ¥4.6 / ¥22.98 | ¥1.8 / ¥9 | — | — | — |
@@ -336,10 +334,10 @@
 
 **怎么挑 Gemini 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 292 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 290 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Gemini中转站推荐：290+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-25</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-26</sub>
