@@ -29,7 +29,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥639 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-26 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.3 Astra | GPT-6.2 Astra | GPT-6.1 Sol | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -396,13 +396,13 @@ ChatGPT Pro 20x 代充到自己号最低 ¥639 / 月。这笔钱按上面推荐�
 | AI Gateway | gateai.cc | — | ¥0.64 / ¥3.2 | ¥0.64 / ¥3.2 | — | 易支付 / 支付宝 | ¥1 | — |
 | HohoAI | hohocode.ai | — | ¥0.8 / ¥4 | ¥0.8 / ¥4 | — | — | — | — |
 | AI Prime Tech | aiprimetech.io | — | ¥0.832 / ¥4.16 | ¥0.832 / ¥4.16 | — | Stripe / enot | ¥1 | — |
-| corealgos | corealgos.com | — | ¥1.33 / ¥6.64 | ¥1.33 / ¥6.64 | — | 微信 | ¥1 | — |
 | Youkies API | newapi.youkies.space | — | ¥4 / ¥20 | ¥4 / ¥20 | — | — | — | — |
 | 聚星AI | juxingai.xyz | — | ¥6.4 / ¥32 | ¥6.4 / ¥32 | — | 支付宝 / 微信 | ¥10 | 可开 |
 | yume API | ai.yumeapi.cn | — | ¥64.01 / ¥320.05 | ¥64.01 / ¥320.05 | — | — | — | — |
 | CCLL.xyz | ccll.xyz | — | ¥160.02 / ¥800.12 | ¥160.02 / ¥800.12 | — | — | — | — |
 | Api.Airforce | api.airforce | — | — | — | — | — | — | — |
 | Modelgate | modelgate.top | — | — | — | — | — | — | — |
+| TinyGate | tinygate.top | — | — | — | — | — | — | — |
 | 云渡 | yundu.lol | — | — | — | — | 支付宝 / 易支付 / 微信 | ¥10 | — |
 | 瀛光 AI | ai.yzy15.dpdns.org | — | — | — | — | — | — | — |
 
@@ -428,4 +428,4 @@ ChatGPT Pro 20x 代充到自己号最低 ¥639 / 月。这笔钱按上面推荐�
 
 网页版：[GPT中转站推荐：370+家OpenAI中转站价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gpt/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-26</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>

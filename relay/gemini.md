@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-26 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini Helium | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -244,7 +244,6 @@
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | cooper-api.com | ¥6 / ¥30 | ¥8 / ¥40.01 | ¥8 / ¥40.01 | — | 微信 | ¥7 | — |
 | ClaudeApi | apito.ai | ¥6 / ¥30 | ¥16 / ¥80.01 | ¥8 / ¥66.68 | ¥3 / ¥15 | Stripe | $1 | 可开 |
 | Aiozium | aiozium.com | ¥6 / ¥30 | ¥16 / ¥80.01 | ¥16 / ¥80.01 | ¥3 / ¥15 | — | — | — |
-| corealgos | corealgos.com | ¥6 / ¥30 | ¥16 / ¥80.01 | ¥16 / ¥80.01 | ¥3 / ¥15 | 微信 | ¥1 | — |
 | Krisphyn API | api.krisphyn.cc | ¥6.6 / ¥33 | ¥8.8 / ¥44 | ¥1.4 / ¥7 | ¥0.525 / ¥2.62 | — | — | — |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | ¥6.6 / ¥33 | ¥8.8 / ¥44 | ¥8.8 / ¥44 | — | 支付宝 / 微信 | ¥50 | 可开 |
 | Token云桥 | api.quya.org | ¥6.6 / ¥33 | ¥8.8 / ¥44 | ¥8.8 / ¥44 | — | 支付宝 / 微信 / USDT | ¥100 | — |
@@ -312,6 +311,7 @@
 | OtterAPI | otterapi.top | — | ¥2.8 / ¥14 | ¥2.8 / ¥14 | ¥1.05 / ¥5.25 | — | — | — |
 | YQI AI · 元启 | api.yqiai.ai | — | ¥7.2 / ¥36 | — | — | — | — | — |
 | ximo | ximo.mom | — | ¥8 / ¥40 | ¥8 / ¥40 | — | — | — | — |
+| Yili API | api-yili.top | — | ¥12 / ¥60.01 | ¥12 / ¥60.01 | — | — | — | — |
 | BudgetAI | budgetai.cc | — | — | ¥0.24 / ¥1.2 | — | 支付宝 / 加密货币 | $10 | 可开 |
 | 瀛光 AI | ai.yzy15.dpdns.org | — | — | ¥2.8 / ¥14 | — | — | — | — |
 | Tokenaas | tokenaas.ai | — | — | ¥4.6 / ¥22.98 | ¥1.8 / ¥9 | — | — | — |
@@ -340,4 +340,4 @@
 
 网页版：[Gemini中转站推荐：290+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-26</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>

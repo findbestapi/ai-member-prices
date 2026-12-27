@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-26 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.6 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Sonnet 5.6 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -338,6 +338,7 @@
 | [AiXor](https://www.findbestapi.com/site/aixor-org/) | aixor.dev | ¥7.2 / ¥36 | ¥7.2 / ¥36 | ¥54.4 / ¥272 | ¥3.6 / ¥18 | 支付宝 | ¥1 | — |
 | LingxiCode | new.050602.xyz | ¥7.2 / ¥36 | ¥7.2 / ¥36 | — | — | 支付宝 / 微信 | ¥10 | — |
 | DeRouter | derouter.ai | ¥7.25 / ¥36.27 | ¥7.25 / ¥36.27 | ¥14.51 / ¥72.54 | — | 支付宝 | — | — |
+| Yili API | api-yili.top | ¥7.47 / ¥37.34 | ¥7.47 / ¥37.34 | ¥14.94 / ¥74.68 | ¥3.73 / ¥18.67 | — | — | — |
 | OmniaKey | omniakey.com | ¥7.47 / ¥37.34 | ¥7.47 / ¥37.34 | ¥18.67 / ¥93.35 | ¥3.73 / ¥18.67 | 支付宝 / Stripe | ¥5 | 可开 |
 | ZeroCode | zerocode.sbs | ¥7.5 / ¥37.5 | ¥7.5 / ¥37.5 | ¥12 / ¥60 | ¥3 / ¥15 | — | — | — |
 | CoreCode | corecode.live | ¥7.6 / ¥38 | ¥7.6 / ¥38 | ¥22.8 / ¥114 | ¥3.8 / ¥19 | 支付宝 / 微信 / 信用卡 / USDT | ¥10 | 可开 |
@@ -403,7 +404,6 @@
 | 寒鹤的小破站 | api.hanhegufei.online | — | — | ¥6.8 / ¥34 | — | — | — | — |
 | OpenModel | openmodel.ai | — | — | ¥21.34 / ¥106.68 | — | — | — | — |
 | 聚星AI | juxingai.xyz | — | — | ¥25.6 / ¥128 | — | 支付宝 / 微信 | ¥10 | 可开 |
-| corealgos | corealgos.com | — | — | ¥26.67 / ¥133.35 | — | 微信 | ¥1 | — |
 | [大肘子](https://www.findbestapi.com/site/api-dzzi-ai/) | api.dzzi.ai | — | — | ¥64 / ¥320 | — | — | — | 可开 |
 | Api.Airforce | api.airforce | — | — | — | — | — | — | — |
 | GetVibeAPI | getvibeapi.com | — | — | — | — | — | — | — |
@@ -430,4 +430,4 @@
 
 网页版：[Claude中转站推荐：380+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-26</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>

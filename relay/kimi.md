@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-26 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -115,7 +115,6 @@
 | [H API](https://www.findbestapi.com/site/h-api/) | hapiopen.cc | ¥3.25 / ¥17 | ¥5 / ¥25 | 支付宝 | ¥1 | — |
 | apikl.ai | apikl.ai | ¥3.41 / ¥17.85 | ¥5.25 / ¥26.25 | — | — | 可开 |
 | V-API | v-api.de5.net | ¥3.56 / ¥18.61 | ¥5.47 / ¥27.38 | — | — | — |
-| corealgos | corealgos.com | ¥3.64 / ¥19.04 | ¥5.6 / ¥27.98 | 微信 | ¥1 | — |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥3.9 / ¥20.4 | ¥6 / ¥30 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 |
 | Kedaya AI 中转站 | kedaya.ai | ¥3.9 / ¥20.4 | ¥6 / ¥30 | — | — | — |
 | Omini API | omini.ominiapi.top | ¥3.9 / ¥20.4 | ¥6 / ¥30 | — | — | — |
@@ -150,6 +149,7 @@
 | 维塔斯 AI | dmapi.ai | ¥7.8 / ¥40.8 | ¥12 / ¥60 | 支付宝 / 微信 | ¥10 | 可开 |
 | EastX | eastx.ai | ¥8.45 / ¥44.21 | ¥13 / ¥65.01 | — | — | — |
 | STA1N API | cdn.sta1n.cn | ¥8.84 / ¥46.24 | ¥13.6 / ¥68 | — | — | — |
+| Yili API | api-yili.top | ¥8.84 / ¥46.25 | ¥13.6 / ¥68.01 | — | — | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥9.1 / ¥47.6 | ¥13 / ¥65 | 支付宝 / 微信 | ¥1 | 可开 |
 | 12API | api.12ai.org | ¥9.1 / ¥47.6 | ¥14 / ¥70 | — | — | — |
 | Apilio | apilio.ai | ¥9.1 / ¥47.6 | ¥14 / ¥70 | — | — | — |
@@ -214,4 +214,4 @@
 
 网页版：[Kimi中转站推荐：160+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-26</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>
