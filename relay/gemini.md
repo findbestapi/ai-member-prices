@@ -1,4 +1,4 @@
-# Gemini中转站推荐：290+家Gemini API价格对比 2026
+# Gemini中转站推荐：280+家Gemini API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · **Gemini** · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-28 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini Helium | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -126,7 +126,6 @@
 | Kedaya AI 中转站 | kedaya.ai | ¥1.26 / ¥6.3 | ¥3.36 / ¥16.8 | ¥0.6 / ¥3 | ¥0.63 / ¥3.15 | — | — | — |
 | WeiPang | weipangai.com | ¥1.35 / ¥6.75 | ¥1.8 / ¥9 | — | ¥0.675 / ¥3.38 | — | — | — |
 | 可乐AI | code28.ccwu.cc | ¥1.35 / ¥6.75 | ¥2 / ¥10 | ¥2 / ¥10 | ¥0.675 / ¥3.38 | — | — | — |
-| 罗非鱼 API | lfyapi.cn | ¥1.38 / ¥6.9 | ¥3.68 / ¥18.4 | ¥6.4 / ¥32 | ¥0.63 / ¥3.15 | — | — | — |
 | Traxnode | traxnode.com | ¥1.5 / ¥7.5 | ¥2 / ¥10 | ¥2 / ¥10 | ¥0.75 / ¥3.75 | — | — | — |
 | 小丁AI | xdcn.top | ¥1.5 / ¥7.5 | ¥2 / ¥10 | ¥2 / ¥10 | ¥0.75 / ¥3.75 | 支付宝 | ¥1 | 可开 |
 | Die Ge | diegeai.com | ¥1.5 / ¥7.5 | ¥2 / ¥10 | ¥2 / ¥10 | — | 微信 | ¥10 | 可开 |
@@ -311,7 +310,6 @@
 | OtterAPI | otterapi.top | — | ¥2.8 / ¥14 | ¥2.8 / ¥14 | ¥1.05 / ¥5.25 | — | — | — |
 | YQI AI · 元启 | api.yqiai.ai | — | ¥7.2 / ¥36 | — | — | — | — | — |
 | ximo | ximo.mom | — | ¥8 / ¥40 | ¥8 / ¥40 | — | — | — | — |
-| Yili API | api-yili.top | — | ¥12 / ¥60.01 | ¥12 / ¥60.01 | — | — | — | — |
 | BudgetAI | budgetai.cc | — | — | ¥0.24 / ¥1.2 | — | 支付宝 / 加密货币 | $10 | 可开 |
 | 瀛光 AI | ai.yzy15.dpdns.org | — | — | ¥2.8 / ¥14 | — | — | — | — |
 | Tokenaas | tokenaas.ai | — | — | ¥4.6 / ¥22.98 | ¥1.8 / ¥9 | — | — | — |
@@ -334,10 +332,10 @@
 
 **怎么挑 Gemini 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 290 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 288 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[Gemini中转站推荐：290+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[Gemini中转站推荐：280+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-28</sub>

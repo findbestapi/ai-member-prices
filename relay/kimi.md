@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-28 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -70,7 +70,6 @@
 | Yuhe | yuhe.win | ¥1.17 / ¥6.12 | ¥1.8 / ¥9 | — | — | — |
 | 超稳API | apiniuma.com | ¥1.17 / ¥6.12 | ¥1.8 / ¥9 | — | — | — |
 | Tokence API | ai.tokence.co | ¥1.19 / ¥6.21 | ¥1.83 / ¥9.13 | — | — | — |
-| 罗非鱼 API | lfyapi.cn | ¥1.26 / ¥6.3 | ¥0.84 / ¥4.2 | — | — | — |
 | PRY API | bearlab.ai | ¥1.3 / ¥6.8 | ¥2 / ¥10 | 支付宝 / 微信 | ¥10 | — |
 | VBCode.io | vbcode.io | ¥1.3 / ¥6.8 | ¥2 / ¥10 | — | — | — |
 | WeiPang | weipangai.com | ¥1.3 / ¥6.8 | ¥2 / ¥10 | — | — | — |
@@ -149,7 +148,6 @@
 | 维塔斯 AI | dmapi.ai | ¥7.8 / ¥40.8 | ¥12 / ¥60 | 支付宝 / 微信 | ¥10 | 可开 |
 | EastX | eastx.ai | ¥8.45 / ¥44.21 | ¥13 / ¥65.01 | — | — | — |
 | STA1N API | cdn.sta1n.cn | ¥8.84 / ¥46.24 | ¥13.6 / ¥68 | — | — | — |
-| Yili API | api-yili.top | ¥8.84 / ¥46.25 | ¥13.6 / ¥68.01 | — | — | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥9.1 / ¥47.6 | ¥13 / ¥65 | 支付宝 / 微信 | ¥1 | 可开 |
 | 12API | api.12ai.org | ¥9.1 / ¥47.6 | ¥14 / ¥70 | — | — | — |
 | Apilio | apilio.ai | ¥9.1 / ¥47.6 | ¥14 / ¥70 | — | — | — |
@@ -208,10 +206,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 169 家里，支付宝能充 27 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 167 家里，支付宝能充 27 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：160+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-28</sub>

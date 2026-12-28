@@ -1,4 +1,4 @@
-# Claude中转站推荐：380+家Claude API价格对比 2026
+# Claude中转站推荐：370+家Claude API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · **Claude** · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-28 更新</sub>
 
 | 站名 | 域名 | Claude Opus 5.6 | Claude Opus 5.5 | Claude Fable 5.2 | Claude Sonnet 5.6 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -227,7 +227,6 @@
 | Tokence API | ai.tokence.co | ¥2.19 / ¥10.96 | ¥2.19 / ¥10.96 | ¥4.38 / ¥21.92 | ¥1.1 / ¥5.48 | — | — | — |
 | Global AI | globalai.vip | ¥2.2 / ¥11 | ¥2.2 / ¥11 | ¥4.4 / ¥22 | ¥1.1 / ¥5.5 | 支付宝 | ¥1 | — |
 | To-Tokens | totokens.cc | ¥2.2 / ¥11 | ¥2.2 / ¥11 | ¥4.4 / ¥22 | ¥1.1 / ¥5.5 | 易支付 | ¥10 | — |
-| 罗非鱼 API | lfyapi.cn | ¥2.2 / ¥11 | ¥2.2 / ¥11 | — | ¥1.1 / ¥5.5 | — | — | — |
 | 4Router | 4router.net | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥4.8 / ¥24 | ¥1.2 / ¥6 | — | — | — |
 | Logic Bit Api | logicbitapi.top | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥4.8 / ¥24 | ¥1.2 / ¥6 | — | — | — |
 | Yourapi | yourapi.cn | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥4.8 / ¥24 | ¥1.2 / ¥6 | — | — | — |
@@ -338,7 +337,6 @@
 | [AiXor](https://www.findbestapi.com/site/aixor-org/) | aixor.dev | ¥7.2 / ¥36 | ¥7.2 / ¥36 | ¥54.4 / ¥272 | ¥3.6 / ¥18 | 支付宝 | ¥1 | — |
 | LingxiCode | new.050602.xyz | ¥7.2 / ¥36 | ¥7.2 / ¥36 | — | — | 支付宝 / 微信 | ¥10 | — |
 | DeRouter | derouter.ai | ¥7.25 / ¥36.27 | ¥7.25 / ¥36.27 | ¥14.51 / ¥72.54 | — | 支付宝 | — | — |
-| Yili API | api-yili.top | ¥7.47 / ¥37.34 | ¥7.47 / ¥37.34 | ¥14.94 / ¥74.68 | ¥3.73 / ¥18.67 | — | — | — |
 | OmniaKey | omniakey.com | ¥7.47 / ¥37.34 | ¥7.47 / ¥37.34 | ¥18.67 / ¥93.35 | ¥3.73 / ¥18.67 | 支付宝 / Stripe | ¥5 | 可开 |
 | ZeroCode | zerocode.sbs | ¥7.5 / ¥37.5 | ¥7.5 / ¥37.5 | ¥12 / ¥60 | ¥3 / ¥15 | — | — | — |
 | CoreCode | corecode.live | ¥7.6 / ¥38 | ¥7.6 / ¥38 | ¥22.8 / ¥114 | ¥3.8 / ¥19 | 支付宝 / 微信 / 信用卡 / USDT | ¥10 | 可开 |
@@ -424,10 +422,10 @@
 
 **怎么挑 Claude 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 380 家里，支付宝能充 78 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 378 家里，支付宝能充 78 家、写明能开发票 50 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[Claude中转站推荐：380+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[Claude中转站推荐：370+家Claude API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/claude/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-28</sub>

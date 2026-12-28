@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-27 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-28 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -61,7 +61,6 @@
 | 嘀嘀嘀 AI | dddai.dev | ¥0.069 / ¥0.276 | ¥0.304 / ¥0.911 | — | — | — |
 | 程序集科技API | chengxuji.space | ¥0.075 / ¥0.3 | ¥0.63 / ¥1.89 | — | — | — |
 | LMU AI · 灵眸 | api.lmuai.ai | ¥0.078 / ¥0.311 | ¥0.35 / ¥1.05 | 支付宝 / 微信 | ¥10 | 可开 |
-| 罗非鱼 API | lfyapi.cn | ¥0.08 / ¥0.32 | ¥0.37 / ¥1.11 | — | — | — |
 | 星火API | sssscc.cc | ¥0.085 / ¥0.342 | — | — | — | — |
 | OpenLux | openlux.ai | ¥0.09 / ¥0.36 | ¥0.396 / ¥1.19 | — | — | — |
 | Yuhe | yuhe.win | ¥0.09 / ¥0.36 | ¥0.405 / ¥1.22 | — | — | — |
@@ -138,7 +137,6 @@
 | lly888 | lly888.me | ¥0.4 / ¥1.6 | — | — | — | — |
 | 小丁AI | xdcn.top | ¥0.4 / ¥1.6 | — | 支付宝 | ¥1 | 可开 |
 | 幻想乡公益站 | gensoukyou.xyz | ¥0.4 / ¥0.8 | — | — | — | — |
-| 星空API | inxk.com | ¥0.4 / ¥1.6 | ¥1.76 / ¥5.28 | — | — | — |
 | 二道贩子API | middleman.asia | ¥0.4 / ¥1.6 | ¥27 / ¥81.01 | — | — | — |
 | 雨落 API | api.yuluocloud.com | ¥0.48 / ¥1.92 | ¥2.7 / ¥8.1 | — | — | — |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥0.5 / ¥2 | ¥2.25 / ¥6.75 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 |
@@ -239,7 +237,6 @@
 | Api.Airforce | api.airforce | ¥2.2 / ¥8.8 | ¥6.67 / ¥13.27 | — | — | — |
 | 枢码AI | hubcodex.fun | ¥2.4 / ¥9.6 | ¥10.8 / ¥32.4 | 易支付 | ¥1 | 可开 |
 | Kuaipao API | kuaipao.pro | ¥2.52 / ¥9.9 | ¥18 / ¥54 | — | — | — |
-| Yili API | api-yili.top | ¥2.59 / ¥10.36 | ¥11.66 / ¥34.98 | — | — | — |
 | hiapi | hiapi.ai | ¥2.93 / ¥8.8 | ¥10 / ¥30 | — | — | — |
 | Factory.pub | factory.pub | ¥3 / ¥9 | ¥9 / ¥27 | — | — | — |
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | linksapi.cn | ¥3 / ¥12 | ¥13.5 / ¥40.5 | 支付宝 / 微信 / Stripe | ¥1 | — |
@@ -273,10 +270,10 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 **怎么挑 DeepSeek 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 234 家里，支付宝能充 31 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 231 家里，支付宝能充 31 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[DeepSeek中转站推荐：230+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-27</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-28</sub>
