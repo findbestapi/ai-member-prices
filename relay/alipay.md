@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-25 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-29 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.6 | Gemini 4 Neon | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -72,7 +72,6 @@
 | PingCode | pingcode.ai | ¥1.4 / ¥7 | ¥4.2 / ¥21 | — | ¥9.9 | 可开 |
 | [66API](https://www.findbestapi.com/site/66api/) | 66api.live | ¥0.123 / ¥0.616 | ¥1.67 / ¥8.37 | ¥1.93 / ¥9.66 | ¥10 | — |
 | PRY API | bearlab.ai | ¥0.14 / ¥0.7 | ¥1.6 / ¥8 | ¥0.3 / ¥1.5 | ¥10 | — |
-| LMU AI · 灵眸 | api.lmuai.ai | ¥0.151 / ¥0.753 | ¥0.384 / ¥1.92 | ¥0.379 / ¥1.89 | ¥10 | 可开 |
 | TK API | tkapi.cc.cd | ¥0.39 / ¥1.95 | ¥0.2 / ¥1 | ¥0.45 / ¥2.25 | ¥10 | — |
 | [ByteCat](https://www.findbestapi.com/site/bytecatcode-org/) | bytecatcode.org | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥2.4 / ¥12 | ¥10 | 可开 |
 | 星链 AI | aixlau.me | ¥0.72 / ¥3.6 | ¥1.68 / ¥8.4 | — | ¥10 | — |
@@ -98,7 +97,6 @@
 | x-llm | x-llm.net | ¥0.16 / ¥0.8 | ¥0.8 / ¥4 | ¥0.75 / ¥3.75 | — | — |
 | Z-API | api.zicc.cc | ¥0.2 / ¥1 | ¥0.48 / ¥2.4 | ¥0.3 / ¥1.5 | — | — |
 | 乾行AI | qianxing.pro | ¥0.5 / ¥2.5 | ¥1.6 / ¥8 | ¥0.45 / ¥2.25 | — | — |
-| [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.8 / ¥4 | ¥1.2 / ¥6 | ¥0.9 / ¥4.5 | — | 可开 |
 | Bailili API | api.bailili.top | ¥1 / ¥5 | ¥2.4 / ¥12 | ¥4.5 / ¥22.5 | — | — |
 | nekoapi | api.nekoapi.com | ¥1 / ¥5 | ¥3.2 / ¥16 | ¥7.5 / ¥37.5 | — | — |
 | UnoRouter | unorouter.com | ¥2 / ¥10 | ¥5.96 / ¥29.8 | ¥1.5 / ¥7.5 | $1 | — |
@@ -125,4 +123,4 @@
 
 网页版：[支付宝能充的API中转站 2026：70+ 家起充金额对比](https://findbestapi.github.io/ai-member-prices/relay/alipay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-25</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-29</sub>

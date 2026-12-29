@@ -1,19 +1,19 @@
 <!-- relay:start（scripts/ghrelay/gen.py 生成，别手改） -->
 **[API 中转站价格](relay/README.md)** ｜ **[AI 会员代充价格](#ai-会员代充价格每日更新)**
 
-| API 中转站 | 站数 | 今日最低（¥/百万 token，输入 / 输出）· 2026-12-28 |
+| API 中转站 | 站数 | 今日最低（¥/百万 token，输入 / 输出）· 2026-12-29 |
 |---|---|---|
-| [GPT / OpenAI](relay/gpt.md) | 370+ 家 | GPT-6.2 Sol ¥0.01 / ¥0.05 |
-| [Claude](relay/claude.md) | 370+ 家 | Claude Opus 5.6 ¥0.06 / ¥0.3 |
-| [Gemini](relay/gemini.md) | 280+ 家 | Gemini 4 Neon ¥0.15 / ¥0.75 |
-| [Codex](relay/codex.md) | 130+ 家 | GPT-6.2 Sol ¥0.02 / ¥0.1 |
-| [Grok](relay/grok.md) | 210+ 家 | Grok 4.7 ¥0.002 / ¥0.005 |
-| [DeepSeek](relay/deepseek.md) | 230+ 家 | DeepSeek V4.1 Flash ¥0.004 / ¥0.016 |
-| [GLM / 智谱](relay/glm.md) | 170+ 家 | GLM-5.4 ¥0.08 / ¥0.28 |
-| [Kimi](relay/kimi.md) | 160+ 家 | Kimi K3.1 Pro ¥0.039 / ¥0.204 |
+| [GPT / OpenAI](relay/gpt.md) | 400+ 家 | GPT-6.2 Sol ¥0.01 / ¥0.05 |
+| [Claude](relay/claude.md) | 400+ 家 | Claude Opus 5.6 ¥0.06 / ¥0.3 |
+| [Gemini](relay/gemini.md) | 310+ 家 | Gemini 4 Neon ¥0.15 / ¥0.75 |
+| [Codex](relay/codex.md) | 140+ 家 | GPT-6.2 Sol ¥0.02 / ¥0.1 |
+| [Grok](relay/grok.md) | 230+ 家 | Grok 4.7 ¥0.002 / ¥0.005 |
+| [DeepSeek](relay/deepseek.md) | 260+ 家 | DeepSeek V4.1 Flash ¥0.004 / ¥0.016 |
+| [GLM / 智谱](relay/glm.md) | 190+ 家 | GLM-5.4 ¥0.08 / ¥0.28 |
+| [Kimi](relay/kimi.md) | 190+ 家 | Kimi K3.1 Pro ¥0.039 / ¥0.204 |
 | [支付宝能充](relay/alipay.md) | 70+ 家 | GPT-6.2 Sol ¥0.03 / ¥0.15 |
-| [能开发票](relay/invoice.md) | 50+ 家 | GPT-6.2 Sol ¥0.03 / ¥0.15 |
-| [全部中转站](relay/README.md) | 440+ 家 | GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 分厂商列全 |
+| [能开发票](relay/invoice.md) | 40+ 家 | GPT-6.2 Sol ¥0.03 / ¥0.15 |
+| [全部中转站](relay/README.md) | 480+ 家 | GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 分厂商列全 |
 
 ---
 <!-- relay:end -->

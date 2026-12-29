@@ -1,8 +1,8 @@
-# 能开发票的API中转站 2026：50+ 家价格对比
+# 能开发票的API中转站 2026：40+ 家价格对比
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · **能开发票**
 
-今天能开发票的 API 中转站有 50+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），Claude Opus 5.6 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
+今天能开发票的 API 中转站有 40+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），Claude Opus 5.6 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
 
 今天写明能开发票的 API 中转站，按 GPT 价格从低到高排，同时列出支付方式和起充金额。
 
@@ -18,12 +18,12 @@
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥0.4 / ¥2 | ¥2 / ¥10 | ¥2.4 / ¥12 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
 | [boxying](https://www.findbestapi.com/site/boxying/) | ¥0.6 / ¥3 | ¥1.2 / ¥6 | — | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/boxying/) |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥3.6 / ¥18 | 支付宝 | ¥20 | 可开 | [去官网](https://www.findbestapi.com/go/apinebula-com/) |
-| [RightCode](https://www.findbestapi.com/site/right-codes/) | ¥0.8 / ¥4 | ¥1.2 / ¥6 | ¥0.9 / ¥4.5 | 支付宝 | — | 可开 | [去官网](https://www.findbestapi.com/go/right-codes/) |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | ¥0.8 / ¥4 | ¥2.8 / ¥14 | — | 支付宝 / USDT | ¥10 | 可开 | [去官网](https://www.findbestapi.com/go/sssaicode-com/) |
+| [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | — | — | 可开 | [去官网](https://www.findbestapi.com/go/api-tryallai-com/) |
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-24 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-29 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.6 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -33,7 +33,6 @@
 | apikl.ai | apikl.ai | ¥0.1 / ¥0.5 | ¥0.24 / ¥1.2 | ¥0.45 / ¥2.25 | — | — |
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.12 / ¥0.6 | ¥1 / ¥5 | — | — | ¥1 |
 | YeToken | yetoken.vip | ¥0.14 / ¥0.7 | ¥0.16 / ¥0.8 | ¥0.33 / ¥1.65 | — | — |
-| LMU AI · 灵眸 | api.lmuai.ai | ¥0.151 / ¥0.753 | ¥0.384 / ¥1.92 | ¥0.379 / ¥1.89 | 支付宝 / 微信 | ¥10 |
 | Bot Compute Fabric | botcf.com | ¥0.16 / ¥0.8 | ¥0.48 / ¥2.4 | ¥0.45 / ¥2.25 | — | — |
 | 悟空API | wukong.support | ¥0.16 / ¥0.8 | ¥0.6 / ¥3 | ¥1.5 / ¥7.5 | 支付宝 | ¥1 |
 | AI 搬运工 | aimover.cc | ¥0.17 / ¥0.85 | ¥0.32 / ¥1.6 | — | 支付宝 | ¥1 |
@@ -57,7 +56,6 @@
 | Xcode | xcode.best | ¥0.6 / ¥3 | ¥6.8 / ¥34 | ¥1.5 / ¥7.5 | 支付宝 | ¥1 |
 | SubRouter | subrouter.ai | ¥0.667 / ¥3.33 | ¥3.2 / ¥16 | ¥1.2 / ¥6 | — | — |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥3.6 / ¥18 | 支付宝 | ¥20 |
-| [RightCode](https://www.findbestapi.com/site/right-codes/) | rightapi.io | ¥0.8 / ¥4 | ¥1.2 / ¥6 | ¥0.9 / ¥4.5 | 支付宝 | — |
 | 球球Token | qiuqiutoken.net | ¥0.8 / ¥4 | ¥2.8 / ¥14 | ¥3 / ¥15 | 支付宝 / 微信 / Stripe | ¥1 |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥0.8 / ¥4 | ¥2.8 / ¥14 | — | 支付宝 / USDT | ¥10 |
 | I Code Easy | icodeeasy.ai | ¥0.8 / ¥4 | ¥6 / ¥30 | ¥7.2 / ¥36 | — | — |
@@ -82,7 +80,7 @@
 
 **哪些 API 中转站能开发票？**
 
-下表是今天写明能开发票的 50+ 家。
+下表是今天写明能开发票的 40+ 家。
 
 **能开增值税专票吗？**
 
@@ -94,6 +92,6 @@
 
 ---
 
-网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[能开发票的API中转站 2026：40+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-24</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-29</sub>
