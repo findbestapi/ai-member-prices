@@ -1,4 +1,4 @@
-# Gemini中转站推荐：310+家Gemini API价格对比 2026
+# Gemini中转站推荐：320+家Gemini API价格对比 2026
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · **Gemini** · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-30 更新</sub>
 
 | 站名 | 域名 | Gemini 4 Neon | Gemini 4 Carbon | Gemini 4 Argon | Gemini 4 Hydrogen | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -54,6 +54,7 @@
 | poloai | poloai.top | ¥0.41 / ¥2.05 | ¥0.548 / ¥2.74 | ¥0.548 / ¥2.74 | — | — | — | — |
 | 璃梦API | api.hakanaiktn.com | ¥0.42 / ¥2.1 | — | — | ¥0.21 / ¥1.05 | — | — | — |
 | API VibeCoding | apiclaude.cc | ¥0.437 / ¥2.19 | ¥1.17 / ¥5.83 | ¥0.583 / ¥2.92 | ¥0.219 / ¥1.09 | 易支付 | ¥1 | — |
+| Rehdasu API | rehdasu.cn | ¥0.45 / ¥2.25 | ¥0.6 / ¥3 | ¥0.6 / ¥3 | — | — | — | — |
 | apikl.ai | apikl.ai | ¥0.45 / ¥2.25 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | ¥0.225 / ¥1.12 | — | — | 可开 |
 | Bot Compute Fabric | botcf.com | ¥0.45 / ¥2.25 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | ¥0.225 / ¥1.12 | — | — | 可开 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥0.45 / ¥2.25 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | ¥0.225 / ¥1.12 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 |
@@ -149,7 +150,7 @@
 | UnoRouter | unorouter.com | ¥1.5 / ¥7.5 | ¥7.2 / ¥36.01 | ¥7.2 / ¥36.01 | ¥0.75 / ¥3.75 | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 | — |
 | TVTAPI | tvtapi.com | ¥1.56 / ¥7.8 | — | ¥1.07 / ¥5.33 | ¥0.592 / ¥2.96 | — | — | — |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥1.6 / ¥8 | ¥2.13 / ¥10.66 | ¥1.2 / ¥6 | ¥0.8 / ¥4 | 支付宝 | ¥1 | 可开 |
-| myAPI | myapi-ai.com | ¥1.62 / ¥8.1 | ¥5.84 / ¥29.2 | ¥4.32 / ¥21.6 | ¥0.81 / ¥4.05 | — | — | — |
+| 墨云 API | myapi-ai.com | ¥1.62 / ¥8.1 | ¥5.84 / ¥29.2 | ¥4.32 / ¥21.6 | ¥0.81 / ¥4.05 | — | — | 可开 |
 | Vexlune Hub | hub.vexlune.com | ¥1.65 / ¥8.25 | ¥2.2 / ¥11 | ¥2.2 / ¥11 | ¥0.825 / ¥4.12 | — | — | — |
 | SuperAI | superai.sbs | ¥1.65 / ¥8.25 | ¥2.2 / ¥11 | ¥2.6 / ¥13 | ¥0.825 / ¥4.12 | — | — | — |
 | 合简 Hesyno | hesyno.com | ¥1.65 / ¥8.25 | ¥2.2 / ¥11 | — | ¥0.825 / ¥4.12 | — | — | — |
@@ -158,7 +159,6 @@
 | 芒果ai | ai.mggoo.com | ¥1.65 / ¥8.25 | ¥4.4 / ¥22 | ¥4.4 / ¥22 | ¥0.825 / ¥4.12 | — | — | — |
 | 零度路由 ZeroRouter | zroute.cc | ¥1.8 / ¥9 | ¥1.2 / ¥6 | ¥1.2 / ¥6 | ¥0.487 / ¥2.44 | — | — | — |
 | 大灵 | da0.top | ¥1.8 / ¥9 | ¥1.2 / ¥6 | ¥3.2 / ¥16 | ¥0.9 / ¥4.5 | — | — | — |
-| 12API | api.12ai.org | ¥1.8 / ¥9 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.9 / ¥4.5 | — | — | — |
 | DasuAPI | dasuapi.com | ¥1.8 / ¥9 | ¥2.4 / ¥12 | ¥2.4 / ¥12 | ¥0.9 / ¥4.5 | — | — | — |
 | RelayCat | relaycat.best | ¥1.8 / ¥9 | ¥2.4 / ¥12 | ¥3.2 / ¥16 | ¥0.9 / ¥4.5 | — | — | — |
 | 万象智联 | api.1008.me | ¥1.8 / ¥9 | ¥2.4 / ¥12 | ¥6.8 / ¥34 | ¥0.9 / ¥4.5 | — | — | — |
@@ -333,15 +333,16 @@
 | 996444 | api.996444.cn | ¥880.13 / ¥4400.65 | ¥29.34 / ¥146.69 | ¥29.34 / ¥146.69 | — | — | — | — |
 | cloudroute | cloudroute.si | — | ¥0.372 / ¥1.86 | ¥0.372 / ¥1.86 | ¥0.14 / ¥0.698 | — | — | — |
 | AI百宝箱 | ai.xingchikaquan.work | — | ¥1.6 / ¥8 | ¥1.6 / ¥8 | ¥0.3 / ¥1.5 | — | — | — |
+| API SPACE | apispace.top | — | ¥2.4 / ¥12 | ¥2.4 / ¥12 | — | — | — | — |
 | 程序集科技API | chengxuji.space | — | ¥2.4 / ¥12 | — | — | — | — | — |
 | OtterAPI | otterapi.top | — | ¥2.8 / ¥14 | ¥2.8 / ¥14 | ¥1.05 / ¥5.25 | — | — | — |
 | XLLM.APP | xllm.app | — | ¥6 / ¥28 | — | — | — | — | — |
-| YQI AI · 元启 | api.yqiai.ai | — | ¥7.2 / ¥36 | — | — | — | — | — |
+| YQI AI · 元启 | api.yqiai.ai | — | ¥7.2 / ¥36 | — | — | 微信 / 支付宝 / 对公转账 | — | 可开 |
 | ximo | ximo.mom | — | ¥8 / ¥40 | ¥8 / ¥40 | — | — | — | — |
 | 321AI | 321ai.cc | — | ¥8.7 / ¥43.51 | ¥16.29 / ¥81.45 | ¥4.1 / ¥20.48 | — | — | — |
 | Yili API | api-yili.top | — | ¥12 / ¥60.01 | ¥12 / ¥60.01 | — | — | — | — |
 | BudgetAI | budgetai.cc | — | — | ¥0.24 / ¥1.2 | — | 支付宝 / 加密货币 | $10 | 可开 |
-| 瀛光 AI | ai.yzy15.dpdns.org | — | — | ¥2.8 / ¥14 | — | — | — | — |
+| 瀛光 AI | ai.yzy15.dpdns.org | — | — | ¥2.8 / ¥14 | — | 支付宝 / 微信 / USDT | — | — |
 | Tokenaas | tokenaas.ai | — | — | ¥4.6 / ¥22.98 | ¥1.8 / ¥9 | — | — | — |
 | Neco Api | api.sbbbbbbbbb.xyz | — | — | ¥133.35 / ¥400.06 | — | — | — | — |
 | Sub站 | sub.yyaizh.com | — | — | — | — | — | — | — |
@@ -363,10 +364,10 @@
 
 **怎么挑 Gemini 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 319 家里，支付宝能充 50 家、写明能开发票 36 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 320 家里，支付宝能充 52 家、写明能开发票 38 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
-网页版：[Gemini中转站推荐：310+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[Gemini中转站推荐：320+家Gemini API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/gemini/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-29</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-30</sub>

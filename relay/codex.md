@@ -2,7 +2,7 @@
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · **Codex** · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · [能开发票](invoice.md)
 
-今天 Codex 线路最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.02 / 输出 ¥0.1（MiloRouter），GPT-6.3 Astra 输入 ¥0.08 / 输出 ¥0.4（MiloRouter）。
+今天 Codex 线路最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），GPT-6.3 Astra 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
 
 各家中转站今天 Codex 线路（渠道名带 Codex 的 GPT 分组）的报价，按价格从低到高排。
 
@@ -29,11 +29,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥639 / 月。这笔钱按上面推荐�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-30 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.3 Astra | GPT-6.2 Astra | GPT-6.1 Sol | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
-| MiloRouter | milorouter.com | ¥0.02 / ¥0.1 | ¥0.08 / ¥0.4 | ¥0.12 / ¥0.6 | — | — | $1 | — |
 | KiosAPI | kiosapi.com | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | ¥0.03 / ¥0.15 | — | — | — |
 | BudgetAI | budgetai.cc | ¥0.03 / ¥0.15 | ¥0.12 / ¥0.6 | ¥0.12 / ¥0.6 | — | 支付宝 / 加密货币 | $10 | 可开 |
 | 小伴 | yongxiaoban.com | ¥0.04 / ¥0.2 | ¥0.16 / ¥0.8 | — | — | — | — | — |
@@ -47,9 +46,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥639 / 月。这笔钱按上面推荐�
 | 無忧 Ai | wuyouai.online | ¥0.11 / ¥0.55 | ¥0.96 / ¥4.8 | — | — | — | — | — |
 | VideoCaptioner API | videocaptioner.cn | ¥0.118 / ¥0.588 | ¥0.47 / ¥2.35 | ¥0.471 / ¥2.35 | ¥0.11 / ¥0.552 | — | — | — |
 | 梦幻AI | menghuan.si | ¥0.12 / ¥0.6 | ¥0.24 / ¥1.2 | — | — | — | — | — |
-| myAPI | myapi-ai.com | ¥0.12 / ¥0.6 | ¥0.48 / ¥2.4 | — | — | — | — | — |
+| 墨云 API | myapi-ai.com | ¥0.12 / ¥0.6 | ¥0.48 / ¥2.4 | — | — | — | — | 可开 |
 | 雨落 API | api.yuluocloud.com | ¥0.12 / ¥0.6 | ¥0.48 / ¥2.4 | — | — | — | — | — |
 | 星火API | sssscc.cc | ¥0.12 / ¥0.6 | ¥1.2 / ¥6 | — | — | — | — | — |
+| MiloRouter | milorouter.com | ¥0.133 / ¥0.667 | ¥0.533 / ¥2.67 | ¥0.8 / ¥4 | — | — | $1 | — |
 | Jasper | api.yjs.im | ¥0.14 / ¥0.7 | ¥0.56 / ¥2.8 | ¥0.56 / ¥2.8 | ¥0.14 / ¥0.7 | — | — | — |
 | PRY API | bearlab.ai | ¥0.14 / ¥0.7 | ¥0.56 / ¥2.8 | ¥0.56 / ¥2.8 | ¥0.14 / ¥0.7 | 支付宝 / 微信 | ¥10 | — |
 | 超稳API | apiniuma.com | ¥0.147 / ¥0.735 | ¥0.588 / ¥2.94 | ¥0.588 / ¥2.94 | — | — | — | — |
@@ -148,7 +148,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥639 / 月。这笔钱按上面推荐�
 | Passion8 API | passion8.cc | ¥1.6 / ¥8 | ¥6.4 / ¥32 | ¥6.4 / ¥32 | ¥1.6 / ¥8 | — | — | — |
 | Code Duo | codeduo.ai | ¥1.68 / ¥8.4 | ¥6.72 / ¥33.6 | — | — | — | — | — |
 | 即刻Router API | api.routellm.cn | ¥1.73 / ¥7.44 | ¥6.72 / ¥33.6 | ¥6.72 / ¥31.2 | — | — | — | — |
-| YQI AI · 元启 | api.yqiai.ai | ¥1.8 / ¥9 | ¥7.2 / ¥36 | — | — | — | — | — |
+| YQI AI · 元启 | api.yqiai.ai | ¥1.8 / ¥9 | ¥7.2 / ¥36 | — | — | 微信 / 支付宝 / 对公转账 | — | 可开 |
 | RayinAPI | rayinai.com | ¥1.9 / ¥9.5 | ¥3.6 / ¥18 | ¥3.6 / ¥18 | ¥1.9 / ¥2.85 | 易支付 / 支付宝 / Stripe / 微信 | ¥10 | — |
 | 147 AI | 147ai.com | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | — | — | — |
 | synterolink | synterolink.com | ¥2 / ¥10 | ¥8 / ¥40 | ¥8 / ¥40 | ¥2 / ¥10 | 支付宝 / 微信 / USDT | ¥20 | — |
@@ -195,10 +195,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥639 / 月。这笔钱按上面推荐�
 
 **怎么挑 Codex 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 145 家里，支付宝能充 38 家、写明能开发票 24 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 145 家里，支付宝能充 39 家、写明能开发票 26 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Codex中转站推荐：140+家Codex线路价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/codex/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-29</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-30</sub>

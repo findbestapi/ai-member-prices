@@ -1,8 +1,8 @@
-# 能开发票的API中转站 2026：40+ 家价格对比
+# 能开发票的API中转站 2026：50+ 家价格对比
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · **能开发票**
 
-今天能开发票的 API 中转站有 40+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），Claude Opus 5.6 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
+今天能开发票的 API 中转站有 50+ 家。最低价（每百万 token）：GPT-6.2 Sol 输入 ¥0.03 / 输出 ¥0.15（BudgetAI），Claude Opus 5.6 输入 ¥0.12 / 输出 ¥0.6（BudgetAI）。
 
 今天写明能开发票的 API 中转站，按 GPT 价格从低到高排，同时列出支付方式和起充金额。
 
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-30 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.6 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | 词元交易市场 | tk1688.com | ¥0.069 / ¥0.347 | ¥0.384 / ¥1.92 | ¥0.88 / ¥4.4 | 支付宝 / 微信 / USDT / TK支付 / 啟潤支付 | ¥1 |
 | 合聚API | hejuapi.com | ¥0.08 / ¥0.4 | ¥0.6 / ¥3 | ¥0.375 / ¥1.88 | 支付宝 / 微信 | ¥5 |
 | apikl.ai | apikl.ai | ¥0.1 / ¥0.5 | ¥0.24 / ¥1.2 | ¥0.45 / ¥2.25 | — | — |
+| 墨云 API | myapi-ai.com | ¥0.12 / ¥0.6 | ¥0.288 / ¥1.44 | ¥1.62 / ¥8.1 | — | — |
 | 皮卡丘token商店 | sub.pikaqiu.shop | ¥0.12 / ¥0.6 | ¥1 / ¥5 | — | — | ¥1 |
 | YeToken | yetoken.vip | ¥0.14 / ¥0.7 | ¥0.16 / ¥0.8 | ¥0.33 / ¥1.65 | — | — |
 | Bot Compute Fabric | botcf.com | ¥0.16 / ¥0.8 | ¥0.48 / ¥2.4 | ¥0.45 / ¥2.25 | — | — |
@@ -66,6 +67,7 @@
 | MoleAPI | home.moleapi.com | ¥1.33 / ¥6.67 | ¥8 / ¥40.01 | ¥16 / ¥80.01 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
 | PingCode | pingcode.ai | ¥1.4 / ¥7 | ¥4.2 / ¥21 | — | 微信 / 支付宝 | ¥9.9 |
 | CoreCode | corecode.live | ¥1.4 / ¥7 | ¥7.6 / ¥38 | — | 支付宝 / 微信 / 信用卡 / USDT | ¥10 |
+| YQI AI · 元启 | api.yqiai.ai | ¥1.8 / ¥9 | ¥4.8 / ¥24 | — | 微信 / 支付宝 / 对公转账 | — |
 | 卡皮巴拉API | kapibala.asia | ¥2 / ¥10 | ¥2.4 / ¥12 | — | 支付宝 | ¥3 |
 | 三头牛 | 36niu.com | ¥2.67 / ¥13.34 | ¥4 / ¥20 | ¥2 / ¥10 | 微信 | ¥7 |
 | ClaudeApi | apito.ai | ¥8.67 / ¥43.34 | ¥21.34 / ¥106.68 | ¥6 / ¥30 | Stripe | $1 |
@@ -80,7 +82,7 @@
 
 **哪些 API 中转站能开发票？**
 
-下表是今天写明能开发票的 40+ 家。
+下表是今天写明能开发票的 50+ 家。
 
 **能开增值税专票吗？**
 
@@ -92,6 +94,6 @@
 
 ---
 
-网页版：[能开发票的API中转站 2026：40+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[能开发票的API中转站 2026：50+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-29</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-30</sub>

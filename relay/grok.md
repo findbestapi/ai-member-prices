@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-29 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-30 更新</sub>
 
 | 站名 | 域名 | Grok 4.7 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|
@@ -130,6 +130,7 @@
 | 反正稳AI | fzw.ai | ¥0.425 / ¥1.27 | — | — | — |
 | ApiPorter | apiporter.cn | ¥0.44 / ¥1.32 | — | — | — |
 | OtterAPI | otterapi.top | ¥0.44 / ¥1.32 | — | — | — |
+| API SPACE | apispace.top | ¥0.48 / ¥0.96 | — | — | — |
 | 大灵 | da0.top | ¥0.48 / ¥1.44 | — | — | — |
 | API VibeCoding | apiclaude.cc | ¥0.5 / ¥1.5 | 易支付 | ¥1 | — |
 | Bot Compute Fabric | botcf.com | ¥0.5 / ¥1.5 | — | — | 可开 |
@@ -159,10 +160,10 @@
 | Impact Relay | impact-relay.com | ¥0.667 / ¥2 | — | — | — |
 | DunDun 吨吨 | dunduntoken.com | ¥0.76 / ¥2.28 | — | — | — |
 | Drag API | dragtokens.com | ¥0.8 / ¥2.4 | 支付宝 | ¥1 | — |
-| myAPI | myapi-ai.com | ¥0.8 / ¥2.4 | — | — | — |
 | SoleAPI | soleapi.com | ¥0.8 / ¥2.4 | — | — | — |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | uuapi.io | ¥0.8 / ¥2.4 | 支付宝 / 微信 | ¥1 | 可开 |
 | 万象智联 | api.1008.me | ¥0.8 / ¥2.4 | — | — | — |
+| 墨云 API | myapi-ai.com | ¥0.8 / ¥2.4 | — | — | 可开 |
 | 旺旺中转站 | api.bbww.top | ¥0.8 / ¥2.4 | USDT / Stripe | ¥1 | 可开 |
 | lucen | xixiapi.io | ¥0.8 / ¥2.4 | — | — | — |
 | MioFlux | mioflux.com | ¥0.9 / ¥2.7 | — | — | — |
@@ -178,7 +179,6 @@
 | Aimyria | aimyria.com | ¥1.13 / ¥3.38 | — | — | — |
 | CDNAI | cdnai.org | ¥1.18 / ¥3.53 | — | — | — |
 | Tokenaas | tokenaas.ai | ¥1.18 / ¥3.53 | — | — | — |
-| 12API | api.12ai.org | ¥1.2 / ¥3.6 | — | — | — |
 | Global AI | globalai.vip | ¥1.2 / ¥3.6 | 支付宝 | ¥1 | — |
 | Handsfreeclub API | handsfreeclub.com | ¥1.2 / ¥3.6 | — | — | — |
 | TokOne | tokone.ai | ¥1.2 / ¥3.6 | — | — | — |
@@ -189,7 +189,7 @@
 | [TimiCC](https://www.findbestapi.com/site/timicc-com/) | timicc.com | ¥1.33 / ¥4 | — | — | — |
 | 鱼鱼连线 | yylx.io | ¥1.33 / ¥4 | — | — | — |
 | AI8 | ai8.my | ¥1.4 / ¥4.2 | — | — | — |
-| YQI AI · 元启 | api.yqiai.ai | ¥1.4 / ¥4.2 | — | — | — |
+| YQI AI · 元启 | api.yqiai.ai | ¥1.4 / ¥4.2 | 微信 / 支付宝 / 对公转账 | — | 可开 |
 | Mirgo | mirgo.top | ¥1.42 / ¥4.26 | — | — | — |
 | Bailili API | api.bailili.top | ¥1.5 / ¥4.5 | 支付宝 / 微信 | — | — |
 | [LinkAPI](https://www.findbestapi.com/site/linkapi-ai/) | linkapi.ai | ¥1.6 / ¥4.8 | 支付宝 / 微信 | ¥1 | — |
@@ -276,10 +276,10 @@
 
 **怎么挑 Grok 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 232 家里，支付宝能充 36 家、写明能开发票 32 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 232 家里，支付宝能充 37 家、写明能开发票 34 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Grok中转站推荐：230+家Grok API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/grok/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-29</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-30</sub>
