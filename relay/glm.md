@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-30 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-31 更新</sub>
 
 | 站名 | 域名 | GLM-5.4 | GLM-5.3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -167,6 +167,7 @@
 | 维塔斯 AI | dmapi.ai | ¥5 / ¥17.5 | ¥5 / ¥20 | 支付宝 / 微信 | ¥10 | 可开 |
 | MioFlux | mioflux.com | ¥5.2 / ¥18.2 | — | — | — | — |
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | cooper-api.com | ¥5.33 / ¥18.67 | ¥5.33 / ¥18.67 | 微信 | ¥7 | — |
+| 12API | api.12ai.org | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | — | — | — |
 | [CCTQ](https://www.findbestapi.com/site/cctq/) | cctq.ai | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | — |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | openox.tech | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 | ¥1 | 可开 |
 | xiaojing | open.xiaojingai.com | ¥5.6 / ¥19.6 | ¥5.6 / ¥19.6 | 支付宝 / 微信 / PayPal | ¥1 | 可开 |
@@ -211,7 +212,6 @@
 | 魔云 MOYUN AI | moyunai.net | ¥24.54 / ¥85.88 | — | — | — | — |
 | UniAPI | uniapi.ai | ¥26.67 / ¥93.35 | ¥26.67 / ¥93.35 | — | — | — |
 | V-API | api.vveai.com | ¥26.67 / ¥93.35 | ¥26.67 / ¥93.35 | — | — | — |
-| 卡皮巴拉API | kapibala.asia | ¥32 / ¥112 | ¥32 / ¥112 | 支付宝 | ¥3 | 可开 |
 | Qiny API | openai.chatnewai.com | ¥42.67 / ¥149.36 | ¥42.67 / ¥149.36 | — | — | — |
 | CaMeL AI | api.camel-hub.com | ¥53.34 / ¥186.69 | ¥53.34 / ¥186.69 | — | — | — |
 | NassaAPI | api.nassaapi.xyz | ¥53.34 / ¥186.69 | ¥53.34 / ¥106.68 | — | — | — |
@@ -231,10 +231,10 @@
 
 **怎么挑 GLM 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 192 家里，支付宝能充 26 家、写明能开发票 24 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 192 家里，支付宝能充 25 家、写明能开发票 23 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GLM中转站推荐：190+家智谱API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/glm/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-30</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-31</sub>

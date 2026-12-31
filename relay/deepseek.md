@@ -22,7 +22,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-30 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-31 更新</sub>
 
 | 站名 | 域名 | DeepSeek V4.1 Flash | DeepSeek V4 Pro | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -121,7 +121,6 @@
 | 無忧 Ai | wuyouai.online | ¥0.2 / ¥0.8 | — | — | — | — |
 | OtterAPI | otterapi.top | ¥0.24 / ¥0.96 | ¥1.08 / ¥3.24 | — | — | — |
 | QYAI | ai.qystart.top | ¥0.24 / ¥0.96 | ¥1.08 / ¥3.24 | — | — | — |
-| 星域AI | xywg.cn | ¥0.24 / ¥0.96 | ¥7.2 / ¥21.6 | — | — | — |
 | 零度路由 ZeroRouter | zroute.cc | ¥0.25 / ¥1 | ¥1.35 / ¥4.05 | — | — | — |
 | XINGYI API | xingyi888.com | ¥0.25 / ¥1 | — | — | — | — |
 | 555 | 555aiapi.com | ¥0.26 / ¥1.04 | ¥1.17 / ¥3.51 | — | — | — |
@@ -191,6 +190,7 @@
 | BOYOND API | rnapi.hair | ¥0.7 / ¥2.8 | ¥1.57 / ¥4.72 | — | — | — |
 | DX API | api.dxlingxiapi.top | ¥0.7 / ¥2.8 | ¥3.15 / ¥9.45 | — | — | — |
 | SHUAI API | api.shuaiapi.com | ¥0.7 / ¥2.8 | ¥3.15 / ¥9.45 | — | — | — |
+| 12API | api.12ai.org | ¥0.7 / ¥2.8 | ¥6.3 / ¥18.9 | — | — | — |
 | API SPACE | apispace.top | ¥0.7 / ¥2.8 | — | — | — | — |
 | CDNAI | cdnai.org | ¥0.72 / ¥2.88 | ¥3.17 / ¥9.51 | — | — | — |
 | Wisteria AI | wisteria.day | ¥0.726 / ¥2.9 | ¥3.18 / ¥9.53 | — | — | — |
@@ -273,7 +273,6 @@
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | linksapi.cn | ¥3 / ¥12 | ¥13.5 / ¥40.5 | 支付宝 / 微信 / Stripe | ¥1 | — |
 | V-API | api.vveai.com | ¥3.33 / ¥13.34 | ¥15 / ¥45.01 | — | — | — |
 | ZZ OneAPI Console | zzone.cc.cd | ¥3.47 / ¥13.87 | ¥15.6 / ¥46.81 | — | — | — |
-| 卡皮巴拉API | kapibala.asia | ¥4.5 / ¥18 | ¥15.75 / ¥47.25 | 支付宝 | ¥3 | 可开 |
 | 烁 | elysiver.h-e.top | ¥5 / ¥20 | — | — | — | — |
 | CC中转 | yancc.cloud | ¥5.33 / ¥21.34 | ¥24 / ¥72.01 | — | — | — |
 | 元衡 API | meta-api.vip | ¥6 / ¥24 | ¥27 / ¥81 | — | — | — |
@@ -305,10 +304,10 @@ DeepSeek 官方可以直接充值。走中转站图的是余额和账单合在�
 
 **怎么挑 DeepSeek 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 266 家里，支付宝能充 33 家、写明能开发票 30 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 265 家里，支付宝能充 32 家、写明能开发票 29 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[DeepSeek中转站推荐：260+家API价格对比 2026](https://findbestapi.github.io/ai-member-prices/relay/deepseek/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-30</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-31</sub>

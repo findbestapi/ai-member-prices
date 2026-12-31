@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-30 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2026-12-31 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.6 | Gemini 4 Neon | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -61,7 +61,6 @@
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | api.ikuncode.cc | — | ¥1.6 / ¥8 | ¥2.1 / ¥10.5 | ¥1 | 可开 |
 | AI Gateway | gateai.cc | — | ¥2.4 / ¥12 | — | ¥1 | — |
 | [AiXor](https://www.findbestapi.com/site/aixor-org/) | aixor.dev | — | ¥7.2 / ¥36 | ¥6 / ¥30 | ¥1 | — |
-| 卡皮巴拉API | kapibala.asia | ¥2 / ¥10 | ¥2.4 / ¥12 | — | ¥3 | 可开 |
 | 合聚API | hejuapi.com | ¥0.08 / ¥0.4 | ¥0.6 / ¥3 | ¥0.375 / ¥1.88 | ¥5 | 可开 |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | deepkey.top | ¥0.24 / ¥1.2 | ¥1.6 / ¥8 | ¥0.45 / ¥2.25 | ¥5 | 可开 |
 | [LinkAI](https://www.findbestapi.com/site/linkai/) | linkai.pics | ¥0.4 / ¥2 | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥5 | 可开 |
@@ -127,4 +126,4 @@
 
 网页版：[支付宝能充的API中转站 2026：80+ 家起充金额对比](https://findbestapi.github.io/ai-member-prices/relay/alipay/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-30</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-31</sub>
