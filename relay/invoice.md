@@ -1,4 +1,4 @@
-# 能开发票的API中转站 2026：40+ 家价格对比
+# 能开发票的API中转站 2027：40+ 家价格对比
 
 [AI 会员代充价格](../README.md) › API 中转站价格 · [全部中转站](README.md) · [GPT / OpenAI](gpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [Codex](codex.md) · [Grok](grok.md) · [DeepSeek](deepseek.md) · [GLM / 智谱](glm.md) · [Kimi](kimi.md) · [支付宝能充](alipay.md) · **能开发票**
 
@@ -23,7 +23,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2026-12-31 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2027-01-01 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | Claude Opus 5.6 | Gemini 4 Neon | 支付方式 | 起充 |
 |---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@
 | 旺旺中转站 | api.bbww.top | ¥0.6 / ¥3 | ¥0.4 / ¥2 | ¥0.333 / ¥1.67 | USDT / Stripe | ¥1 |
 | [boxying](https://www.findbestapi.com/site/boxying/) | boxying.com | ¥0.6 / ¥3 | ¥1.2 / ¥6 | — | 支付宝 / 微信 | ¥1 |
 | Xcode | xcode.best | ¥0.6 / ¥3 | ¥6.8 / ¥34 | ¥1.5 / ¥7.5 | 支付宝 | ¥1 |
-| SubRouter | subrouter.ai | ¥0.667 / ¥3.33 | ¥3.2 / ¥16 | ¥1.2 / ¥6 | — | — |
+| SubRouter | subrouter.ai | ¥0.668 / ¥3.34 | ¥3.2 / ¥16.02 | ¥1.2 / ¥6.01 | — | — |
 | [APINebula](https://www.findbestapi.com/site/apinebula-com/) | api.yhlxj.ai | ¥0.78 / ¥3.9 | ¥2 / ¥10 | ¥3.6 / ¥18 | 支付宝 | ¥20 |
 | 球球Token | qiuqiutoken.net | ¥0.8 / ¥4 | ¥2.8 / ¥14 | ¥3 / ¥15 | 支付宝 / 微信 / Stripe | ¥1 |
 | [SSSAICode](https://www.findbestapi.com/site/sssaicode-com/) | sssaiapi.com | ¥0.8 / ¥4 | ¥2.8 / ¥14 | — | 支付宝 / USDT | ¥10 |
@@ -63,13 +63,13 @@
 | 维塔斯 AI | dmapi.ai | ¥1 / ¥5 | ¥4 / ¥20 | ¥4 / ¥20 | 支付宝 / 微信 | ¥10 |
 | ZIVV | zivv.pro | ¥1 / ¥5 | ¥5.2 / ¥26 | — | 支付宝 / 微信 / USDT / USDC | ¥5 |
 | [TryAllAI](https://www.findbestapi.com/site/api-tryallai-com/) | api.tryallai.com | ¥1.2 / ¥6 | ¥2.4 / ¥12 | ¥3 / ¥15 | — | — |
-| OmniaKey | omniakey.com | ¥1.2 / ¥6 | ¥7.47 / ¥37.34 | ¥10.67 / ¥53.34 | 支付宝 / Stripe | ¥5 |
-| MoleAPI | home.moleapi.com | ¥1.33 / ¥6.67 | ¥8 / ¥40.01 | ¥16 / ¥80.01 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
+| OmniaKey | omniakey.com | ¥1.2 / ¥6.01 | ¥7.48 / ¥37.39 | ¥10.68 / ¥53.41 | 支付宝 / Stripe | ¥5 |
+| MoleAPI | home.moleapi.com | ¥1.34 / ¥6.68 | ¥8.01 / ¥40.06 | ¥16.02 / ¥80.12 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） |
 | PingCode | pingcode.ai | ¥1.4 / ¥7 | ¥4.2 / ¥21 | — | 微信 / 支付宝 | ¥9.9 |
 | CoreCode | corecode.live | ¥1.4 / ¥7 | ¥7.6 / ¥38 | — | 支付宝 / 微信 / 信用卡 / USDT | ¥10 |
 | YQI AI · 元启 | api.yqiai.ai | ¥1.8 / ¥9 | ¥4.8 / ¥24 | — | 微信 / 支付宝 / 对公转账 | — |
-| 三头牛 | 36niu.com | ¥2.67 / ¥13.34 | ¥4 / ¥20 | ¥2 / ¥10 | 微信 | ¥7 |
-| ClaudeApi | apito.ai | ¥8.67 / ¥43.34 | ¥21.34 / ¥106.68 | ¥6 / ¥30 | Stripe | $1 |
+| 三头牛 | 36niu.com | ¥2.67 / ¥13.35 | ¥4.01 / ¥20.03 | ¥2 / ¥10.01 | 微信 | ¥7 |
+| ClaudeApi | apito.ai | ¥8.68 / ¥43.4 | ¥21.36 / ¥106.82 | ¥6.01 / ¥30.04 | Stripe | $1 |
 | [IKunCode](https://www.findbestapi.com/site/api-ikuncode-cc/) | api.ikuncode.cc | — | ¥1.6 / ¥8 | ¥2.1 / ¥10.5 | 支付宝 / 微信 | ¥1 |
 | [Micu](https://www.findbestapi.com/site/micuapi-ai/) | micuapi.ai | — | ¥1.8 / ¥9 | ¥6.6 / ¥33 | 支付宝 / 微信 | ¥50 |
 | BootToken | boottoken.com | — | ¥2.4 / ¥12 | ¥24.75 / ¥123.75 | 支付宝 / 微信 | ¥10 |
@@ -93,6 +93,6 @@
 
 ---
 
-网页版：[能开发票的API中转站 2026：40+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
+网页版：[能开发票的API中转站 2027：40+ 家价格对比](https://findbestapi.github.io/ai-member-prices/relay/invoice/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2026-12-31</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2027-01-01</sub>
