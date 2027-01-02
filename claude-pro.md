@@ -1,6 +1,6 @@
 # Claude Pro 代充：各店报价与质保对照
 
-> 数据时间：2027-01-01 23:31（北京时间）· 今天 23 家店在售，共 23 条报价
+> 数据时间：2027-01-02 22:50（北京时间）· 今天 23 家店在售，共 23 条报价
 
 Claude Pro 是 20 美元档月费，代充以美区 iOS 渠道为主。
 代充到自己号最低 ¥145.98，卡密兑换码最低 ¥134。
@@ -50,4 +50,4 @@ Max 是另一个档位，价格差好几倍，别按 Pro 的价买到 Max 的资
 
 成品号（连号带密码给你）、速刷号（便宜但一两天就掉）、拼车（和别人共用一个号）不在这张表里——价格差得多，风险也不是一回事。含这些卖法的完整逐店报价在 [甄选 API 的 Claude Pro 代充页](https://www.findbestapi.com/claude/claude-pro/?utm_source=github&utm_medium=referral&utm_campaign=ai-member-prices)。
 
-<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2027-01-01 23:31（北京时间）</sub>
+<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2027-01-02 22:50（北京时间）</sub>

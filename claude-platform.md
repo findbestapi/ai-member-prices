@@ -1,6 +1,6 @@
 # Claude 各档会员代充：Pro、Max、Team 报价汇总
 
-> 数据时间：2027-01-01 23:31（北京时间）· 今天 27 家店在售，共 49 条报价
+> 数据时间：2027-01-02 22:50（北京时间）· 今天 27 家店在售，共 49 条报价
 
 Claude 的 Pro、Max 5x、Max 20x 和 Team 席位放在一页，按交付方式分组，每行标明是哪一档。
 Max 和 Pro 只差一个档位词，价格差好几倍，下单前核对商品名里写的是哪一档。
@@ -76,4 +76,4 @@ Claude Pro 月付 起价 ¥134、Claude Max 5x 起价 ¥740.16、Claude Max 20x 
 
 成品号（连号带密码给你）、速刷号（便宜但一两天就掉）、拼车（和别人共用一个号）不在这张表里——价格差得多，风险也不是一回事。含这些卖法的完整逐店报价在 [甄选 API 的 Claude 各档会员页](https://www.findbestapi.com/claude/?utm_source=github&utm_medium=referral&utm_campaign=ai-member-prices)。
 
-<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2027-01-01 23:31（北京时间）</sub>
+<sub>数据由甄选 API（findbestapi.com）采集整理 · 更新于 2027-01-02 22:50（北京时间）</sub>
