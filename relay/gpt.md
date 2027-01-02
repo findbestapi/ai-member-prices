@@ -12,7 +12,6 @@
 |---|---|---|---|---|---|---|---|
 | [ai98pro](https://www.findbestapi.com/site/ai98pro/) | ¥0.058 / ¥0.29 | ¥0.232 / ¥1.16 | ¥0.232 / ¥1.16 | — | — | — | [去官网](https://www.findbestapi.com/go/ai98pro/) |
 | [黑黑](https://www.findbestapi.com/site/heilovehei/) | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | — | — | — | [去官网](https://www.findbestapi.com/go/heilovehei/) |
-| [66API](https://www.findbestapi.com/site/66api/) | ¥0.123 / ¥0.616 | ¥0.493 / ¥2.46 | — | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [云影 API](https://www.findbestapi.com/site/yyapi-cloud/) | ¥0.16 / ¥0.8 | ¥0.64 / ¥3.2 | ¥0.64 / ¥3.2 | 支付宝 / 微信 | ¥1 | — | [去官网](https://www.findbestapi.com/go/yyapi-cloud/) |
 | [V-API](https://www.findbestapi.com/site/api-gpt-ge/) | ¥0.2 / ¥1 | ¥0.8 / ¥4 | ¥0.8 / ¥4 | 微信 / USDT | ¥12.5 | 可开 | [去官网](https://www.findbestapi.com/go/api-gpt-ge/) |
 | [LinksAPI](https://www.findbestapi.com/site/linksapi/) | ¥0.2 / ¥1 | ¥0.8 / ¥4 | ¥0.8 / ¥4 | 支付宝 / 微信 / Stripe | ¥1 | — | [去官网](https://www.findbestapi.com/go/linksapi/) |
@@ -20,6 +19,7 @@
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥0.32 / ¥1.6 | ¥1.28 / ¥6.4 | ¥1.28 / ¥6.4 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [jojocode](https://www.findbestapi.com/site/jojocode/) | ¥0.34 / ¥1.7 | ¥1.36 / ¥6.8 | ¥1.36 / ¥6.8 | Stripe | — | — | [去官网](https://www.findbestapi.com/go/jojocode/) |
 | [OpenOx](https://www.findbestapi.com/site/openox/) | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥1.6 / ¥8 | 支付宝 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/openox/) |
+| [CCTQ](https://www.findbestapi.com/site/cctq/) | ¥0.4 / ¥2 | ¥1.6 / ¥8 | ¥1.6 / ¥8 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/cctq/) |
 
 ## 会员和中转哪个划算
 
@@ -29,7 +29,7 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2027-01-01 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2027-01-02 更新</sub>
 
 | 站名 | 域名 | GPT-6.2 Sol | GPT-6.3 Astra | GPT-6.2 Astra | GPT-6 Luna | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|---|---|
@@ -62,7 +62,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 | 方澄云AI | ai.fcynet.com | ¥0.08 / ¥0.4 | ¥0.32 / ¥1.6 | — | ¥0.018 / ¥0.09 | — | — | — |
 | Nexrel Technologies | api.nexrel.top | ¥0.09 / ¥0.45 | ¥0.28 / ¥1.4 | — | ¥0.004 / ¥0.022 | — | — | — |
 | XINGYI API | xingyi888.com | ¥0.09 / ¥0.45 | ¥0.36 / ¥1.8 | ¥0.36 / ¥1.8 | ¥0.004 / ¥0.022 | — | — | — |
-| Mcapple HUB | api.mcapple.top | ¥0.09 / ¥0.45 | ¥0.36 / ¥1.8 | — | ¥0.005 / ¥0.025 | — | — | — |
 | 零度路由 ZeroRouter | zroute.cc | ¥0.09 / ¥0.45 | ¥0.36 / ¥1.8 | — | — | — | — | — |
 | TVTAPI | tvtapi.com | ¥0.095 / ¥0.473 | ¥0.625 / ¥3.12 | — | ¥0.043 / ¥0.213 | — | — | — |
 | 鑫旺Neko API | 790053500.com | ¥0.098 / ¥0.49 | ¥0.392 / ¥1.96 | ¥0.392 / ¥1.96 | ¥0.049 / ¥0.245 | — | — | — |
@@ -70,7 +69,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 | 葫芦AI | hoolooai.com | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥0.01 / ¥0.05 | — | — | — |
 | [黑黑](https://www.findbestapi.com/site/heilovehei/) | heilovehei.com | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥0.025 / ¥0.037 | — | — | — |
 | ZeroCat | zero.cat | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥0.05 / ¥0.3 | — | — | — |
-| luciferai | luciferai.cc | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | ¥0.12 / ¥0.72 | — | — | — |
 | DX API | api.dxlingxiapi.top | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | — | — | — | — |
 | 悠米AI中转 | umapis.com | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | ¥0.4 / ¥2 | — | — | — | — |
 | 大灵 | da0.top | ¥0.1 / ¥0.5 | ¥0.4 / ¥2 | — | ¥0.012 / ¥0.06 | — | — | — |
@@ -95,7 +93,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 | 雨落 API | api.yuluocloud.com | ¥0.12 / ¥0.6 | ¥0.48 / ¥2.4 | — | — | — | — | — |
 | SuperAI | superai.sbs | ¥0.12 / ¥0.6 | ¥0.8 / ¥4 | — | — | — | — | — |
 | 星火API | sssscc.cc | ¥0.12 / ¥0.6 | ¥1.2 / ¥6 | — | — | — | — | — |
-| [66API](https://www.findbestapi.com/site/66api/) | 66api.live | ¥0.123 / ¥0.616 | ¥0.493 / ¥2.46 | — | ¥0.031 / ¥0.046 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
 | Codex2API | codex2api.com | ¥0.13 / ¥0.65 | ¥0.52 / ¥2.6 | ¥0.52 / ¥2.6 | ¥0.033 / ¥0.049 | 支付宝 / 微信 | ¥1 | — |
 | For API | foropencode.com | ¥0.13 / ¥0.65 | ¥0.52 / ¥2.6 | ¥0.52 / ¥2.6 | ¥0.065 / ¥0.39 | 支付宝 | — | — |
 | 悦语YueYu | api.yueyu.blog | ¥0.13 / ¥0.65 | ¥0.52 / ¥2.6 | — | — | — | — | — |
@@ -179,7 +176,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 | YM2API 0号机 | yyds.chybenzun.top | ¥0.24 / ¥1.2 | ¥0.96 / ¥4.8 | ¥0.96 / ¥4.8 | — | — | — | — |
 | VesAPI | vesapi.com | ¥0.24 / ¥1.2 | ¥0.96 / ¥4.8 | — | — | — | — | — |
 | 云智AI-稳定可靠 | yzcld.com | ¥0.25 / ¥1.25 | ¥1 / ¥5 | ¥1 / ¥5 | ¥0.013 / ¥0.062 | — | — | — |
-| CallAI中转 | sub.callai.one | ¥0.26 / ¥1.3 | ¥0.64 / ¥3.2 | ¥0.64 / ¥3.2 | ¥0.008 / ¥0.04 | — | — | — |
 | Hi-Code | hi-code.cc | ¥0.26 / ¥1.3 | ¥1.04 / ¥5.2 | ¥1.04 / ¥5.2 | ¥0.26 / ¥1.3 | — | — | 可开 |
 | 观天 | guantian.vip | ¥0.26 / ¥1.3 | ¥1.3 / ¥6.5 | ¥1.3 / ¥6.5 | ¥0.08 / ¥0.48 | — | — | — |
 | 喵枢api | miaomux.com | ¥0.274 / ¥1.37 | ¥1.1 / ¥5.49 | — | — | — | — | — |
@@ -345,7 +341,6 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 | BigModel | bigmodel.ltd | ¥1.6 / ¥8.01 | ¥6.41 / ¥32.05 | ¥6.41 / ¥32.05 | ¥1.2 / ¥7.21 | — | — | — |
 | Passion8 API | passion8.cc | ¥1.6 / ¥8.01 | ¥6.41 / ¥32.05 | ¥6.41 / ¥32.05 | — | — | — | — |
 | Code Duo | codeduo.ai | ¥1.68 / ¥8.4 | ¥6.72 / ¥33.6 | — | — | — | — | — |
-| BOYOND API | rnapi.hair | ¥1.68 / ¥8.4 | — | — | — | — | — | — |
 | 即刻Router API | api.routellm.cn | ¥1.73 / ¥7.44 | ¥6.72 / ¥33.6 | ¥6.72 / ¥31.2 | — | — | — | — |
 | [Cooper-API](https://www.findbestapi.com/site/cooper-api-com/) | cooper-api.com | ¥1.74 / ¥8.68 | ¥6.94 / ¥34.72 | ¥6.94 / ¥34.72 | ¥0.334 / ¥0.501 | 微信 | ¥7 | — |
 | To-Tokens | totokens.cc | ¥1.78 / ¥8.9 | ¥4 / ¥20 | ¥4 / ¥20 | ¥0.089 / ¥0.134 | 易支付 | ¥10 | — |
@@ -455,10 +450,10 @@ ChatGPT Pro 20x 代充到自己号最低 ¥677.45 / 月。这笔钱按上面推�
 
 **怎么挑 GPT 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 405 家里，支付宝能充 67 家、写明能开发票 44 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 400 家里，支付宝能充 66 家、写明能开发票 44 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[GPT中转站推荐：400+家OpenAI中转站价格对比 2027](https://findbestapi.github.io/ai-member-prices/relay/gpt/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2027-01-01</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2027-01-02</sub>

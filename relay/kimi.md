@@ -10,7 +10,6 @@
 
 | 站名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 | 入口 |
 |---|---|---|---|---|---|---|
-| [66API](https://www.findbestapi.com/site/66api/) | ¥0.549 / ¥2.87 | ¥0.844 / ¥4.22 | 支付宝 / 微信 / USDT / USDC | ¥10 | — | [去官网](https://www.findbestapi.com/go/66api/) |
 | [H API](https://www.findbestapi.com/site/h-api/) | ¥3.25 / ¥17 | ¥5 / ¥25 | 支付宝 | ¥1 | — | [去官网](https://www.findbestapi.com/go/h-api/) |
 | [deepkey](https://www.findbestapi.com/site/deepkey-top/) | ¥3.9 / ¥20.4 | ¥6 / ¥30 | 支付宝 / 微信 / USDT / 加密货币 | ¥5 | 可开 | [去官网](https://www.findbestapi.com/go/deepkey-top/) |
 | [UU API](https://www.findbestapi.com/site/uuapi-net/) | ¥9.1 / ¥47.6 | ¥13 / ¥65 | 支付宝 / 微信 | ¥1 | 可开 | [去官网](https://www.findbestapi.com/go/uuapi-net/) |
@@ -22,7 +21,7 @@
 
 ## 全部中转站报价
 
-<sub>¥/百万 token，输入 / 输出，2027-01-01 更新</sub>
+<sub>¥/百万 token，输入 / 输出，2027-01-02 更新</sub>
 
 | 站名 | 域名 | Kimi K3.1 Pro | Kimi K3 | 支付方式 | 起充 | 开票 |
 |---|---|---|---|---|---|---|
@@ -46,12 +45,10 @@
 | CC API | chu-api.top | ¥0.52 / ¥2.08 | ¥0.39 / ¥1.95 | — | — | — |
 | Helstare | api.star-mc.top | ¥0.521 / ¥2.72 | ¥0.801 / ¥4.01 | — | — | — |
 | ergouzi | ergouzi.life | ¥0.534 / ¥2.79 | ¥0.822 / ¥4.11 | — | — | — |
-| [66API](https://www.findbestapi.com/site/66api/) | 66api.live | ¥0.549 / ¥2.87 | ¥0.844 / ¥4.22 | 支付宝 / 微信 / USDT / USDC | ¥10 | — |
 | UnoRouter | unorouter.com | ¥0.582 / ¥3.04 | ¥0.895 / ¥4.48 | Card / Google & Apple Pay / 支付宝 / 加密货币 | $1 | — |
 | KiosAPI | kiosapi.com | ¥0.585 / ¥3.06 | ¥0.9 / ¥4.5 | — | — | — |
 | OpenLux | openlux.ai | ¥0.585 / ¥3.06 | ¥0.9 / ¥4.5 | — | — | — |
 | 無忧 Ai | wuyouai.online | ¥0.6 / ¥3 | ¥0.9 / ¥4.5 | — | — | — |
-| Mcapple HUB | api.mcapple.top | ¥0.611 / ¥3.2 | ¥2.3 / ¥11.5 | — | — | — |
 | GINKA API | api.ginka.cloud | ¥0.65 / ¥3.4 | ¥1 / ¥5 | — | — | — |
 | 赏心 API | savorheart.com | ¥0.65 / ¥3.4 | ¥1 / ¥5 | — | — | — |
 | cloudroute | cloudroute.si | ¥0.715 / ¥3.74 | ¥1.1 / ¥5.5 | — | — | — |
@@ -135,7 +132,6 @@
 | MoleAPI | home.moleapi.com | ¥3.91 / ¥20.43 | ¥6.01 / ¥30.04 | 支付宝 / 微信 / 加密支付 / 全球支付 | $1（实付¥6.8） | 可开 |
 | Bot Compute Fabric | botcf.com | ¥4.29 / ¥22.44 | ¥6.6 / ¥33 | — | — | 可开 |
 | MagicPic | llm.magicpic.art | ¥4.42 / ¥23.12 | ¥6.8 / ¥34 | — | — | — |
-| BOYOND API | rnapi.hair | ¥4.55 / ¥23.8 | ¥4.77 / ¥9.55 | — | — | — |
 | DX API | api.dxlingxiapi.top | ¥4.55 / ¥23.8 | ¥7 / ¥35 | — | — | — |
 | SHUAI API | api.shuaiapi.com | ¥4.55 / ¥23.8 | ¥7 / ¥35 | — | — | — |
 | 迈威AI | mxwell.ai | ¥4.55 / ¥23.8 | ¥7 / ¥35 | — | — | — |
@@ -236,10 +232,10 @@
 
 **怎么挑 Kimi 中转站？**
 
-先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 197 家里，支付宝能充 27 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
+先看你要用的那一款在下表的输入、输出价，再看后面几列：本页 194 家里，支付宝能充 26 家、写明能开发票 25 家。按起充金额挑看「支付宝能充」那一页，公司报销看「能开发票」那一页。
 
 ---
 
 网页版：[Kimi中转站推荐：190+家API价格对比 2027](https://findbestapi.github.io/ai-member-prices/relay/kimi/) · [AI 会员代充价格](../README.md) · [甄选 API](https://www.findbestapi.com/) · [模型价格对比](https://www.findbestapi.com/price/)
 
-<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2027-01-01</sub>
+<sub>数据由甄选 API（findbestapi.com）整理 · 更新于 2027-01-02</sub>
